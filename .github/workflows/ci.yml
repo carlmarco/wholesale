@@ -1,0 +1,114 @@
+name: ci
+
+on:
+  push:
+    branches: [main, "claude/**"]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  UV_PYTHON: "3.12"
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgis/postgis:16-3.4
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 5s --health-timeout 5s --health-retries 20
+    env:
+      WHOLESALE_TEST_ADMIN_URL: postgresql+psycopg://postgres:postgres@localhost:5432/postgres
+      WHOLESALE_DATABASE_URL: postgresql+psycopg://postgres:postgres@localhost:5432/wholesale
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - name: Install (locked)
+        run: uv sync --locked --all-extras
+      - name: Lint
+        run: |
+          uv run ruff check .
+          uv run ruff format --check .
+      - name: Migrations round-trip
+        run: |
+          psql postgresql://postgres:postgres@localhost:5432/postgres -c "CREATE DATABASE wholesale"
+          uv run alembic upgrade head
+          uv run alembic downgrade base
+          uv run alembic upgrade head
+      - name: Tests (PostGIS)
+        run: uv run pytest
+      - name: End-to-end in fixtures mode (two days, then an idempotent rerun)
+        run: |
+          uv run wholesale --log-level WARNING run --as-of 2025-12-01
+          uv run wholesale --log-level WARNING run --as-of 2025-12-02
+          RUN_ID=$(uv run wholesale --log-level WARNING run --as-of 2025-12-02 | tail -1)
+          uv run wholesale report --run-id "$RUN_ID" >> "$GITHUB_STEP_SUMMARY"
+
+  airflow:
+    needs: test
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    services:
+      postgres:
+        image: postgis/postgis:16-3.4
+        env:
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: wholesale
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 5s --health-timeout 5s --health-retries 20
+    env:
+      AIRFLOW_VERSION: "3.4.1"
+      AIRFLOW_HOME: ${{ github.workspace }}/airflow_home
+      AIRFLOW__CORE__DAGS_FOLDER: ${{ github.workspace }}/dags
+      AIRFLOW__CORE__LOAD_EXAMPLES: "False"
+      WHOLESALE_DATABASE_URL: postgresql+psycopg://postgres:postgres@localhost:5432/wholesale
+      WHOLESALE_BIN: ${{ github.workspace }}/.venv/bin/wholesale
+      WHOLESALE_REPORT_DIR: ${{ github.workspace }}/out/reports
+      WHOLESALE_MODE: fixtures
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - name: Install the pipeline (its own venv)
+        run: |
+          uv sync --locked --no-dev
+          uv run --no-sync alembic upgrade head
+      - name: Install Airflow from the official constraints (separate venv)
+        run: |
+          uv venv /tmp/airflow-venv
+          VIRTUAL_ENV=/tmp/airflow-venv uv pip install "apache-airflow==${AIRFLOW_VERSION}" pytest \
+            --constraint "https://raw.githubusercontent.com/apache/airflow/constraints-${AIRFLOW_VERSION}/constraints-3.12.txt"
+          /tmp/airflow-venv/bin/airflow db migrate
+      - name: DAG imports and structure
+        run: |
+          /tmp/airflow-venv/bin/airflow dags list-import-errors
+          /tmp/airflow-venv/bin/python -m pytest -q --noconftest tests/test_dag.py
+      - name: airflow dags test (two consecutive days)
+        run: |
+          /tmp/airflow-venv/bin/airflow dags test wholesale_daily 2025-12-01T11:00:00+00:00
+          /tmp/airflow-venv/bin/airflow dags test wholesale_daily 2025-12-02T11:00:00+00:00
+          succeeded=$(psql postgresql://postgres:postgres@localhost:5432/wholesale -Atc \
+            "SELECT count(*) FROM ops.pipeline_runs WHERE status = 'succeeded'")
+          echo "succeeded runs: $succeeded"
+          test "$succeeded" = 2
+          cat out/reports/*.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: run-reports
+          path: out/reports/
+          if-no-files-found: ignore

@@ -1,0 +1,113 @@
+# Runs the Airflow DAG on GitHub's runners: daily on a schedule, or on demand.
+#
+# Database: an ephemeral PostGIS service by default (state is discarded after the run).
+# Set the repository secret PIPELINE_DATABASE_URL to keep history in a persistent
+# PostgreSQL + PostGIS database instead; it must already be migrated (alembic upgrade head).
+#
+# Mode: fixtures unless the dispatch input or the repository variable WHOLESALE_MODE says
+# "live". Live mode calls the Orange County / City of Orlando endpoints; it was not
+# verifiable from the environment this repository was built in, so dispatch it manually
+# and read the report before scheduling it.
+#
+# The uploaded artifact and the job summary contain counts only (see `wholesale report`).
+name: pipeline
+
+on:
+  schedule:
+    - cron: "17 11 * * *"   # 06:17 America/New_York (EST); after the 06:00 interval boundary
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: fixtures or live
+        type: choice
+        options: [fixtures, live]
+        default: fixtures
+      logical_date:
+        description: "Interval end, e.g. 2025-12-02T11:00:00+00:00 (default: today 11:00 UTC)"
+        required: false
+
+concurrency:
+  group: pipeline
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    services:
+      postgres:
+        image: postgis/postgis:16-3.4
+        env:
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: wholesale
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 5s --health-timeout 5s --health-retries 20
+    env:
+      UV_PYTHON: "3.12"
+      AIRFLOW_VERSION: "3.4.1"
+      AIRFLOW_HOME: ${{ github.workspace }}/airflow_home
+      AIRFLOW__CORE__DAGS_FOLDER: ${{ github.workspace }}/dags
+      AIRFLOW__CORE__LOAD_EXAMPLES: "False"
+      WHOLESALE_BIN: ${{ github.workspace }}/.venv/bin/wholesale
+      WHOLESALE_REPORT_DIR: ${{ github.workspace }}/out/reports
+      WHOLESALE_MODE: ${{ inputs.mode || vars.WHOLESALE_MODE || 'fixtures' }}
+      WHOLESALE_SOCRATA_APP_TOKEN: ${{ secrets.SOCRATA_APP_TOKEN }}
+      WHOLESALE_ALERT_WEBHOOK: ${{ secrets.ALERT_WEBHOOK }}
+      PIPELINE_DATABASE_URL: ${{ secrets.PIPELINE_DATABASE_URL }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - name: Select database
+        run: |
+          if [ -n "$PIPELINE_DATABASE_URL" ]; then
+            echo "::add-mask::$PIPELINE_DATABASE_URL"
+            echo "WHOLESALE_DATABASE_URL=$PIPELINE_DATABASE_URL" >> "$GITHUB_ENV"
+            echo "Using the persistent database from PIPELINE_DATABASE_URL"
+          else
+            echo "WHOLESALE_DATABASE_URL=postgresql+psycopg://postgres:postgres@localhost:5432/wholesale" >> "$GITHUB_ENV"
+            echo "Using an ephemeral PostGIS service"
+          fi
+      - name: Install the pipeline and migrate
+        run: |
+          uv sync --locked --no-dev
+          uv run --no-sync alembic upgrade head
+      - name: Install Airflow from the official constraints
+        run: |
+          uv venv /tmp/airflow-venv
+          VIRTUAL_ENV=/tmp/airflow-venv uv pip install "apache-airflow==${AIRFLOW_VERSION}" \
+            --constraint "https://raw.githubusercontent.com/apache/airflow/constraints-${AIRFLOW_VERSION}/constraints-3.12.txt"
+          /tmp/airflow-venv/bin/airflow db migrate
+      - name: Run wholesale_daily
+        env:
+          LOGICAL_DATE: ${{ inputs.logical_date }}
+        run: |
+          LOGICAL_DATE="${LOGICAL_DATE:-$(date -u +%Y-%m-%dT11:00:00+00:00)}"
+          echo "mode=$WHOLESALE_MODE logical_date=$LOGICAL_DATE"
+          /tmp/airflow-venv/bin/airflow dags test wholesale_daily "$LOGICAL_DATE"
+      - name: Publish the run report
+        if: always()
+        run: cat out/reports/*.md >> "$GITHUB_STEP_SUMMARY" || echo "no report produced" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: run-report-${{ github.run_id }}
+          path: out/reports/
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Fail if the pipeline run failed
+        run: |
+          uv run --no-sync python - <<'PY'
+          import sys
+          from sqlalchemy import text
+          from wholesaler.db import get_engine
+          with get_engine().connect() as c:
+              status = c.execute(text("SELECT status FROM ops.pipeline_runs ORDER BY started_at DESC LIMIT 1")).scalar_one()
+          print("latest run:", status)
+          sys.exit(status != "succeeded")
+          PY

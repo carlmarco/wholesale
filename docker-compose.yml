@@ -1,0 +1,21 @@
+# Local PostgreSQL + PostGIS for development and the demo. Airflow runs on GitHub Actions
+# (see .github/workflows/pipeline.yml) or locally with `make airflow-test`.
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_USER: wholesale
+      POSTGRES_PASSWORD: wholesale  # local development only
+      POSTGRES_DB: wholesale
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U wholesale -d wholesale"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+volumes:
+  pgdata:
