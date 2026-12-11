@@ -76,7 +76,9 @@ _INSERT_MANIFEST = text(
 def _distress_parcel_ids(engine: Engine, run: Run) -> list[str]:
     with engine.connect() as conn:
         complete = conn.execute(
-            text("SELECT count(*) FROM ops.source_extracts WHERE run_id = :run_id AND source = ANY(:s)"),
+            text(
+                "SELECT count(*) FROM ops.source_extracts WHERE run_id = :run_id AND source = ANY(:s)"
+            ),
             {"run_id": run.run_id, "s": list(DISTRESS_SOURCES)},
         ).scalar_one()
         if complete != len(DISTRESS_SOURCES):
@@ -151,7 +153,9 @@ def extract_source(
                 duplicates += 1  # first occurrence in page order wins; counted, not stored
                 continue
             seen.add(record_id)
-            rows.append({"source_record_id": record_id, "payload": payload, "payload_sha256": digest})
+            rows.append(
+                {"source_record_id": record_id, "payload": payload, "payload_sha256": digest}
+            )
         if not rows:
             continue
         fetched_at = datetime.now(UTC)
@@ -185,7 +189,4 @@ def extract_source(
         )
     result.rows_in = fetched
     result.rows_out = len(seen)
-    result.metrics.update(
-        {"pages": pages, "duplicates": duplicates, "new_payloads": new_payloads}
-    )
-
+    result.metrics.update({"pages": pages, "duplicates": duplicates, "new_payloads": new_payloads})

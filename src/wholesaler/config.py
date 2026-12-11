@@ -37,7 +37,8 @@ class Settings(BaseSettings):
         default=0.5, description="Fail if a source returns < ratio * previous successful count."
     )
     dq_max_quarantine_ratio: float = Field(
-        default=0.2, description="Fail if more than this share of a source's records is quarantined."
+        default=0.2,
+        description="Fail if more than this share of a source's records is quarantined.",
     )
 
     # Spatial enrichment.

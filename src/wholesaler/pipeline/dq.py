@@ -63,9 +63,20 @@ def run_checks(conn: Connection, run: Run, settings: Settings) -> list[CheckResu
     for source in ALL_SOURCES:
         r = rec.get(source)
         if r is None:
-            results.append(CheckResult("extract_complete", source, "fail", None, None, "no completed extract for this run"))
+            results.append(
+                CheckResult(
+                    "extract_complete",
+                    source,
+                    "fail",
+                    None,
+                    None,
+                    "no completed extract for this run",
+                )
+            )
             continue
-        results.append(CheckResult("extract_complete", source, "pass", None, None, "extract completed"))
+        results.append(
+            CheckResult("extract_complete", source, "pass", None, None, "extract completed")
+        )
 
         # 1. Reconciliation: fetched = staged + quarantined + duplicates.
         accounted = r["staged"] + r["quarantined"] + r["duplicates"]
@@ -107,7 +118,11 @@ def run_checks(conn: Connection, run: Run, settings: Settings) -> list[CheckResu
                 )
             )
         else:
-            results.append(CheckResult("volume_vs_previous", source, "pass", None, None, "no previous successful run"))
+            results.append(
+                CheckResult(
+                    "volume_vs_previous", source, "pass", None, None, "no previous successful run"
+                )
+            )
 
         # 4. Quarantine rate.
         if r["distinct_records"]:
@@ -174,7 +189,9 @@ def run_checks(conn: Connection, run: Run, settings: Settings) -> list[CheckResu
 def dq_gate(engine: Engine, run: Run, settings: Settings) -> list[CheckResult]:
     with engine.begin() as conn:
         results = run_checks(conn, run, settings)
-        conn.execute(text("DELETE FROM ops.dq_results WHERE run_id = :run_id"), {"run_id": run.run_id})
+        conn.execute(
+            text("DELETE FROM ops.dq_results WHERE run_id = :run_id"), {"run_id": run.run_id}
+        )
         for r in results:
             conn.execute(
                 text(

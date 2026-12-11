@@ -86,7 +86,11 @@ class HttpClient:
             if attempt < self._max_attempts:
                 delay = self._delay(attempt, retry_after)
                 log.warning(
-                    "http_retry", source=source, attempt=attempt, error=last_error, delay_s=round(delay, 2)
+                    "http_retry",
+                    source=source,
+                    attempt=attempt,
+                    error=last_error,
+                    delay_s=round(delay, 2),
                 )
                 self._sleep(delay)
 

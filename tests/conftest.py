@@ -15,10 +15,10 @@ from datetime import date
 from pathlib import Path
 
 import pytest
-from alembic import command
 from alembic.config import Config
 from sqlalchemy import Engine, create_engine, make_url, text
 
+from alembic import command
 from wholesaler.config import REPO_ROOT, Mode, Settings
 from wholesaler.pipeline.runs import Run, finish_run, start_run
 from wholesaler.pipeline.steps import StepContext, run_steps
@@ -48,7 +48,8 @@ def database_url() -> Iterator[str]:
     finally:
         with admin_engine.connect() as conn:
             conn.execute(
-                text("SELECT pg_terminate_backend(pid) FROM pg_stat_activity WHERE datname = :n"), {"n": name}
+                text("SELECT pg_terminate_backend(pid) FROM pg_stat_activity WHERE datname = :n"),
+                {"n": name},
             )
             conn.execute(text(f'DROP DATABASE IF EXISTS "{name}"'))
         admin_engine.dispose()
@@ -63,13 +64,17 @@ def engine(database_url: str) -> Iterator[Engine]:
 
 def truncate_all(engine: Engine) -> None:
     with engine.begin() as conn:
-        tables = conn.execute(
-            text(
-                "SELECT format('%I.%I', schemaname, tablename) FROM pg_tables "
-                "WHERE schemaname = ANY(:schemas)"
-            ),
-            {"schemas": list(DATA_SCHEMAS)},
-        ).scalars().all()
+        tables = (
+            conn.execute(
+                text(
+                    "SELECT format('%I.%I', schemaname, tablename) FROM pg_tables "
+                    "WHERE schemaname = ANY(:schemas)"
+                ),
+                {"schemas": list(DATA_SCHEMAS)},
+            )
+            .scalars()
+            .all()
+        )
         conn.execute(text(f"TRUNCATE {', '.join(tables)} RESTART IDENTITY CASCADE"))
 
 
@@ -82,14 +87,26 @@ def db(engine: Engine) -> Engine:
 
 @pytest.fixture
 def settings(database_url: str) -> Settings:
-    return Settings(database_url=database_url, fixtures_dir=FIXTURES, page_size=40, http_backoff_base_s=0.0)
+    return Settings(
+        database_url=database_url, fixtures_dir=FIXTURES, page_size=40, http_backoff_base_s=0.0
+    )
 
 
-def pipeline(engine: Engine, settings: Settings, as_of: date, *, transport=None, steps=("all",), run: Run | None = None) -> Run:
+def pipeline(
+    engine: Engine,
+    settings: Settings,
+    as_of: date,
+    *,
+    transport=None,
+    steps=("all",),
+    run: Run | None = None,
+) -> Run:
     """Run steps like the CLI does: failures mark the run failed and re-raise."""
     run = run or start_run(engine, as_of, Mode.FIXTURES)
     try:
-        run_steps(StepContext(engine=engine, run=run, settings=settings, transport=transport), list(steps))
+        run_steps(
+            StepContext(engine=engine, run=run, settings=settings, transport=transport), list(steps)
+        )
     except Exception as exc:
         finish_run(engine, run.run_id, error=str(exc))
         raise
@@ -112,7 +129,9 @@ def curated_checksums(engine: Engine) -> dict[str, str]:
     with engine.connect() as conn:
         for t in CURATED_TABLES:
             out[t] = conn.execute(
-                text(f"SELECT coalesce(md5(string_agg(x::text, '|' ORDER BY x::text)), 'empty') FROM {t} x")
+                text(
+                    f"SELECT coalesce(md5(string_agg(x::text, '|' ORDER BY x::text)), 'empty') FROM {t} x"
+                )
             ).scalar_one()
     return out
 

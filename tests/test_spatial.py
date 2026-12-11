@@ -14,7 +14,9 @@ RADIUS = 402.336
 ORIGIN = "ST_SetSRID(ST_MakePoint(-81.38, 28.54), 4326)"
 
 
-def put_violation(conn, case_id, metres_north, *, is_open=True, is_current=True, opened=date(2025, 6, 1)):
+def put_violation(
+    conn, case_id, metres_north, *, is_open=True, is_current=True, opened=date(2025, 6, 1)
+):
     conn.execute(
         text(
             f"""
@@ -24,7 +26,14 @@ def put_violation(conn, case_id, metres_north, *, is_open=True, is_current=True,
                     ST_Project({ORIGIN}::geography, :d, 0)::geometry, :as_of, :as_of, :cur)
             """
         ),
-        {"id": case_id, "open": is_open, "opened": opened, "d": metres_north, "as_of": AS_OF, "cur": is_current},
+        {
+            "id": case_id,
+            "open": is_open,
+            "opened": opened,
+            "d": metres_north,
+            "as_of": AS_OF,
+            "cur": is_current,
+        },
     )
 
 
@@ -51,7 +60,9 @@ def scene(db):
 def test_radius_boundary_and_filters(scene):
     with scene.begin() as conn:
         sqlfiles.execute(conn, "curated/proximity.sql", {"as_of": AS_OF, "radius_m": RADIUS})
-        row = conn.execute(text("SELECT * FROM curated.parcel_violation_proximity")).mappings().one()
+        row = (
+            conn.execute(text("SELECT * FROM curated.parcel_violation_proximity")).mappings().one()
+        )
     assert row["n_violations"] == 3  # in_400, in_402, closed_100
     assert row["n_open_violations"] == 2
     assert row["nearest_case_id"] == "closed_100"  # retired and not-yet-opened cases are ignored
@@ -62,7 +73,12 @@ def test_rerun_replaces_rows_for_the_date(scene):
     with scene.begin() as conn:
         for _ in range(2):
             sqlfiles.execute(conn, "curated/proximity.sql", {"as_of": AS_OF, "radius_m": RADIUS})
-        assert conn.execute(text("SELECT count(*) FROM curated.parcel_violation_proximity")).scalar_one() == 1
+        assert (
+            conn.execute(
+                text("SELECT count(*) FROM curated.parcel_violation_proximity")
+            ).scalar_one()
+            == 1
+        )
 
 
 def test_query_shape_can_use_the_geography_gist_index(scene):

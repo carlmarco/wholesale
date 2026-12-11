@@ -123,7 +123,11 @@ def tracked_step(engine: Engine, run: Run, step: str) -> Iterator[StepResult]:
                         "UPDATE ops.pipeline_run_steps SET status = 'failed', finished_at = now(), "
                         "error = :error WHERE run_id = :run_id AND step = :step"
                     ),
-                    {"run_id": run.run_id, "step": step, "error": f"{type(exc).__name__}: {exc}"[:4000]},
+                    {
+                        "run_id": run.run_id,
+                        "step": step,
+                        "error": f"{type(exc).__name__}: {exc}"[:4000],
+                    },
                 )
             log.error("step_failed", error=f"{type(exc).__name__}: {exc}")
             raise

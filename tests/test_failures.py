@@ -10,7 +10,16 @@ import httpx
 import pytest
 from sqlalchemy import text
 
-from tests.conftest import DAY1, DAY2, FIXTURES, curated_checksums, load_snapshot, pipeline, truncate_all, write_snapshot
+from tests.conftest import (
+    DAY1,
+    DAY2,
+    FIXTURES,
+    curated_checksums,
+    load_snapshot,
+    pipeline,
+    truncate_all,
+    write_snapshot,
+)
 from wholesaler.extract.errors import SourceUnavailableError
 from wholesaler.extract.fixtures import FixtureTransport
 from wholesaler.pipeline import sqlfiles
@@ -20,7 +29,9 @@ from wholesaler.pipeline.runs import get_run
 
 def run_status(engine, run_id):
     with engine.connect() as conn:
-        return conn.execute(text("SELECT status, error FROM ops.pipeline_runs WHERE run_id = :r"), {"r": run_id}).one()
+        return conn.execute(
+            text("SELECT status, error FROM ops.pipeline_runs WHERE run_id = :r"), {"r": run_id}
+        ).one()
 
 
 def test_source_outage_fails_the_run_and_leaves_curated_untouched(db, settings):
@@ -37,9 +48,13 @@ def test_source_outage_fails_the_run_and_leaves_curated_untouched(db, settings):
     assert curated_checksums(db) == before
     with db.connect() as conn:
         step = conn.execute(
-            text("SELECT status, error FROM ops.pipeline_run_steps WHERE step = 'extract_foreclosures' ORDER BY started_at DESC LIMIT 1")
+            text(
+                "SELECT status, error FROM ops.pipeline_run_steps WHERE step = 'extract_foreclosures' ORDER BY started_at DESC LIMIT 1"
+            )
         ).one()
-        failed_runs = conn.execute(text("SELECT count(*) FROM ops.pipeline_runs WHERE status = 'failed'")).scalar_one()
+        failed_runs = conn.execute(
+            text("SELECT count(*) FROM ops.pipeline_runs WHERE status = 'failed'")
+        ).scalar_one()
     assert step.status == "failed" and "SourceUnavailableError" in step.error
     assert failed_runs == 1
 
@@ -58,16 +73,24 @@ def test_crash_mid_extract_then_resume_matches_a_clean_run(db, settings):
                 raise RuntimeError("simulated worker crash")
         return None
 
-    crashing = FixtureTransport(FIXTURES / DAY1.isoformat(), before_request=crash_on_third_violation_page)
+    crashing = FixtureTransport(
+        FIXTURES / DAY1.isoformat(), before_request=crash_on_third_violation_page
+    )
     with pytest.raises(RuntimeError, match="simulated worker crash"):
         run = pipeline(db, settings, DAY1, transport=crashing)
     with db.connect() as conn:
         run_id = conn.execute(text("SELECT run_id FROM ops.pipeline_runs")).scalar_one()
         partial = conn.execute(
-            text("SELECT count(*) FROM raw.extract_manifest WHERE run_id = :r AND source = 'code_violations'"), {"r": run_id}
+            text(
+                "SELECT count(*) FROM raw.extract_manifest WHERE run_id = :r AND source = 'code_violations'"
+            ),
+            {"r": run_id},
         ).scalar_one()
         complete = conn.execute(
-            text("SELECT count(*) FROM ops.source_extracts WHERE run_id = :r AND source = 'code_violations'"), {"r": run_id}
+            text(
+                "SELECT count(*) FROM ops.source_extracts WHERE run_id = :r AND source = 'code_violations'"
+            ),
+            {"r": run_id},
         ).scalar_one()
     assert partial == 2 * settings.page_size  # two pages landed before the crash
     assert complete == 0  # ...and the extract is not marked complete
@@ -77,7 +100,10 @@ def test_crash_mid_extract_then_resume_matches_a_clean_run(db, settings):
     assert curated_checksums(db) == clean
     with db.connect() as conn:
         attempts = conn.execute(
-            text("SELECT attempt FROM ops.pipeline_run_steps WHERE run_id = :r AND step = 'extract_code_violations'"), {"r": run_id}
+            text(
+                "SELECT attempt FROM ops.pipeline_run_steps WHERE run_id = :r AND step = 'extract_code_violations'"
+            ),
+            {"r": run_id},
         ).scalar_one()
     assert attempts == 2
 
@@ -91,7 +117,13 @@ def test_publish_failure_rolls_back_every_curated_table(db, settings, monkeypatc
     def failing_load(name):
         sql = real_load(name)
         # Fail after dim_parcel, the events and the violations have been written.
-        return sql.replace("INSERT INTO ops.publications", "SELECT 1/0;\n\nINSERT INTO ops.publications") if name == "curated/publish.sql" else sql
+        return (
+            sql.replace(
+                "INSERT INTO ops.publications", "SELECT 1/0;\n\nINSERT INTO ops.publications"
+            )
+            if name == "curated/publish.sql"
+            else sql
+        )
 
     monkeypatch.setattr(sqlfiles, "load", failing_load)
     with pytest.raises(Exception, match="division by zero"):
@@ -100,7 +132,9 @@ def test_publish_failure_rolls_back_every_curated_table(db, settings, monkeypatc
 
     monkeypatch.setattr(sqlfiles, "load", real_load)
     with db.connect() as conn:
-        run_id = conn.execute(text("SELECT run_id FROM ops.pipeline_runs WHERE as_of_date = :d"), {"d": DAY2}).scalar_one()
+        run_id = conn.execute(
+            text("SELECT run_id FROM ops.pipeline_runs WHERE as_of_date = :d"), {"d": DAY2}
+        ).scalar_one()
     run = get_run(db, run_id)
     pipeline(db, settings, DAY2, steps=("publish", "enrich_spatial", "score"), run=run)
     assert run_status(db, run_id).status == "succeeded"
@@ -142,7 +176,13 @@ def test_schema_drift_renamed_field_is_quarantined_and_blocks(db, settings, tmp_
     with pytest.raises(DQGateFailedError, match=r"quarantine_ratio\[tax_sales\]"):
         pipeline(db, settings, DAY1)
     with db.connect() as conn:
-        rules = conn.execute(text("SELECT DISTINCT rule FROM ops.quarantine WHERE source = 'tax_sales'")).scalars().all()
+        rules = (
+            conn.execute(
+                text("SELECT DISTINCT rule FROM ops.quarantine WHERE source = 'tax_sales'")
+            )
+            .scalars()
+            .all()
+        )
     assert rules == ["invalid_parcel_id"]
 
 
@@ -154,7 +194,9 @@ def test_schema_drift_new_field_is_preserved_in_raw(db, settings, tmp_path):
     pipeline(db, settings, DAY1)
     with db.connect() as conn:
         n = conn.execute(
-            text("SELECT count(*) FROM raw.source_records WHERE source = 'foreclosures' AND payload->'attributes' ? 'NEW_SOURCE_FIELD'")
+            text(
+                "SELECT count(*) FROM raw.source_records WHERE source = 'foreclosures' AND payload->'attributes' ? 'NEW_SOURCE_FIELD'"
+            )
         ).scalar_one()
     assert n == len(data["foreclosures"])
 

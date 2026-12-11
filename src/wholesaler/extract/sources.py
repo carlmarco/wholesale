@@ -37,7 +37,11 @@ def _tax_sale_id(p: Payload) -> str | None:
 
 def _foreclosure_id(p: Payload) -> str | None:
     a = _attrs(p)
-    parcel, rtype, recorded = a.get("PARCEL_NUMBER"), a.get("RECORD_TYPE_DESCRIPTION"), a.get("RECORDING_DATE")
+    parcel, rtype, recorded = (
+        a.get("PARCEL_NUMBER"),
+        a.get("RECORD_TYPE_DESCRIPTION"),
+        a.get("RECORDING_DATE"),
+    )
     if parcel and rtype and recorded is not None:
         return f"{str(parcel).strip()}|{rtype}|{recorded}"
     # No natural key: fall back to the server object id (stable only within one publication).
@@ -147,7 +151,9 @@ def arcgis_pages(
     """Page through an ArcGIS query endpoint with resultOffset and reconcile against the count."""
     count_body = _arcgis_check(
         spec.name,
-        client.get_json(spec.name, spec.url, {"where": where, "returnCountOnly": "true", "f": "json"}),
+        client.get_json(
+            spec.name, spec.url, {"where": where, "returnCountOnly": "true", "f": "json"}
+        ),
     )
     if not isinstance(count_body.get("count"), int):
         raise SourceSchemaError(spec.name, f"count query returned {count_body!r}")
@@ -182,7 +188,9 @@ def arcgis_pages(
             break
 
     if fetched != expected:
-        raise SourceIncompleteError(spec.name, f"server reported {expected} records, fetched {fetched}")
+        raise SourceIncompleteError(
+            spec.name, f"server reported {expected} records, fetched {fetched}"
+        )
 
 
 def parcel_where_clauses(parcel_ids: Sequence[str], chunk_size: int = 100) -> Iterator[str]:
@@ -241,4 +249,6 @@ def socrata_pages(
             break
 
     if fetched != expected:
-        raise SourceIncompleteError(spec.name, f"server reported {expected} records, fetched {fetched}")
+        raise SourceIncompleteError(
+            spec.name, f"server reported {expected} records, fetched {fetched}"
+        )

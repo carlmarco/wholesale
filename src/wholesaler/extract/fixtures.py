@@ -33,9 +33,15 @@ class SnapshotNotFoundError(LookupError):
 
 
 def resolve_snapshot_dir(fixtures_dir: Path, as_of: date) -> Path:
-    candidates = sorted(
-        p for p in fixtures_dir.iterdir() if p.is_dir() and re.fullmatch(r"\d{4}-\d{2}-\d{2}", p.name)
-    ) if fixtures_dir.exists() else []
+    candidates = (
+        sorted(
+            p
+            for p in fixtures_dir.iterdir()
+            if p.is_dir() and re.fullmatch(r"\d{4}-\d{2}-\d{2}", p.name)
+        )
+        if fixtures_dir.exists()
+        else []
+    )
     eligible = [p for p in candidates if date.fromisoformat(p.name) <= as_of]
     if not eligible:
         raise SnapshotNotFoundError(f"no snapshot in {fixtures_dir} dated on or before {as_of}")
@@ -91,7 +97,9 @@ class FixtureTransport(httpx.BaseTransport):
         if where != "1=1":
             m = _IN_CLAUSE.match(where)
             if not m:
-                return httpx.Response(200, json={"error": {"code": 400, "message": f"unsupported where {where!r}"}})
+                return httpx.Response(
+                    200, json={"error": {"code": 400, "message": f"unsupported where {where!r}"}}
+                )
             wanted = {v.strip().strip("'") for v in m.group(1).split(",")}
             records = [r for r in records if str(_attrs(r).get("PARCEL")) in wanted]
         if params.get("returnCountOnly") == "true":
@@ -101,7 +109,15 @@ class FixtureTransport(httpx.BaseTransport):
         page = records[offset : offset + limit]
         exceeded = offset + limit < len(records)
         if params.get("f") == "geojson":
-            body = {"type": "FeatureCollection", "features": page, "properties": {"exceededTransferLimit": exceeded}} if exceeded else {"type": "FeatureCollection", "features": page}
+            body = (
+                {
+                    "type": "FeatureCollection",
+                    "features": page,
+                    "properties": {"exceededTransferLimit": exceeded},
+                }
+                if exceeded
+                else {"type": "FeatureCollection", "features": page}
+            )
         else:
             body = {"features": page, "exceededTransferLimit": exceeded}
         return httpx.Response(200, json=body)

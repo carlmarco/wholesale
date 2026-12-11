@@ -27,7 +27,7 @@ from pathlib import Path
 from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
-from wholesaler.parcel_id import normalize_parcel_id  # noqa: E402
+from wholesaler.parcel_id import normalize_parcel_id
 
 EARTH_M_PER_DEG_LAT = 111_320.0
 
@@ -39,7 +39,9 @@ class Pseudonymizer:
         self._used: set[str] = set()
 
     def _h(self, label: str, value: str) -> int:
-        return int.from_bytes(hmac.new(self.key, f"{label}\x00{value}".encode(), hashlib.sha256).digest()[:8], "big")
+        return int.from_bytes(
+            hmac.new(self.key, f"{label}\x00{value}".encode(), hashlib.sha256).digest()[:8], "big"
+        )
 
     def unit(self, label: str, value: str) -> float:
         return self._h(label, value) / 2**64
@@ -108,7 +110,9 @@ def pseudonymize_day(p: Pseudonymizer, src: Path, dst: Path) -> dict[str, int]:
         doc = json.loads(path.read_text())
         source, records = doc["source"], doc["records"]
         out = [transform(p, source, r) for r in records]
-        (dst / path.name).write_text(json.dumps({"source": source, "records": out}, indent=1, sort_keys=True) + "\n")
+        (dst / path.name).write_text(
+            json.dumps({"source": source, "records": out}, indent=1, sort_keys=True) + "\n"
+        )
         counts[source] = len(out)
     return counts
 
@@ -148,7 +152,15 @@ def transform(p: Pseudonymizer, source: str, r: dict) -> dict:
         for f in ("NAME1", "NAME2"):
             if f in a:
                 a[f] = p.synthetic("owner", a.get(f))
-        for f in ("LAND_MKT", "BLDG_MKT", "XFOB_MKT", "TOTAL_MKT", "TOTAL_ASSD", "TAXABLE", "TAXES"):
+        for f in (
+            "LAND_MKT",
+            "BLDG_MKT",
+            "XFOB_MKT",
+            "TOTAL_MKT",
+            "TOTAL_ASSD",
+            "TAXABLE",
+            "TAXES",
+        ):
             a[f] = p.scale(a.get(f), key, "value")  # one factor per parcel keeps totals consistent
         if a.get("LONGITUDE") is not None and a.get("LATITUDE") is not None:
             a["LONGITUDE"], a["LATITUDE"] = p.jitter(key, a["LONGITUDE"], a["LATITUDE"])

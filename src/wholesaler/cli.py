@@ -1,9 +1,9 @@
 """``wholesale`` command line entry point.
 
-    wholesale begin  --as-of 2026-12-01 --mode fixtures          # prints a new run_id
-    wholesale run    --as-of 2026-12-01 --mode fixtures          # all steps, new run
-    wholesale run    --run-id <uuid> --steps stage,dq_gate        # resume / single steps
-    wholesale report --run-id <uuid> --format md
+wholesale begin  --as-of 2026-12-01 --mode fixtures          # prints a new run_id
+wholesale run    --as-of 2026-12-01 --mode fixtures          # all steps, new run
+wholesale run    --run-id <uuid> --steps stage,dq_gate        # resume / single steps
+wholesale report --run-id <uuid> --format md
 """
 
 from __future__ import annotations
@@ -26,9 +26,13 @@ FINAL_STEP = STEP_ORDER[-1]
 
 
 def _parser() -> argparse.ArgumentParser:
-    p = argparse.ArgumentParser(prog="wholesale", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p = argparse.ArgumentParser(
+        prog="wholesale", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
+    )
     p.add_argument("--log-level", default="INFO")
-    p.add_argument("--console-logs", action="store_true", help="human-readable logs instead of JSON")
+    p.add_argument(
+        "--console-logs", action="store_true", help="human-readable logs instead of JSON"
+    )
     sub = p.add_subparsers(dest="command", required=True)
 
     b = sub.add_parser("begin", help="create a run and print its run_id")
@@ -40,11 +44,16 @@ def _parser() -> argparse.ArgumentParser:
     g.add_argument("--as-of", type=date.fromisoformat, help="start a new run for this logical date")
     g.add_argument("--run-id", type=uuid.UUID, help="continue an existing run")
     r.add_argument("--mode", type=Mode, choices=list(Mode), default=Mode.FIXTURES)
-    r.add_argument("--steps", default="all", help=f"comma-separated: extract, all, or any of {', '.join(STEP_ORDER)}")
+    r.add_argument(
+        "--steps",
+        default="all",
+        help=f"comma-separated: extract, all, or any of {', '.join(STEP_ORDER)}",
+    )
 
     rep = sub.add_parser("report", help="print a counts-only report for a run")
     rep.add_argument("--run-id", type=uuid.UUID, required=True)
     rep.add_argument("--format", choices=["json", "md"], default="md")
+    rep.add_argument("--output", help="write the report to this file instead of stdout")
     return p
 
 
@@ -61,7 +70,16 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.command == "report":
         report = run_report(engine, args.run_id)
-        print(json.dumps(report, default=str, indent=2) if args.format == "json" else to_markdown(report))
+        rendered = (
+            json.dumps(report, default=str, indent=2)
+            if args.format == "json"
+            else to_markdown(report)
+        )
+        if args.output:
+            with open(args.output, "w", encoding="utf-8") as fh:
+                fh.write(rendered + "\n")
+        else:
+            print(rendered)
         return 0
 
     steps = expand_steps([s.strip() for s in args.steps.split(",") if s.strip()])

@@ -56,7 +56,10 @@ def load(path: Path) -> list[dict]:
 def dedupe(records: list[dict], key: str) -> list[dict]:
     seen, out = set(), []
     for r in records:
-        k = json.dumps({kk: r.get(kk) for kk in (key, "recording_date", "record_type_description")}, sort_keys=True)
+        k = json.dumps(
+            {kk: r.get(kk) for kk in (key, "recording_date", "record_type_description")},
+            sort_keys=True,
+        )
         if k not in seen:
             seen.add(k)
             out.append(r)
@@ -140,10 +143,21 @@ def parcel_feature(r: dict, oid: int, parcel: str | None = None) -> dict:
 CASE_TYPES = ["Housing", "Lot", "Zoning", "Nuisance Abatement", "Sign", "Commercial"]
 OPEN_STATUSES = ["Open", "Hearing Scheduled", "Notice Issued"]
 CLOSED_STATUSES = ["Closed", "Complied"]
-STREETS = ["W CHURCH ST", "N ORANGE BLVD", "S KIRKMAN RD", "W COLONIAL DR", "E ROBINSON ST", "CARTER ST", "MERCY DR", "PARRAMORE AVE"]
+STREETS = [
+    "W CHURCH ST",
+    "N ORANGE BLVD",
+    "S KIRKMAN RD",
+    "W COLONIAL DR",
+    "E ROBINSON ST",
+    "CARTER ST",
+    "MERCY DR",
+    "PARRAMORE AVE",
+]
 
 
-def violation_row(rng: random.Random, n: int, lon: float, lat: float, opened: date, status: str) -> dict:
+def violation_row(
+    rng: random.Random, n: int, lon: float, lat: float, opened: date, status: str
+) -> dict:
     x, y = TO_STATE_PLANE.transform(lon, lat)
     return {
         "apno": f"CE{opened.year % 100:02d}-{n:06d}",
@@ -183,13 +197,23 @@ def main() -> None:
     args = ap.parse_args()
     rng = random.Random(SEED)
 
-    tax = load(args.legacy_dir / "test_dir_tax_sales.json") + load(args.legacy_dir / "data_test_tax_sales.json")
+    tax = load(args.legacy_dir / "test_dir_tax_sales.json") + load(
+        args.legacy_dir / "data_test_tax_sales.json"
+    )
     tax = list({r["tda_number"]: r for r in tax}.values())
-    fc = load(args.legacy_dir / "test_dir_foreclosures.json") + load(args.legacy_dir / "data_test_foreclosures.json")
+    fc = load(args.legacy_dir / "test_dir_foreclosures.json") + load(
+        args.legacy_dir / "data_test_foreclosures.json"
+    )
     fc = dedupe(fc, "parcel_number")
-    parcels = list({r["parcel_number"]: r for r in load(args.legacy_dir / "data_test_properties.json")}.values())
+    parcels = list(
+        {
+            r["parcel_number"]: r for r in load(args.legacy_dir / "data_test_properties.json")
+        }.values()
+    )
 
-    tax_features = [tax_sale_feature(r, i + 1) for i, r in enumerate(sorted(tax, key=lambda r: r["tda_number"]))]
+    tax_features = [
+        tax_sale_feature(r, i + 1) for i, r in enumerate(sorted(tax, key=lambda r: r["tda_number"]))
+    ]
     fc_features = [foreclosure_feature(r, i + 1) for i, r in enumerate(fc)]
     parcel_features = [parcel_feature(r, i + 1) for i, r in enumerate(parcels)]
 
@@ -209,11 +233,16 @@ def main() -> None:
     anchors = [(r["longitude"], r["latitude"]) for r in fc + tax if r.get("longitude")]
     violations = synth_violations(rng, anchors, 600)
 
-    day1 = {"tax_sales": tax_features, "foreclosures": fc_features, "parcels": parcel_features, "code_violations": violations}
+    day1 = {
+        "tax_sales": tax_features,
+        "foreclosures": fc_features,
+        "parcels": parcel_features,
+        "code_violations": violations,
+    }
 
     # Synthetic day 2: retire, add, change and duplicate records.
     day2 = copy.deepcopy(day1)
-    day2["tax_sales"] = day2["tax_sales"][2:]                       # 2 applications redeemed
+    day2["tax_sales"] = day2["tax_sales"][2:]  # 2 applications redeemed
     active = [f for f in day2["tax_sales"] if f["properties"]["USER_Deed_Status"] == "Active Sale"]
     if active:
         active[0]["properties"]["USER_Deed_Status"] = "Lands Available"  # 1 status change
@@ -221,7 +250,7 @@ def main() -> None:
     retired = {id(f) for f in with_parcel[:3]}
     day2["foreclosures"] = [f for f in day2["foreclosures"] if id(f) not in retired]  # 3 dismissed
     next_oid = max(f["attributes"]["OBJECTID"] for f in day2["foreclosures"]) + 1
-    for i, base in enumerate(with_parcel[10:12]):                   # 2 new filings
+    for i, base in enumerate(with_parcel[10:12]):  # 2 new filings
         new = copy.deepcopy(base)
         new["attributes"]["OBJECTID"] = next_oid + i
         new["attributes"]["RECORD_TYPE_DESCRIPTION"] = "Notice of Foreclosure"
@@ -244,7 +273,9 @@ def main() -> None:
         d = args.out / day.isoformat()
         d.mkdir(parents=True, exist_ok=True)
         for source, records in data.items():
-            (d / f"{source}.json").write_text(json.dumps({"source": source, "records": records}, indent=1))
+            (d / f"{source}.json").write_text(
+                json.dumps({"source": source, "records": records}, indent=1)
+            )
         print(day, {k: len(v) for k, v in data.items()})
 
 

@@ -14,12 +14,20 @@ def client_for(responses, sleeps):
             raise item
         return item
 
-    return HttpClient(transport=httpx.MockTransport(handler), max_attempts=3, backoff_base_s=0.5, sleep=sleeps.append)
+    return HttpClient(
+        transport=httpx.MockTransport(handler),
+        max_attempts=3,
+        backoff_base_s=0.5,
+        sleep=sleeps.append,
+    )
 
 
 def test_retries_transient_failures_then_succeeds():
     sleeps = []
-    c = client_for([httpx.Response(503), httpx.ConnectError("boom"), httpx.Response(200, json={"ok": 1})], sleeps)
+    c = client_for(
+        [httpx.Response(503), httpx.ConnectError("boom"), httpx.Response(200, json={"ok": 1})],
+        sleeps,
+    )
     assert c.get_json("s", "https://x/y", {}) == {"ok": 1}
     assert len(sleeps) == 2
 
@@ -34,7 +42,9 @@ def test_gives_up_with_typed_error_instead_of_returning_empty():
 
 def test_honours_retry_after():
     sleeps = []
-    c = client_for([httpx.Response(429, headers={"Retry-After": "7"}), httpx.Response(200, json=[])], sleeps)
+    c = client_for(
+        [httpx.Response(429, headers={"Retry-After": "7"}), httpx.Response(200, json=[])], sleeps
+    )
     c.get_json("s", "https://x/y", {})
     assert sleeps == [7.0]
 

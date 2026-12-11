@@ -34,7 +34,9 @@ class StepContext:
     def http_client(self) -> HttpClient:
         transport = self.transport
         if transport is None and self.run.mode is Mode.FIXTURES:
-            transport = FixtureTransport(resolve_snapshot_dir(self.settings.fixtures_dir, self.run.as_of))
+            transport = FixtureTransport(
+                resolve_snapshot_dir(self.settings.fixtures_dir, self.run.as_of)
+            )
         return HttpClient(
             transport=transport,
             timeout_s=self.settings.http_timeout_s,
@@ -58,19 +60,28 @@ def _extract(source: str) -> Callable[[StepContext, StepResult], None]:
 def stage(ctx: StepContext, result: StepResult) -> None:
     """All four sources in one transaction: staging for a run is all-or-nothing."""
     with ctx.engine.begin() as conn:
-        missing = conn.execute(
-            text(
-                "SELECT s FROM unnest(CAST(:sources AS text[])) s "
-                "WHERE NOT EXISTS (SELECT 1 FROM ops.source_extracts e WHERE e.run_id = :run_id AND e.source = s)"
-            ),
-            {"run_id": ctx.run.run_id, "sources": [TAX_SALES, FORECLOSURES, CODE_VIOLATIONS, PARCELS]},
-        ).scalars().all()
+        missing = (
+            conn.execute(
+                text(
+                    "SELECT s FROM unnest(CAST(:sources AS text[])) s "
+                    "WHERE NOT EXISTS (SELECT 1 FROM ops.source_extracts e WHERE e.run_id = :run_id AND e.source = s)"
+                ),
+                {
+                    "run_id": ctx.run.run_id,
+                    "sources": [TAX_SALES, FORECLOSURES, CODE_VIOLATIONS, PARCELS],
+                },
+            )
+            .scalars()
+            .all()
+        )
         if missing:
             raise StepOrderError(f"cannot stage: extract not complete for {missing}")
         for source in (TAX_SALES, FORECLOSURES, PARCELS, CODE_VIOLATIONS):
             sqlfiles.execute(conn, f"staging/{source}.sql", _params(ctx))
         rows = conn.execute(
-            text("SELECT source, staged, quarantined FROM ops.v_reconciliation WHERE run_id = :run_id"),
+            text(
+                "SELECT source, staged, quarantined FROM ops.v_reconciliation WHERE run_id = :run_id"
+            ),
             {"run_id": ctx.run.run_id},
         ).all()
     result.rows_out = sum(r.staged for r in rows)
@@ -104,23 +115,28 @@ def publish(ctx: StepContext, result: StepResult) -> None:
         if watermark is not None and ctx.run.as_of < watermark:
             raise StepOrderError(f"cannot publish {ctx.run.as_of}: already published {watermark}")
         sqlfiles.execute(conn, "curated/publish.sql", _params(ctx))
-        counts = conn.execute(
-            text(
-                """
+        counts = (
+            conn.execute(
+                text(
+                    """
                 SELECT (SELECT count(*) FROM curated.dim_parcel)                                 AS parcels,
                        (SELECT count(*) FROM curated.fct_distress_event WHERE is_current)        AS current_events,
                        (SELECT count(*) FROM curated.fct_distress_event WHERE NOT is_current)    AS retired_events,
                        (SELECT count(*) FROM curated.code_violation WHERE is_current)            AS current_violations
                 """
+                )
             )
-        ).mappings().one()
+            .mappings()
+            .one()
+        )
     result.rows_out = counts["parcels"]
     result.metrics = dict(counts)
 
 
 def _require_published(conn, ctx: StepContext, what: str) -> None:
     ok = conn.execute(
-        text("SELECT count(*) FROM ops.publications WHERE as_of_date = :as_of"), {"as_of": ctx.run.as_of}
+        text("SELECT count(*) FROM ops.publications WHERE as_of_date = :as_of"),
+        {"as_of": ctx.run.as_of},
     ).scalar_one()
     if not ok:
         raise StepOrderError(f"cannot {what}: nothing published for {ctx.run.as_of}")
@@ -130,7 +146,9 @@ def enrich_spatial(ctx: StepContext, result: StepResult) -> None:
     with ctx.engine.begin() as conn:
         _require_published(conn, ctx, "enrich")
         counts = sqlfiles.execute(
-            conn, "curated/proximity.sql", {**_params(ctx), "radius_m": ctx.settings.proximity_radius_m}
+            conn,
+            "curated/proximity.sql",
+            {**_params(ctx), "radius_m": ctx.settings.proximity_radius_m},
         )
     result.rows_out = counts[-1]
 
@@ -139,16 +157,22 @@ def score(ctx: StepContext, result: StepResult) -> None:
     with ctx.engine.begin() as conn:
         _require_published(conn, ctx, "score")
         has_prox = conn.execute(
-            text("SELECT count(*) FROM curated.parcel_violation_proximity WHERE as_of_date = :as_of"),
+            text(
+                "SELECT count(*) FROM curated.parcel_violation_proximity WHERE as_of_date = :as_of"
+            ),
             {"as_of": ctx.run.as_of},
         ).scalar_one()
-        has_geom = conn.execute(text("SELECT count(*) FROM curated.dim_parcel WHERE geom IS NOT NULL")).scalar_one()
+        has_geom = conn.execute(
+            text("SELECT count(*) FROM curated.dim_parcel WHERE geom IS NOT NULL")
+        ).scalar_one()
         if has_geom and not has_prox:
             raise StepOrderError("cannot score: run enrich_spatial for this as_of first")
         counts = sqlfiles.execute(conn, "curated/score.sql", _params(ctx))
         tiers = dict(
             conn.execute(
-                text("SELECT tier, count(*) FROM curated.lead_score_daily WHERE as_of_date = :as_of GROUP BY tier"),
+                text(
+                    "SELECT tier, count(*) FROM curated.lead_score_daily WHERE as_of_date = :as_of GROUP BY tier"
+                ),
                 {"as_of": ctx.run.as_of},
             ).all()
         )
@@ -169,7 +193,12 @@ STEPS: dict[str, Callable[[StepContext, StepResult], None]] = {
 }
 STEP_ORDER: tuple[str, ...] = tuple(STEPS)
 GROUPS: dict[str, tuple[str, ...]] = {
-    "extract": ("extract_tax_sales", "extract_foreclosures", "extract_code_violations", "extract_parcels"),
+    "extract": (
+        "extract_tax_sales",
+        "extract_foreclosures",
+        "extract_code_violations",
+        "extract_parcels",
+    ),
     "all": STEP_ORDER,
 }
 
@@ -180,7 +209,9 @@ def expand_steps(names: Sequence[str]) -> list[str]:
         expanded = GROUPS.get(name, (name,))
         for step in expanded:
             if step not in STEPS:
-                raise ValueError(f"unknown step {step!r}; choose from {', '.join([*GROUPS, *STEPS])}")
+                raise ValueError(
+                    f"unknown step {step!r}; choose from {', '.join([*GROUPS, *STEPS])}"
+                )
             if step not in out:
                 out.append(step)
     return sorted(out, key=STEP_ORDER.index)

@@ -3,7 +3,11 @@ import pytest
 
 from tests.conftest import DAY1, FIXTURES, load_snapshot
 from wholesaler.extract.errors import SourceIncompleteError, SourceSchemaError
-from wholesaler.extract.fixtures import FixtureTransport, SnapshotNotFoundError, resolve_snapshot_dir
+from wholesaler.extract.fixtures import (
+    FixtureTransport,
+    SnapshotNotFoundError,
+    resolve_snapshot_dir,
+)
 from wholesaler.extract.http import HttpClient
 from wholesaler.extract.sources import (
     FORECLOSURES,
@@ -29,7 +33,11 @@ def test_arcgis_paging_consumes_every_page():
     expected = len(load_snapshot(DAY1)[FORECLOSURES])
     assert sum(len(p) for p in pages) == expected
     assert len(pages) == -(-expected // 25)
-    offsets = [r.url.params.get("resultOffset") for r in transport.requests if "resultOffset" in r.url.params]
+    offsets = [
+        r.url.params.get("resultOffset")
+        for r in transport.requests
+        if "resultOffset" in r.url.params
+    ]
     assert offsets == [str(i * 25) for i in range(len(pages))]
 
 
@@ -53,7 +61,9 @@ def test_count_mismatch_is_detected():
 def test_arcgis_error_payload_with_http_200_is_an_error():
     def error_body(request):
         if request.url.params.get("returnCountOnly") != "true":
-            return httpx.Response(200, json={"error": {"code": 500, "message": "Error performing query"}})
+            return httpx.Response(
+                200, json={"error": {"code": 500, "message": "Error performing query"}}
+            )
         return None
 
     client, _ = fixture_client(before_request=error_body)
@@ -65,7 +75,9 @@ def test_pii_fields_never_leave_the_extractor():
     client, _ = fixture_client()
     for page in arcgis_pages(client, SOURCES[FORECLOSURES], page_size=50):
         for record in page:
-            assert not {"BORROWERS_NAME", "TRUSTEE_NAME", "LENDER_PHONE"} & record["attributes"].keys()
+            assert (
+                not {"BORROWERS_NAME", "TRUSTEE_NAME", "LENDER_PHONE"} & record["attributes"].keys()
+            )
 
 
 def test_strip_pii_is_a_copy():
@@ -76,7 +88,9 @@ def test_strip_pii_is_a_copy():
 
 
 def test_parcel_where_clauses_only_contain_validated_ids():
-    clauses = list(parcel_where_clauses(["282229885002050", "x' OR '1'='1", "282229885002050"], chunk_size=1))
+    clauses = list(
+        parcel_where_clauses(["282229885002050", "x' OR '1'='1", "282229885002050"], chunk_size=1)
+    )
     assert clauses == ["PARCEL IN ('282229885002050')"]
 
 
@@ -85,7 +99,9 @@ def test_socrata_paging_and_window():
     where = socrata_where(DAY1, 365)
     pages = list(socrata_pages(client, SOURCES["code_violations"], where=where, page_size=100))
     assert sum(len(p) for p in pages) == len(load_snapshot(DAY1)["code_violations"])
-    assert all(r.url.params.get("$order") == ":id" for r in transport.requests if "$offset" in r.url.params)
+    assert all(
+        r.url.params.get("$order") == ":id" for r in transport.requests if "$offset" in r.url.params
+    )
 
 
 def test_snapshot_resolution(tmp_path):

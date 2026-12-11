@@ -24,7 +24,9 @@ def statements(sql: str) -> list[str]:
     parts = _SPLIT.split(sql + "\n")
     out = []
     for part in parts:
-        body = "\n".join(line for line in part.splitlines() if not line.strip().startswith("--")).strip()
+        body = "\n".join(
+            line for line in part.splitlines() if not line.strip().startswith("--")
+        ).strip()
         if body:
             out.append(body)
     return out

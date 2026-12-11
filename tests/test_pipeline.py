@@ -17,10 +17,23 @@ def scalar(engine, sql, **params):
 def test_full_run_reconciles_every_source(db, settings):
     run = pipeline(db, settings, DAY1)
     with db.connect() as conn:
-        rows = conn.execute(text("SELECT * FROM ops.v_reconciliation WHERE run_id = :r"), {"r": run.run_id}).mappings().all()
-        status = conn.execute(text("SELECT status FROM ops.pipeline_runs WHERE run_id = :r"), {"r": run.run_id}).scalar_one()
+        rows = (
+            conn.execute(
+                text("SELECT * FROM ops.v_reconciliation WHERE run_id = :r"), {"r": run.run_id}
+            )
+            .mappings()
+            .all()
+        )
+        status = conn.execute(
+            text("SELECT status FROM ops.pipeline_runs WHERE run_id = :r"), {"r": run.run_id}
+        ).scalar_one()
     assert status == "succeeded"
-    assert {r["source"] for r in rows} == {"tax_sales", "foreclosures", "parcels", "code_violations"}
+    assert {r["source"] for r in rows} == {
+        "tax_sales",
+        "foreclosures",
+        "parcels",
+        "code_violations",
+    }
     for r in rows:
         assert r["fetched"] == r["staged"] + r["quarantined"] + r["duplicates"], r
         assert r["balanced"]
@@ -31,7 +44,9 @@ def test_known_defects_are_quarantined_with_a_rule(db, settings):
     with db.connect() as conn:
         rules = dict(
             conn.execute(
-                text("SELECT source || ':' || rule, count(*) FROM ops.quarantine WHERE run_id = :r GROUP BY 1"),
+                text(
+                    "SELECT source || ':' || rule, count(*) FROM ops.quarantine WHERE run_id = :r GROUP BY 1"
+                ),
                 {"r": run.run_id},
             ).all()
         )
@@ -46,7 +61,13 @@ def test_rerunning_the_same_as_of_is_a_no_op_on_curated(db, settings):
     pipeline(db, settings, DAY1)
     assert curated_checksums(db) == first
     # And raw stored nothing new: every payload was already known.
-    assert scalar(db, "SELECT count(*) FROM raw.source_records WHERE first_run_id <> (SELECT run_id FROM ops.pipeline_runs ORDER BY started_at LIMIT 1)") == 0
+    assert (
+        scalar(
+            db,
+            "SELECT count(*) FROM raw.source_records WHERE first_run_id <> (SELECT run_id FROM ops.pipeline_runs ORDER BY started_at LIMIT 1)",
+        )
+        == 0
+    )
 
 
 def test_snapshot_diff_retires_missing_events_and_keeps_history(db, settings):
@@ -55,15 +76,20 @@ def test_snapshot_diff_retires_missing_events_and_keeps_history(db, settings):
     pipeline(db, settings, DAY2)
     with db.connect() as conn:
         retired = conn.execute(
-            text("SELECT source, count(*) FROM curated.fct_distress_event WHERE NOT is_current GROUP BY source")
+            text(
+                "SELECT source, count(*) FROM curated.fct_distress_event WHERE NOT is_current GROUP BY source"
+            )
         ).all()
         retired = dict(retired)
         stale = conn.execute(
-            text("SELECT count(*) FROM curated.fct_distress_event WHERE NOT is_current AND last_seen_as_of <> :d1"),
+            text(
+                "SELECT count(*) FROM curated.fct_distress_event WHERE NOT is_current AND last_seen_as_of <> :d1"
+            ),
             {"d1": DAY1},
         ).scalar_one()
         new = conn.execute(
-            text("SELECT count(*) FROM curated.fct_distress_event WHERE first_seen_as_of = :d2"), {"d2": DAY2}
+            text("SELECT count(*) FROM curated.fct_distress_event WHERE first_seen_as_of = :d2"),
+            {"d2": DAY2},
         ).scalar_one()
     # Fixture day 2 drops 2 tax deed applications and 3 foreclosure filings, adds 2 filings.
     assert retired == {"tax_sales": 2, "foreclosures": 3}
@@ -77,8 +103,18 @@ def test_changed_payloads_are_stored_once_and_unchanged_ones_not_at_all(db, sett
     before = scalar(db, "SELECT count(*) FROM raw.source_records")
     run2 = pipeline(db, settings, DAY2)
     with db.connect() as conn:
-        new = dict(conn.execute(text("SELECT source, new_payloads FROM ops.source_extracts WHERE run_id = :r"), {"r": run2.run_id}).all())
-        dupes = conn.execute(text("SELECT duplicates FROM ops.source_extracts WHERE run_id = :r AND source = 'foreclosures'"), {"r": run2.run_id}).scalar_one()
+        new = dict(
+            conn.execute(
+                text("SELECT source, new_payloads FROM ops.source_extracts WHERE run_id = :r"),
+                {"r": run2.run_id},
+            ).all()
+        )
+        dupes = conn.execute(
+            text(
+                "SELECT duplicates FROM ops.source_extracts WHERE run_id = :r AND source = 'foreclosures'"
+            ),
+            {"r": run2.run_id},
+        ).scalar_one()
     assert new["tax_sales"] == 1  # one deed status change
     assert new["foreclosures"] == 2  # two new filings
     assert new["code_violations"] == 10 + 15  # ten closed, fifteen new
@@ -89,12 +125,15 @@ def test_changed_payloads_are_stored_once_and_unchanged_ones_not_at_all(db, sett
 def test_status_change_is_reflected_in_curated(db, settings):
     pipeline(db, settings, DAY1)
     pipeline(db, settings, DAY2)
-    assert scalar(
-        db,
-        "SELECT count(*) FROM curated.fct_distress_event WHERE source = 'tax_sales' AND is_current AND status = 'Lands Available' "
-        "AND first_seen_as_of = :d1",
-        d1=DAY1,
-    ) >= 1
+    assert (
+        scalar(
+            db,
+            "SELECT count(*) FROM curated.fct_distress_event WHERE source = 'tax_sales' AND is_current AND status = 'Lands Available' "
+            "AND first_seen_as_of = :d1",
+            d1=DAY1,
+        )
+        >= 1
+    )
 
 
 def test_publishing_an_older_date_is_refused(db, settings):
@@ -119,7 +158,13 @@ def test_no_pii_reaches_the_database(db, settings):
 
 def test_every_curated_geometry_is_valid_and_in_county(db, settings):
     pipeline(db, settings, DAY1)
-    assert scalar(db, "SELECT count(*) FROM curated.dim_parcel WHERE geom IS NOT NULL AND NOT staging.in_county(geom)") == 0
+    assert (
+        scalar(
+            db,
+            "SELECT count(*) FROM curated.dim_parcel WHERE geom IS NOT NULL AND NOT staging.in_county(geom)",
+        )
+        == 0
+    )
     assert scalar(db, "SELECT count(*) FROM curated.dim_parcel WHERE geom IS NULL") == 0
 
 
