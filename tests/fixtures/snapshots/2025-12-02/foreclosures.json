@@ -1,0 +1,2930 @@
+{
+ "records": [
+  {
+   "attributes": {
+    "AUCTION_DATE": 1348704000000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 8919",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1337731200000,
+    "LENDER_NAME": "The Bank Of New York Mellon",
+    "LENDER_PHONE": null,
+    "OBJECTID": 4,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282410364532654",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1336867200000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "2944 TARA OAKS CT",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32836",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 3700",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.503114,
+    "y": 28.413797
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1348444800000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 9004",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339027200000,
+    "LENDER_NAME": "Wells Fargo Bank NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 5,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "302232584515824",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1338336000000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "5608 STRATHMORE DRIVE",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32803",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 8653",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.337936,
+    "y": 28.530038
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1348012800000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 7593",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1336608000000,
+    "LENDER_NAME": "Wells Fargo Bank NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 6,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "292326810171816",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1335139200000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "3925 IBSEN AVE",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32809",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2651",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.385386,
+    "y": 28.457239
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1347753600000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 7162",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1338768000000,
+    "LENDER_NAME": "Flagstar Bank FSB",
+    "LENDER_PHONE": null,
+    "OBJECTID": 7,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282136740577684",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1337558400000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "6528 LONG BREEZE ROAD",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32810",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 8280",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.47241,
+    "y": 28.613031
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1347148800000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 9008",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1340496000000,
+    "LENDER_NAME": "Everbank",
+    "LENDER_PHONE": null,
+    "OBJECTID": 8,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "312207288244426",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1339545600000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "4954 HOLLOW CROSSING DRIVE",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32817",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 8653",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.249245,
+    "y": 28.595221
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1347148800000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 3748",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1340496000000,
+    "LENDER_NAME": "Bank Of America Na",
+    "LENDER_PHONE": null,
+    "OBJECTID": 9,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "322216993295819",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1339545600000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "986 GOLDEN LEAF LANE",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32820",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 8280",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.120479,
+    "y": 28.570833
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1346803200000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 1634",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339545600000,
+    "LENDER_NAME": "US Bank NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 10,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "272304777470985",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1338854400000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "4170 SERENADE DRIVE",
+    "SITUS_CITY": "Winter Garden",
+    "SITUS_ZIP": "34787",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2419",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.617713,
+    "y": 28.511534
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1346803200000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 2413",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1340496000000,
+    "LENDER_NAME": "Bank Of America Na",
+    "LENDER_PHONE": null,
+    "OBJECTID": 11,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282334280376303",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1339545600000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "6702 VIA ROSA",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32836",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 3378",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.491742,
+    "y": 28.447042
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1346630400000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 1383",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339977600000,
+    "LENDER_NAME": "Lasalle Bank NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 12,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "312234120857726",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1339286400000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "3724 BALLYSHANNON PKWY",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32828",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 8969",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.203481,
+    "y": 28.528052
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1346630400000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 3832",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1340496000000,
+    "LENDER_NAME": "REGIONS BANK",
+    "LENDER_PHONE": null,
+    "OBJECTID": 13,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282227593040224",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1339372800000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "282 BAYWEST NEIGHBORS CIRCLE",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32835",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 8653",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.49606,
+    "y": 28.542692
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1346630400000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 7055",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1340496000000,
+    "LENDER_NAME": "Green Tree Services LLC",
+    "LENDER_PHONE": null,
+    "OBJECTID": 14,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "312226359725370",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1339372800000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "8636 ROSINIA  COURT",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32828",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 3378",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.180685,
+    "y": 28.54776
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1346630400000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 4861",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1340496000000,
+    "LENDER_NAME": "Wachovia Mortgage Corporation",
+    "LENDER_PHONE": null,
+    "OBJECTID": 15,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "292314744628816",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1339372800000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "4652 COSTA BRAVO DRIVE",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32839",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 0461",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.381785,
+    "y": 28.492358
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1346630400000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 8232",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1340496000000,
+    "LENDER_NAME": "US Bank NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 16,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282110907619922",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1339372800000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "4121 KINNEY  COURT",
+    "SITUS_CITY": "Apopka",
+    "SITUS_ZIP": "32703",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2651",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.50196,
+    "y": 28.680006
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1346630400000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 5014",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1340496000000,
+    "LENDER_NAME": "Bac Home Loans Services Lp",
+    "LENDER_PHONE": null,
+    "OBJECTID": 17,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282117080481928",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1339545600000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "6766 WESTMEATH  COURT",
+    "SITUS_CITY": "Apopka",
+    "SITUS_ZIP": "32703",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 8653",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.530878,
+    "y": 28.665177
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1346630400000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 8990",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1340496000000,
+    "LENDER_NAME": "Wells Fargo Bank NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 18,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": null,
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1339372800000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "7572 WINDCREST LAKE CIRCLE",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32824",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 0461",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.346399,
+    "y": 28.358927
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1346630400000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 9728",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1340496000000,
+    "LENDER_NAME": "Bank Of America Na",
+    "LENDER_PHONE": null,
+    "OBJECTID": 19,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282206551621782",
+    "PROPERTY_TYPE": "Condominium",
+    "RECORDING_DATE": 1339372800000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "1919 FORTANINI CIRCLE",
+    "SITUS_CITY": "Ocoee",
+    "SITUS_ZIP": "34761",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 0461",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.553851,
+    "y": 28.603385
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1346630400000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 1219",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1340496000000,
+    "LENDER_NAME": "Jpmorgan Chase Bank NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 20,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "292226815934620",
+    "PROPERTY_TYPE": "Condominium",
+    "RECORDING_DATE": 1339372800000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "3555 S COURT AVENUE # 1011",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32801",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 8969",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.380068,
+    "y": 28.541048
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1346630400000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 3830",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1340496000000,
+    "LENDER_NAME": "CitiMortgage Incorporated",
+    "LENDER_PHONE": null,
+    "OBJECTID": 21,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "302315669409472",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1339372800000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "5444 VISTA LINDA DRIVE",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32822",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2708",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.305767,
+    "y": 28.490239
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1346630400000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 9103",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1340496000000,
+    "LENDER_NAME": "Wells Fargo Bank NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 22,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "272401530155533",
+    "PROPERTY_TYPE": "Condominium",
+    "RECORDING_DATE": 1339545600000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "2739 DANFORTH DRIVE",
+    "SITUS_CITY": "Windermere",
+    "SITUS_ZIP": "34786",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 0461",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.569353,
+    "y": 28.432699
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1346198400000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 8799",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1333497600000,
+    "LENDER_NAME": "CitiMortgage Incorporated",
+    "LENDER_PHONE": null,
+    "OBJECTID": 23,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "292210251960731",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1332374400000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "7601 W FAIRBANKS AVE",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32804",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2354",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.393396,
+    "y": 28.595909
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1346198400000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 4685",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339545600000,
+    "LENDER_NAME": "CitiMortgage Incorporated",
+    "LENDER_PHONE": null,
+    "OBJECTID": 24,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "312233048169312",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1338854400000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "1756 WILLOW RIDGE LOOP",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32825",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 0176",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.224424,
+    "y": 28.528299
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1346198400000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 2907",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339545600000,
+    "LENDER_NAME": "US Bank NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 25,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282115767810239",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1338768000000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "4910 E 18TH STREET",
+    "SITUS_CITY": "Apopka",
+    "SITUS_ZIP": "32703",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2651",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.508548,
+    "y": 28.656583
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1346198400000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 3276",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339545600000,
+    "LENDER_NAME": "US Bank NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 26,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "312406631198710",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1338768000000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "6505 MUSTARD LEAF DRIVE",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32827",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2651",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.256915,
+    "y": 28.418762
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1346198400000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 9286",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339545600000,
+    "LENDER_NAME": "REGIONS BANK",
+    "LENDER_PHONE": null,
+    "OBJECTID": 27,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282114399098938",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1338854400000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "4280 ROLLING GREEN DRIVE",
+    "SITUS_CITY": "Apopka",
+    "SITUS_ZIP": "32703",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 8653",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.480853,
+    "y": 28.667121
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1346198400000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 8200",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339545600000,
+    "LENDER_NAME": "Bank Of America NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 28,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282030893741699",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1338854400000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "1068 GRASSMOOR LOOP",
+    "SITUS_CITY": "Apopka",
+    "SITUS_ZIP": "32712",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 9899",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.550827,
+    "y": 28.718378
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1346198400000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 4285",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339545600000,
+    "LENDER_NAME": "Gmac Mortgage LLC",
+    "LENDER_PHONE": null,
+    "OBJECTID": 29,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282209930809513",
+    "PROPERTY_TYPE": "Condominium",
+    "RECORDING_DATE": 1338854400000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "2702 BRANCASTER CIRCLE",
+    "SITUS_CITY": "Ocoee",
+    "SITUS_ZIP": "34761",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 0461",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.514074,
+    "y": 28.596719
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1346025600000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 7780",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339545600000,
+    "LENDER_NAME": "US Bank NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 30,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "292214533272465",
+    "PROPERTY_TYPE": "Condominium",
+    "RECORDING_DATE": 1338768000000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "3489 VASSAR STREET # 2203",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32804",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2651",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.387275,
+    "y": 28.571827
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1346025600000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 3315",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339545600000,
+    "LENDER_NAME": "Pnc Mortgage",
+    "LENDER_PHONE": null,
+    "OBJECTID": 31,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "302317811355310",
+    "PROPERTY_TYPE": "Condominium",
+    "RECORDING_DATE": 1338768000000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "269 S CONWAY ROAD # 163",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32812",
+    "TRUSTEE_NAME": null,
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.331634,
+    "y": 28.48545
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1345593600000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 1752",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1336608000000,
+    "LENDER_NAME": "Deutsche Bank National Trust Company",
+    "LENDER_PHONE": null,
+    "OBJECTID": 32,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282201067355663",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1335139200000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "5190 KENLYN CT",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32808",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 7144",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.462586,
+    "y": 28.603675
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1345593600000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 7702",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339545600000,
+    "LENDER_NAME": "Pnc Bank NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 33,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "312221406364436",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1338422400000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "9385 LONGLEAF PINE COURT",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32825",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 1060",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.223113,
+    "y": 28.558027
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1345593600000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 5793",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339545600000,
+    "LENDER_NAME": "Wells Fargo Bank NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 34,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "292128546661143",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1338422400000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "3913 CALUMET DRIVE",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32810",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 8507",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.419718,
+    "y": 28.638261
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1345593600000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 5445",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339545600000,
+    "LENDER_NAME": null,
+    "LENDER_PHONE": null,
+    "OBJECTID": 35,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282202272808770",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1338422400000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "3435 RIFFLE LANE",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32818",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2419",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.489312,
+    "y": 28.609102
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1345593600000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 2081",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339027200000,
+    "LENDER_NAME": "Dkr Mortgage Asset Trust II",
+    "LENDER_PHONE": null,
+    "OBJECTID": 36,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "302209041317137",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1338249600000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "5419 WHITEHALL CIRCLE",
+    "SITUS_CITY": "Winter Park",
+    "SITUS_ZIP": "32792",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 4979",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.316993,
+    "y": 28.585701
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1345593600000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 5185",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339027200000,
+    "LENDER_NAME": "Bank Of America NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 37,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282036184710674",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1338336000000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "2137 FALCONHILL DRIVE",
+    "SITUS_CITY": "Apopka",
+    "SITUS_ZIP": "32712",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 1592",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.467554,
+    "y": 28.705986
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1345593600000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 0647",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339027200000,
+    "LENDER_NAME": "Jpmorgan Chase Bank NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 38,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": null,
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1338336000000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "5357 BICKY ROAD",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32824",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 9449",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.302204,
+    "y": 28.349302
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1345593600000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 3210",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1338249600000,
+    "LENDER_NAME": "Federal National Mortgage Association",
+    "LENDER_PHONE": null,
+    "OBJECTID": 39,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "272326637767755",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1337040000000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "1112 JERVEY ST",
+    "SITUS_CITY": "Windermere",
+    "SITUS_ZIP": "34786",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 9507",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.581879,
+    "y": 28.458553
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1345593600000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 6199",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1336608000000,
+    "LENDER_NAME": "Bankunited",
+    "LENDER_PHONE": null,
+    "OBJECTID": 40,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "272229976467860",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1335139200000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "4257 JOHNS LANDING WAY",
+    "SITUS_CITY": "Winter Garden",
+    "SITUS_ZIP": "34787",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 8969",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.635061,
+    "y": 28.54543
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1345507200000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 5599",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339027200000,
+    "LENDER_NAME": "US Bank NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 41,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282303509466164",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1338336000000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "5514 BARDMOOR HILL CIRCLE",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32835",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 0461",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.500471,
+    "y": 28.520317
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1345420800000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 3041",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339027200000,
+    "LENDER_NAME": "Wells Fargo Bank NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 42,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "322310479964572",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1338163200000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "1759 NETTLETON STREET",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32833",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 1592",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.097515,
+    "y": 28.504587
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1345420800000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 0465",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339027200000,
+    "LENDER_NAME": "Federal National Mortgage Association",
+    "LENDER_PHONE": null,
+    "OBJECTID": 43,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282132815411848",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1338163200000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "5575 LINBERRY LANE",
+    "SITUS_CITY": "Ocoee",
+    "SITUS_ZIP": "34761",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2354",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.537583,
+    "y": 28.621292
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1345334400000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 6623",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339027200000,
+    "LENDER_NAME": "Bank Of America NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 44,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282434341843905",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1337817600000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "4976 WORLDQUEST BOULEVARD",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32821",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 8280",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.505358,
+    "y": 28.347297
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1345334400000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 2552",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339027200000,
+    "LENDER_NAME": "Bank Of America NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 45,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "312220470515526",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1338163200000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "1942 CROCUS STREET",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32825",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 8280",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.231899,
+    "y": 28.556998
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1345334400000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 6063",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339027200000,
+    "LENDER_NAME": "Everbank",
+    "LENDER_PHONE": null,
+    "OBJECTID": 46,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "292320643218836",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1337817600000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "9418 ORION  COURT",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32809",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 8653",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.436527,
+    "y": 28.467693
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1345334400000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 8732",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1338768000000,
+    "LENDER_NAME": "Countrywide Home Loans Services Lp",
+    "LENDER_PHONE": null,
+    "OBJECTID": 47,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "302304261597548",
+    "PROPERTY_TYPE": "Condominium",
+    "RECORDING_DATE": 1337731200000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "2542 DIXIE BELLE DRIVE # 2035M",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32812",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2921",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.310436,
+    "y": 28.517679
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1345334400000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 5389",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1338768000000,
+    "LENDER_NAME": "Jpmorgan Chase Bank NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 48,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282322561955220",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1337731200000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "974 GOLDEN GLEN COURT",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32819",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 8969",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.491588,
+    "y": 28.474063
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1345334400000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 8256",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339027200000,
+    "LENDER_NAME": "Deutsche Bank National Trust Company",
+    "LENDER_PHONE": null,
+    "OBJECTID": 49,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": null,
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1337817600000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "609 RUNYON CIRCLE",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32837",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 8653",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.415833,
+    "y": 28.368201
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1345334400000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 9736",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1337731200000,
+    "LENDER_NAME": "Everhome Mortgage Company",
+    "LENDER_PHONE": null,
+    "OBJECTID": 50,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282314761576050",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1336608000000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "4653 SKYLANE DR",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32819",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 8653",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.479246,
+    "y": 28.485246
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344988800000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 0466",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1338768000000,
+    "LENDER_NAME": "Bank Of America NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 51,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "292232526906381",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1337644800000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "2863 ROSEMAN  COURT",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32811",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 9899",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.42966,
+    "y": 28.529135
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344988800000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 4393",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1338768000000,
+    "LENDER_NAME": "Wells Fargo Bank NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 52,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282232630292632",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1337644800000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "4285 WINDERMERE CHASE BOULEVARD",
+    "SITUS_CITY": "Gotha",
+    "SITUS_ZIP": "34734",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 0461",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.530631,
+    "y": 28.533458
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344988800000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 8176",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1338768000000,
+    "LENDER_NAME": "US Bank NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 53,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282102167310794",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1337644800000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "5511 DOMINISH ESTATES DRIVE",
+    "SITUS_CITY": "Apopka",
+    "SITUS_ZIP": "32712",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 3378",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.491487,
+    "y": 28.686252
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344988800000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 9703",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1338768000000,
+    "LENDER_NAME": "Aurora Loan Services LLC",
+    "LENDER_PHONE": null,
+    "OBJECTID": 54,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "292316538714816",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1337558400000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "4562 MYAKKA DRIVE",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32839",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 0461",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.410581,
+    "y": 28.482324
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344988800000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 4237",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1338768000000,
+    "LENDER_NAME": "Hsbc Bank USA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 55,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282032916013281",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1337644800000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "5458 STONEYWOOD WAY",
+    "SITUS_CITY": "Apopka",
+    "SITUS_ZIP": "32712",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 0461",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.533799,
+    "y": 28.712002
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344816000000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 3348",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339372800000,
+    "LENDER_NAME": "Federal National Mortgage Association",
+    "LENDER_PHONE": null,
+    "OBJECTID": 56,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "292213505547785",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1338422400000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "9404 VIRGINIA LANE",
+    "SITUS_CITY": "Apopka",
+    "SITUS_ZIP": "32703",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 5715",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.366626,
+    "y": 28.564614
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344816000000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 5037",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1338768000000,
+    "LENDER_NAME": "Morequity Incorporated",
+    "LENDER_PHONE": null,
+    "OBJECTID": 57,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282234247446874",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1337472000000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "3994 SHELTER ROCK ROAD",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32835",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 8280",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.500117,
+    "y": 28.524261
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344816000000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 4849",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1338768000000,
+    "LENDER_NAME": "Bankunited",
+    "LENDER_PHONE": null,
+    "OBJECTID": 58,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282017371719832",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1337472000000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "8869 ROCK HILL LOOP",
+    "SITUS_CITY": "Apopka",
+    "SITUS_ZIP": "32712",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 8969",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.53485,
+    "y": 28.740985
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344816000000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 0891",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1338768000000,
+    "LENDER_NAME": "NEW TRADITIONS NATIONAL BANK",
+    "LENDER_PHONE": null,
+    "OBJECTID": 59,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "302131225507413",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1337558400000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "4341 HOLLIE  COURT",
+    "SITUS_CITY": "Maitland",
+    "SITUS_ZIP": "32751",
+    "TRUSTEE_NAME": null,
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.350948,
+    "y": 28.625511
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344816000000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 0891",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1338768000000,
+    "LENDER_NAME": "NEW TRADITIONS NATIONAL BANK",
+    "LENDER_PHONE": null,
+    "OBJECTID": 60,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "302209067596675",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1337558400000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "5498 GILBERT ROAD",
+    "SITUS_CITY": "Winter Park",
+    "SITUS_ZIP": "32792",
+    "TRUSTEE_NAME": null,
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.314554,
+    "y": 28.590252
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344729600000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 5439",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1338249600000,
+    "LENDER_NAME": "Bac Home Loans Services Lp",
+    "LENDER_PHONE": null,
+    "OBJECTID": 61,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "292303726926401",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1337126400000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "7895 RIO LN",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32805",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 5257",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.403415,
+    "y": 28.510893
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344729600000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 9333",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1338249600000,
+    "LENDER_NAME": "Wells Fargo Bank NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 62,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "302329609035646",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1337126400000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "6831 SCYTHE AVE",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32812",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2650",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.334832,
+    "y": 28.465451
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344729600000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 4990",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1338249600000,
+    "LENDER_NAME": "Deutsche Bank National Trust Company",
+    "LENDER_PHONE": null,
+    "OBJECTID": 63,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "302313598572513",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1337126400000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "2639 SUN VISTA WAY",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32822",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2650",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.273605,
+    "y": 28.487154
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344729600000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 0598",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1338249600000,
+    "LENDER_NAME": "Bac Home Loans Services Lp",
+    "LENDER_PHONE": null,
+    "OBJECTID": 64,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": null,
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1337126400000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "3013 WHISPERING CYPRESS LN",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32824",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2650",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.376763,
+    "y": 28.355266
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344729600000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 4685",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1338249600000,
+    "LENDER_NAME": "Phh Mortgage Corporation",
+    "LENDER_PHONE": null,
+    "OBJECTID": 65,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "292129601453119",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1337126400000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "8184 MOORINGS LN",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32810",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2650",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.427365,
+    "y": 28.631148
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344470400000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 3514",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1335830400000,
+    "LENDER_NAME": "Wells Fargo Bank NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 66,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282210875087109",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1334448000000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "8403 WIMBLEDON CT",
+    "SITUS_CITY": "Ocoee",
+    "SITUS_ZIP": "34761",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 0778",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.502051,
+    "y": 28.581678
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344470400000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 0535",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1337558400000,
+    "LENDER_NAME": "Wells Fargo Bank NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 67,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "302233621428858",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1336435200000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "5379 ADIRONDACK AVE",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32807",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 8653",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.328911,
+    "y": 28.537888
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344470400000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 8647",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1337731200000,
+    "LENDER_NAME": "The Bank Of New York Mellon",
+    "LENDER_PHONE": null,
+    "OBJECTID": 68,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "292136053461556",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1336608000000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "8692 CRANES CT",
+    "SITUS_CITY": "Maitland",
+    "SITUS_ZIP": "32751",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 8653",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.371821,
+    "y": 28.624091
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344384000000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 0060",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1338249600000,
+    "LENDER_NAME": "Deutsche Bank National Trust Company",
+    "LENDER_PHONE": null,
+    "OBJECTID": 69,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "302316106785170",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1336953600000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "7624 PHILLIPS OAKS LN",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32812",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2354",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.321402,
+    "y": 28.494169
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344384000000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 8982",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1338249600000,
+    "LENDER_NAME": "Bank Of America NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 70,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": null,
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1337040000000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "3015 ALBACA DR",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32837",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 5001",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.411336,
+    "y": 28.381525
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344384000000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 7167",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1338249600000,
+    "LENDER_NAME": "Bank Of America NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 71,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282136427647397",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1336953600000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "104 CRESCENT RIDGE RD",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32810",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 9899",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.474902,
+    "y": 28.619763
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344384000000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 6754",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1340496000000,
+    "LENDER_NAME": "Hsbc Bank USA NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 72,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "322323329942412",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1339545600000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "3407 RALSTON STREET",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32833",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2921",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.09044,
+    "y": 28.46792
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344384000000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 8910",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1340496000000,
+    "LENDER_NAME": "TrustCo Bank",
+    "LENDER_PHONE": null,
+    "OBJECTID": 73,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "312212760221471",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1339545600000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "227 TALLADEGA  COURT",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32826",
+    "TRUSTEE_NAME": null,
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.176334,
+    "y": 28.584268
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344384000000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 6619",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1340496000000,
+    "LENDER_NAME": "Federal National Mortgage Association",
+    "LENDER_PHONE": null,
+    "OBJECTID": 74,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": null,
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1339545600000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "1593 BLACKHEATH CIRCLE",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32837",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 5715",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.39732,
+    "y": 28.391634
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344384000000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 4334",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1340496000000,
+    "LENDER_NAME": "Wells Fargo Bank NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 75,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "272325250120677",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1339545600000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "9296 TETTENHALL LANE",
+    "SITUS_CITY": "Windermere",
+    "SITUS_ZIP": "34786",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 0461",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.567054,
+    "y": 28.461676
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344384000000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 2264",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1340496000000,
+    "LENDER_NAME": "The Bank Of New York Mellon",
+    "LENDER_PHONE": null,
+    "OBJECTID": 76,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "292326554290464",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1339545600000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "4977 CONSTITUTION DRIVE",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32809",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2921",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.380648,
+    "y": 28.457604
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344384000000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 9594",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1338249600000,
+    "LENDER_NAME": "Federal National Mortgage Association",
+    "LENDER_PHONE": null,
+    "OBJECTID": 77,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282202000127546",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1336953600000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "6121 COUNTRY RUN PKWY",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32818",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 9507",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.482345,
+    "y": 28.597604
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344384000000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 7721",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1338249600000,
+    "LENDER_NAME": "Bankunited",
+    "LENDER_PHONE": null,
+    "OBJECTID": 78,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282323230641358",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1336953600000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "1772 PINEMOUNT DR",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32819",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 8709",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.484217,
+    "y": 28.469878
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344211200000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 6071",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1338249600000,
+    "LENDER_NAME": "Bank Of America NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 79,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282223544633420",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1336953600000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "6501 DELNOVA LN",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32818",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2650",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.48032,
+    "y": 28.555874
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344211200000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 6853",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1340496000000,
+    "LENDER_NAME": "Fairwinds Credit Union",
+    "LENDER_PHONE": null,
+    "OBJECTID": 80,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282112384652781",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1339372800000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "272 S AURORA DRIVE",
+    "SITUS_CITY": "Apopka",
+    "SITUS_ZIP": "32703",
+    "TRUSTEE_NAME": null,
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.471572,
+    "y": 28.67447
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344211200000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 1980",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1340496000000,
+    "LENDER_NAME": "Bac Home Loans Services Lp",
+    "LENDER_PHONE": null,
+    "OBJECTID": 81,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282105942271687",
+    "PROPERTY_TYPE": "Condominium",
+    "RECORDING_DATE": 1339372800000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "6140 CLIMBING IVY COURT # 7B",
+    "SITUS_CITY": "Apopka",
+    "SITUS_ZIP": "32712",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2921",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.527792,
+    "y": 28.686832
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344211200000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 0526",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1338249600000,
+    "LENDER_NAME": "Citibank NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 82,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": null,
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1336953600000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "4096 BALTIMORE WOODS LN",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32824",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2650",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.368263,
+    "y": 28.373699
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344211200000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 5928",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1337731200000,
+    "LENDER_NAME": "Bank Of America NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 83,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "292133007101419",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1336867200000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "1073 ELMHURST CIR",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32810",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2650",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.413487,
+    "y": 28.620464
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344211200000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 1362",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1337731200000,
+    "LENDER_NAME": "Hsbc Bank USA NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 84,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282212294341560",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1336867200000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "6011 HIGHMOOR CT",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32818",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2650",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.473318,
+    "y": 28.591285
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344211200000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 4132",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1337731200000,
+    "LENDER_NAME": "Bank Of America NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 85,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282030751739972",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1336867200000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "8038 BREEZY MEADOW RD",
+    "SITUS_CITY": "Apopka",
+    "SITUS_ZIP": "32712",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2650",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.551262,
+    "y": 28.71335
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344211200000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 9521",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1338249600000,
+    "LENDER_NAME": "Central Mortgage Company",
+    "LENDER_PHONE": null,
+    "OBJECTID": 86,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282134916673908",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1336953600000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "4312 HORNLAKE CIR",
+    "SITUS_CITY": "Ocoee",
+    "SITUS_ZIP": "34761",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2650",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.499626,
+    "y": 28.610237
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344124800000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 8294",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339977600000,
+    "LENDER_NAME": "Hsbc Bank USA NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 87,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282111050425775",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1339286400000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "7415 BETHESDA STREET",
+    "SITUS_CITY": "Apopka",
+    "SITUS_ZIP": "32703",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 0461",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.483108,
+    "y": 28.680982
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344124800000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 8551",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339977600000,
+    "LENDER_NAME": "Bank Of America NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 88,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282101725842392",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1339286400000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "4131 CANTERCLUB TRAIL",
+    "SITUS_CITY": "Apopka",
+    "SITUS_ZIP": "32712",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2921",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.466614,
+    "y": 28.685932
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344124800000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 6473",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339977600000,
+    "LENDER_NAME": "Bac Home Loans Services Lp",
+    "LENDER_PHONE": null,
+    "OBJECTID": 89,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282105547244387",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1339286400000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "3470 MAGNOLIA BLOSSOM COURT",
+    "SITUS_CITY": "Apopka",
+    "SITUS_ZIP": "32712",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2921",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.533109,
+    "y": 28.68642
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344124800000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 9211",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1340496000000,
+    "LENDER_NAME": "Wells Fargo Bank NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 90,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "272229088626610",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1339372800000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "7799 JOHNS LANDING WAY",
+    "SITUS_CITY": "Oakland",
+    "SITUS_ZIP": "34787",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2921",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.63439,
+    "y": 28.544849
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344124800000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 0675",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1340496000000,
+    "LENDER_NAME": "Wells Fargo Bank NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 91,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "302316253941317",
+    "PROPERTY_TYPE": "Condominium",
+    "RECORDING_DATE": 1339545600000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "3043 S SEMORAN BOULEVARD # 2102",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32822",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 0461",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.314759,
+    "y": 28.494478
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344124800000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 0846",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339977600000,
+    "LENDER_NAME": "Chase Home Financial LLC",
+    "LENDER_PHONE": null,
+    "OBJECTID": 92,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282018757899959",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1339286400000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "8679 PLACEYMOUTH SORRENTO ROAD",
+    "SITUS_CITY": "Apopka",
+    "SITUS_ZIP": "32712",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 0461",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.559257,
+    "y": 28.748025
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344124800000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 5318",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339977600000,
+    "LENDER_NAME": "Suntrust Mortgage Incorporated",
+    "LENDER_PHONE": null,
+    "OBJECTID": 93,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "292222778642454",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1339286400000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "5890 SHADY LANE DRIVE",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32804",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 0461",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.395893,
+    "y": 28.562769
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344124800000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 8040",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339977600000,
+    "LENDER_NAME": "Suntrust Mortgage Incorporated",
+    "LENDER_PHONE": null,
+    "OBJECTID": 94,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "292135797752927",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1339286400000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "5148 AMADOR CIRCLE",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32810",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 0461",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.394065,
+    "y": 28.61494
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344124800000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 5635",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339977600000,
+    "LENDER_NAME": "Wells Fargo Bank NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 95,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "302314650005866",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1339286400000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "1766 HIDDEN CYPRESS DRIVE",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32822",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 0461",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.282809,
+    "y": 28.482129
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344124800000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 1859",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1340496000000,
+    "LENDER_NAME": "Bank Of America Na",
+    "LENDER_PHONE": null,
+    "OBJECTID": 96,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "312219079188184",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1339372800000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "4083 CHAMBORD  COURT",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32825",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 0461",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.260071,
+    "y": 28.561638
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1344124800000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 5504",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1340496000000,
+    "LENDER_NAME": "Chase Home Financial LLC",
+    "LENDER_PHONE": null,
+    "OBJECTID": 97,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "312318823134510",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1339372800000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "5894 WALNUT RIDGE DRIVE",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32829",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 0461",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.245964,
+    "y": 28.49108
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": null,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 0234",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1356134400000,
+    "LENDER_NAME": null,
+    "LENDER_PHONE": null,
+    "OBJECTID": 98,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282210588339987",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1355270400000,
+    "RECORD_TYPE_DESCRIPTION": "Lis Pendens",
+    "SITUS_ADDRESS": "6142 SADDLEWOOD DRIVE",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32818",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 1898",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.492175,
+    "y": 28.59335
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": null,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 2619",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1356134400000,
+    "LENDER_NAME": null,
+    "LENDER_PHONE": null,
+    "OBJECTID": 99,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "292307030218473",
+    "PROPERTY_TYPE": "Condominium",
+    "RECORDING_DATE": 1355270400000,
+    "RECORD_TYPE_DESCRIPTION": "Lis Pendens",
+    "SITUS_ADDRESS": "4797 S KIRKMAN ROAD # 520",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32811",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 1592",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.456515,
+    "y": 28.509078
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": null,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 9996",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1356134400000,
+    "LENDER_NAME": null,
+    "LENDER_PHONE": null,
+    "OBJECTID": 100,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "302203043625857",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1355270400000,
+    "RECORD_TYPE_DESCRIPTION": "Lis Pendens",
+    "SITUS_ADDRESS": "7708 SEAGRAPE DRIVE",
+    "SITUS_CITY": "Winter Park",
+    "SITUS_ZIP": "32792",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 1898",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.303932,
+    "y": 28.60907
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": null,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 2080",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1356134400000,
+    "LENDER_NAME": null,
+    "LENDER_PHONE": null,
+    "OBJECTID": 101,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282203729357599",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1355270400000,
+    "RECORD_TYPE_DESCRIPTION": "Lis Pendens",
+    "SITUS_ADDRESS": "7653 ISON LANE",
+    "SITUS_CITY": "Ocoee",
+    "SITUS_ZIP": "34761",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 1898",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.505401,
+    "y": 28.594259
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": null,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 6347",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1356134400000,
+    "LENDER_NAME": null,
+    "LENDER_PHONE": null,
+    "OBJECTID": 102,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "312302966325936",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1355270400000,
+    "RECORD_TYPE_DESCRIPTION": "Lis Pendens",
+    "SITUS_ADDRESS": "8409 STONE ABBEY BOULEVARD",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32828",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 4507",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.191456,
+    "y": 28.51843
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": null,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 8435",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1356134400000,
+    "LENDER_NAME": null,
+    "LENDER_PHONE": null,
+    "OBJECTID": 103,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "302202315079230",
+    "PROPERTY_TYPE": "Condominium",
+    "RECORDING_DATE": 1355270400000,
+    "RECORD_TYPE_DESCRIPTION": "Lis Pendens",
+    "SITUS_ADDRESS": "3722 TANGERINE AVENUE",
+    "SITUS_CITY": "Winter Park",
+    "SITUS_ZIP": "32792",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 4507",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.293773,
+    "y": 28.607383
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": null,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 5238",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1356134400000,
+    "LENDER_NAME": null,
+    "LENDER_PHONE": null,
+    "OBJECTID": 104,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282234409177689",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1355270400000,
+    "RECORD_TYPE_DESCRIPTION": "Lis Pendens",
+    "SITUS_ADDRESS": "5698 ROSEMERE CIRCLE",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32835",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 9079",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.505856,
+    "y": 28.531604
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": null,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 5842",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1356134400000,
+    "LENDER_NAME": null,
+    "LENDER_PHONE": null,
+    "OBJECTID": 105,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "322231811316284",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1354665600000,
+    "RECORD_TYPE_DESCRIPTION": "Lis Pendens",
+    "SITUS_ADDRESS": "1200 OLD ASH LOOP",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32828",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 3337",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.144871,
+    "y": 28.530864
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": null,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 4496",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1356134400000,
+    "LENDER_NAME": null,
+    "LENDER_PHONE": null,
+    "OBJECTID": 106,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282301028495505",
+    "PROPERTY_TYPE": "Condominium",
+    "RECORDING_DATE": 1354752000000,
+    "RECORD_TYPE_DESCRIPTION": "Lis Pendens",
+    "SITUS_ADDRESS": "9563 METROWEST BOULEVARD # 305",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32835",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 0637",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.466012,
+    "y": 28.514212
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": null,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 9992",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1356134400000,
+    "LENDER_NAME": null,
+    "LENDER_PHONE": null,
+    "OBJECTID": 107,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "292310723907317",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1354665600000,
+    "RECORD_TYPE_DESCRIPTION": "Lis Pendens",
+    "SITUS_ADDRESS": "6669 43RD STREET",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32839",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 1201",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.39205,
+    "y": 28.49885
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": null,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 9067",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1356134400000,
+    "LENDER_NAME": null,
+    "LENDER_PHONE": null,
+    "OBJECTID": 108,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "272315404465504",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1355270400000,
+    "RECORD_TYPE_DESCRIPTION": "Lis Pendens",
+    "SITUS_ADDRESS": "3608 BRIDGEWATER CROSSINGS BOULEVARD",
+    "SITUS_CITY": "Windermere",
+    "SITUS_ZIP": "34786",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 9079",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.596502,
+    "y": 28.486499
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": null,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 5408",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1356134400000,
+    "LENDER_NAME": null,
+    "LENDER_PHONE": null,
+    "OBJECTID": 109,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "292222644674300",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1354665600000,
+    "RECORD_TYPE_DESCRIPTION": "Lis Pendens",
+    "SITUS_ADDRESS": "982 NORTHUMBERLAND AVENUE",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32804",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 3271",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.3982,
+    "y": 28.568206
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": null,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 7440",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1356134400000,
+    "LENDER_NAME": null,
+    "LENDER_PHONE": null,
+    "OBJECTID": 110,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "312319001950858",
+    "PROPERTY_TYPE": "Condominium",
+    "RECORDING_DATE": 1355270400000,
+    "RECORD_TYPE_DESCRIPTION": "Lis Pendens",
+    "SITUS_ADDRESS": "6244 APOLLOS CORNER WAY",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32829",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 5715",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.251624,
+    "y": 28.476596
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": null,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 6741",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1356134400000,
+    "LENDER_NAME": null,
+    "LENDER_PHONE": null,
+    "OBJECTID": 111,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "292425454602126",
+    "PROPERTY_TYPE": "Condominium",
+    "RECORDING_DATE": 1355270400000,
+    "RECORD_TYPE_DESCRIPTION": "Lis Pendens",
+    "SITUS_ADDRESS": "8397 GALICIA STREET # 106",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32824",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 1898",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.360604,
+    "y": 28.373746
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": null,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 3266",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1356134400000,
+    "LENDER_NAME": null,
+    "LENDER_PHONE": null,
+    "OBJECTID": 112,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "292205178536055",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1354665600000,
+    "RECORD_TYPE_DESCRIPTION": "Lis Pendens",
+    "SITUS_ADDRESS": "778 SHUMARD OAK COURT",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32808",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2651",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.437133,
+    "y": 28.603686
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": null,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 4398",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1355356800000,
+    "LENDER_NAME": null,
+    "LENDER_PHONE": null,
+    "OBJECTID": 113,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282208711659585",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1353196800000,
+    "RECORD_TYPE_DESCRIPTION": "Lis Pendens",
+    "SITUS_ADDRESS": "8876 SHARI LYNN TER",
+    "SITUS_CITY": "Ocoee",
+    "SITUS_ZIP": "34761",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2787",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.52814,
+    "y": 28.596376
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": null,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 2250",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1355356800000,
+    "LENDER_NAME": null,
+    "LENDER_PHONE": null,
+    "OBJECTID": 114,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282201590703035",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1353283200000,
+    "RECORD_TYPE_DESCRIPTION": "Lis Pendens",
+    "SITUS_ADDRESS": "4189 HAFER LANE",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32808",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 1592",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.45921,
+    "y": 28.597096
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": null,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 8648",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1355356800000,
+    "LENDER_NAME": null,
+    "LENDER_PHONE": null,
+    "OBJECTID": 115,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "322301074731656",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1353196800000,
+    "RECORD_TYPE_DESCRIPTION": "Lis Pendens",
+    "SITUS_ADDRESS": "1638 MAJESTIC STREET",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32833",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 2787",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.071736,
+    "y": 28.515956
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": null,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 4226",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1354838400000,
+    "LENDER_NAME": null,
+    "LENDER_PHONE": null,
+    "OBJECTID": 116,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "302316797861917",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1352851200000,
+    "RECORD_TYPE_DESCRIPTION": "Lis Pendens",
+    "SITUS_ADDRESS": "2779 MILLCOVE DRIVE",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32812",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 1898",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.315095,
+    "y": 28.487805
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": null,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 0082",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1355356800000,
+    "LENDER_NAME": null,
+    "LENDER_PHONE": null,
+    "OBJECTID": 117,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "272303965719331",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1352764800000,
+    "RECORD_TYPE_DESCRIPTION": "Lis Pendens",
+    "SITUS_ADDRESS": "6368 BALFORN TOWER WAY",
+    "SITUS_CITY": "Winter Garden",
+    "SITUS_ZIP": "34787",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 4635",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.600902,
+    "y": 28.516786
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1768521600000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 2413",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1340496000000,
+    "LENDER_NAME": "Bank Of America Na",
+    "LENDER_PHONE": null,
+    "OBJECTID": 118,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "282334280376303",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1764547200000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "6702 VIA ROSA",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32836",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 3378",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.491742,
+    "y": 28.447042
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1768521600000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 1383",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1339977600000,
+    "LENDER_NAME": "Lasalle Bank NA",
+    "LENDER_PHONE": null,
+    "OBJECTID": 119,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "312234120857726",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1764547200000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "3724 BALLYSHANNON PKWY",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32828",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 8969",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.203481,
+    "y": 28.528052
+   }
+  },
+  {
+   "attributes": {
+    "AUCTION_DATE": 1347148800000,
+    "BORROWERS_NAME": "SYNTHETIC BORROWER 3748",
+    "DEFAULT_AMOUNT": 0.0,
+    "ENTERED_DATE": 1340496000000,
+    "LENDER_NAME": "Bank Of America Na",
+    "LENDER_PHONE": null,
+    "OBJECTID": 9,
+    "OPENING_BID": 0.0,
+    "PARCEL_NUMBER": "322216993295819",
+    "PROPERTY_TYPE": "Single Family Residence",
+    "RECORDING_DATE": 1339545600000,
+    "RECORD_TYPE_DESCRIPTION": "Notice of Foreclosure",
+    "SITUS_ADDRESS": "986 GOLDEN LEAF LANE",
+    "SITUS_CITY": "Orlando",
+    "SITUS_ZIP": "32820",
+    "TRUSTEE_NAME": "SYNTHETIC TRUSTEE 8280",
+    "YEAR": 2012
+   },
+   "geometry": {
+    "x": -81.120479,
+    "y": 28.570833
+   }
+  }
+ ],
+ "source": "foreclosures"
+}

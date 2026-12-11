@@ -1,0 +1,1049 @@
+{
+ "records": [
+  {
+   "geometry": {
+    "coordinates": [
+     -81.511467,
+     28.672359
+    ],
+    "type": "Point"
+   },
+   "id": 3,
+   "properties": {
+    "OBJECTID": 3,
+    "USER_Deed_Status": "Lands Available",
+    "USER_PARCEL": "09-21-28-0058-79-941",
+    "USER_Sale_Date": "01/25/2024",
+    "USER_TDA_NUM": "2021-9034"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.407354,
+     28.505835
+    ],
+    "type": "Point"
+   },
+   "id": 4,
+   "properties": {
+    "OBJECTID": 4,
+    "USER_Deed_Status": "Lands Available",
+    "USER_PARCEL": "10-23-29-5978-13-143",
+    "USER_Sale_Date": "12/18/2025",
+    "USER_TDA_NUM": "2023-1081"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.618605,
+     28.513561
+    ],
+    "type": "Point"
+   },
+   "id": 5,
+   "properties": {
+    "OBJECTID": 5,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "04-23-27-5065-57-082",
+    "USER_Sale_Date": "12/18/2025",
+    "USER_TDA_NUM": "2023-9589"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.381044,
+     28.499351
+    ],
+    "type": "Point"
+   },
+   "id": 6,
+   "properties": {
+    "OBJECTID": 6,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "11-23-29-6732-25-665",
+    "USER_Sale_Date": "12/04/2025",
+    "USER_TDA_NUM": "2023-2395"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.418616,
+     28.487028
+    ],
+    "type": "Point"
+   },
+   "id": 7,
+   "properties": {
+    "OBJECTID": 7,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "16-23-29-4434-34-338",
+    "USER_Sale_Date": "12/18/2025",
+    "USER_TDA_NUM": "2023-4846"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.423114,
+     28.489236
+    ],
+    "type": "Point"
+   },
+   "id": 8,
+   "properties": {
+    "OBJECTID": 8,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "16-23-29-5591-71-952",
+    "USER_Sale_Date": "12/18/2025",
+    "USER_TDA_NUM": "2023-4983"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.453126,
+     28.484733
+    ],
+    "type": "Point"
+   },
+   "id": 9,
+   "properties": {
+    "OBJECTID": 9,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "18-23-29-1496-26-910",
+    "USER_Sale_Date": "12/18/2025",
+    "USER_TDA_NUM": "2023-2568"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.455071,
+     28.493311
+    ],
+    "type": "Point"
+   },
+   "id": 10,
+   "properties": {
+    "OBJECTID": 10,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "18-23-29-7185-59-276",
+    "USER_Sale_Date": "12/18/2025",
+    "USER_TDA_NUM": "2023-7596"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.434895,
+     28.476691
+    ],
+    "type": "Point"
+   },
+   "id": 11,
+   "properties": {
+    "OBJECTID": 11,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "20-23-29-9909-88-247",
+    "USER_Sale_Date": "12/18/2025",
+    "USER_TDA_NUM": "2023-7191"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.382151,
+     28.460813
+    ],
+    "type": "Point"
+   },
+   "id": 12,
+   "properties": {
+    "OBJECTID": 12,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "26-23-29-4733-99-329",
+    "USER_Sale_Date": "12/11/2025",
+    "USER_TDA_NUM": "2023-7857"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.414391,
+     28.382273
+    ],
+    "type": "Point"
+   },
+   "id": 13,
+   "properties": {
+    "OBJECTID": 13,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "21-24-29-4606-05-984",
+    "USER_Sale_Date": "12/18/2025",
+    "USER_TDA_NUM": "2023-3964"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.399582,
+     28.362628
+    ],
+    "type": "Point"
+   },
+   "id": 14,
+   "properties": {
+    "OBJECTID": 14,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "27-24-29-6232-72-443",
+    "USER_Sale_Date": "12/18/2025",
+    "USER_TDA_NUM": "2023-12438_1"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.393224,
+     28.367799
+    ],
+    "type": "Point"
+   },
+   "id": 15,
+   "properties": {
+    "OBJECTID": 15,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "27-24-29-2651-68-560",
+    "USER_Sale_Date": "12/18/2025",
+    "USER_TDA_NUM": "2023-5149"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.412858,
+     28.364664
+    ],
+    "type": "Point"
+   },
+   "id": 16,
+   "properties": {
+    "OBJECTID": 16,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "28-24-29-9652-33-175",
+    "USER_Sale_Date": "12/11/2025",
+    "USER_TDA_NUM": "2023-6437"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.4177,
+     28.36913
+    ],
+    "type": "Point"
+   },
+   "id": 17,
+   "properties": {
+    "OBJECTID": 17,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "28-24-29-0982-41-402",
+    "USER_Sale_Date": "12/11/2025",
+    "USER_TDA_NUM": "2023-7932"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.429111,
+     28.366126
+    ],
+    "type": "Point"
+   },
+   "id": 18,
+   "properties": {
+    "OBJECTID": 18,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "29-24-29-3416-43-428",
+    "USER_Sale_Date": "12/11/2025",
+    "USER_TDA_NUM": "2023-8073"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.640727,
+     28.432778
+    ],
+    "type": "Point"
+   },
+   "id": 19,
+   "properties": {
+    "OBJECTID": 19,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "31-23-27-4532-26-257",
+    "USER_Sale_Date": "12/04/2025",
+    "USER_TDA_NUM": "2023-2514"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.283896,
+     28.579304
+    ],
+    "type": "Point"
+   },
+   "id": 20,
+   "properties": {
+    "OBJECTID": 20,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "14-22-30-3137-04-392",
+    "USER_Sale_Date": "11/20/2025",
+    "USER_TDA_NUM": "2023-4814"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.358489,
+     28.555556
+    ],
+    "type": "Point"
+   },
+   "id": 21,
+   "properties": {
+    "OBJECTID": 21,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "19-22-30-9350-85-083",
+    "USER_Sale_Date": "12/11/2025",
+    "USER_TDA_NUM": "2023-3000"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.654536,
+     28.361613
+    ],
+    "type": "Point"
+   },
+   "id": 22,
+   "properties": {
+    "OBJECTID": 22,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "31-24-27-7765-32-352",
+    "USER_Sale_Date": "11/20/2025",
+    "USER_TDA_NUM": "2023-6609"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.33106,
+     28.358431
+    ],
+    "type": "Point"
+   },
+   "id": 23,
+   "properties": {
+    "OBJECTID": 23,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "32-24-30-6265-77-677",
+    "USER_Sale_Date": "12/11/2025",
+    "USER_TDA_NUM": "2023-5651"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.509862,
+     28.754656
+    ],
+    "type": "Point"
+   },
+   "id": 24,
+   "properties": {
+    "OBJECTID": 24,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "15-20-28-9805-20-781",
+    "USER_Sale_Date": "12/18/2025",
+    "USER_TDA_NUM": "2023-1923"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.202749,
+     28.530069
+    ],
+    "type": "Point"
+   },
+   "id": 25,
+   "properties": {
+    "OBJECTID": 25,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "34-22-31-6176-92-377",
+    "USER_Sale_Date": "12/04/2025",
+    "USER_TDA_NUM": "2023-8254"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.147293,
+     28.53755
+    ],
+    "type": "Point"
+   },
+   "id": 26,
+   "properties": {
+    "OBJECTID": 26,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "31-22-32-8810-96-160",
+    "USER_Sale_Date": "11/20/2025",
+    "USER_TDA_NUM": "2023-9111"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.021808,
+     28.533374
+    ],
+    "type": "Point"
+   },
+   "id": 27,
+   "properties": {
+    "OBJECTID": 27,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "33-22-33-1627-37-794",
+    "USER_Sale_Date": "12/11/2025",
+    "USER_TDA_NUM": "2023-7855"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.522875,
+     28.688429
+    ],
+    "type": "Point"
+   },
+   "id": 28,
+   "properties": {
+    "OBJECTID": 28,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "04-21-28-7230-46-121",
+    "USER_Sale_Date": "12/18/2025",
+    "USER_TDA_NUM": "2023-3570"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.4741,
+     28.675757
+    ],
+    "type": "Point"
+   },
+   "id": 29,
+   "properties": {
+    "OBJECTID": 29,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "12-21-28-1281-27-179",
+    "USER_Sale_Date": "12/18/2025",
+    "USER_TDA_NUM": "2023-4799"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.511813,
+     28.655311
+    ],
+    "type": "Point"
+   },
+   "id": 30,
+   "properties": {
+    "OBJECTID": 30,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "16-21-28-8929-75-515",
+    "USER_Sale_Date": "12/11/2025",
+    "USER_TDA_NUM": "2023-2309"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.465156,
+     28.590337
+    ],
+    "type": "Point"
+   },
+   "id": 31,
+   "properties": {
+    "OBJECTID": 31,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "12-22-28-2508-87-748",
+    "USER_Sale_Date": "12/18/2025",
+    "USER_TDA_NUM": "2023-8815"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.548924,
+     28.576937
+    ],
+    "type": "Point"
+   },
+   "id": 32,
+   "properties": {
+    "OBJECTID": 32,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "18-22-28-7765-64-284",
+    "USER_Sale_Date": "12/18/2025",
+    "USER_TDA_NUM": "2023-1759"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.511783,
+     28.556739
+    ],
+    "type": "Point"
+   },
+   "id": 33,
+   "properties": {
+    "OBJECTID": 33,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "21-22-28-8020-99-148",
+    "USER_Sale_Date": "12/18/2025",
+    "USER_TDA_NUM": "2023-1703"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.483581,
+     28.557521
+    ],
+    "type": "Point"
+   },
+   "id": 34,
+   "properties": {
+    "OBJECTID": 34,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "23-22-28-0388-65-074",
+    "USER_Sale_Date": "12/18/2025",
+    "USER_TDA_NUM": "2023-9450"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.526774,
+     28.54723
+    ],
+    "type": "Point"
+   },
+   "id": 35,
+   "properties": {
+    "OBJECTID": 35,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "29-22-28-3852-16-190",
+    "USER_Sale_Date": "12/18/2025",
+    "USER_TDA_NUM": "2023-1982"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.570345,
+     28.586253
+    ],
+    "type": "Point"
+   },
+   "id": 36,
+   "properties": {
+    "OBJECTID": 36,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "12-22-27-4957-01-745",
+    "USER_Sale_Date": "12/18/2025",
+    "USER_TDA_NUM": "2023-9479"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.472387,
+     28.530274
+    ],
+    "type": "Point"
+   },
+   "id": 37,
+   "properties": {
+    "OBJECTID": 37,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "36-22-28-4323-10-508",
+    "USER_Sale_Date": "12/18/2025",
+    "USER_TDA_NUM": "2023-9599"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.475272,
+     28.528707
+    ],
+    "type": "Point"
+   },
+   "id": 38,
+   "properties": {
+    "OBJECTID": 38,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "36-22-28-1655-97-808",
+    "USER_Sale_Date": "12/18/2025",
+    "USER_TDA_NUM": "2023-8280"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.468738,
+     28.50558
+    ],
+    "type": "Point"
+   },
+   "id": 39,
+   "properties": {
+    "OBJECTID": 39,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "12-23-28-4716-59-554",
+    "USER_Sale_Date": "12/18/2025",
+    "USER_TDA_NUM": "2023-2772"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.465709,
+     28.458325
+    ],
+    "type": "Point"
+   },
+   "id": 40,
+   "properties": {
+    "OBJECTID": 40,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "25-23-28-9390-32-109",
+    "USER_Sale_Date": "12/04/2025",
+    "USER_TDA_NUM": "2023-4187"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.476919,
+     28.435643
+    ],
+    "type": "Point"
+   },
+   "id": 41,
+   "properties": {
+    "OBJECTID": 41,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "35-23-28-0410-55-190",
+    "USER_Sale_Date": "12/11/2025",
+    "USER_TDA_NUM": "2023-4160"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.482362,
+     28.390515
+    ],
+    "type": "Point"
+   },
+   "id": 42,
+   "properties": {
+    "OBJECTID": 42,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "23-24-28-0634-50-287",
+    "USER_Sale_Date": "12/18/2025",
+    "USER_TDA_NUM": "2023-8111"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.48723,
+     28.351305
+    ],
+    "type": "Point"
+   },
+   "id": 43,
+   "properties": {
+    "OBJECTID": 43,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "35-24-28-3208-48-806",
+    "USER_Sale_Date": "12/11/2025",
+    "USER_TDA_NUM": "2023-3127"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.395009,
+     28.614184
+    ],
+    "type": "Point"
+   },
+   "id": 44,
+   "properties": {
+    "OBJECTID": 44,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "35-21-29-5117-61-287",
+    "USER_Sale_Date": "12/04/2025",
+    "USER_TDA_NUM": "2023-4507"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.579613,
+     28.559677
+    ],
+    "type": "Point"
+   },
+   "id": 45,
+   "properties": {
+    "OBJECTID": 45,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "23-22-27-3163-38-059",
+    "USER_Sale_Date": "12/18/2025",
+    "USER_TDA_NUM": "2023-2153"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.444325,
+     28.595756
+    ],
+    "type": "Point"
+   },
+   "id": 46,
+   "properties": {
+    "OBJECTID": 46,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "07-22-29-6479-14-099",
+    "USER_Sale_Date": "12/18/2025",
+    "USER_TDA_NUM": "2023-3084"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.376256,
+     28.574426
+    ],
+    "type": "Point"
+   },
+   "id": 47,
+   "properties": {
+    "OBJECTID": 47,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "13-22-29-4792-99-969",
+    "USER_Sale_Date": "12/18/2025",
+    "USER_TDA_NUM": "2023-3829"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.43188,
+     28.558045
+    ],
+    "type": "Point"
+   },
+   "id": 48,
+   "properties": {
+    "OBJECTID": 48,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "20-22-29-7248-14-219",
+    "USER_Sale_Date": "12/11/2025",
+    "USER_TDA_NUM": "2023-3486"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.432541,
+     28.559347
+    ],
+    "type": "Point"
+   },
+   "id": 49,
+   "properties": {
+    "OBJECTID": 49,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "20-22-29-8804-77-557",
+    "USER_Sale_Date": "12/11/2025",
+    "USER_TDA_NUM": "2023-2023"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.390865,
+     28.539012
+    ],
+    "type": "Point"
+   },
+   "id": 50,
+   "properties": {
+    "OBJECTID": 50,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "26-22-29-5177-99-127",
+    "USER_Sale_Date": "12/18/2025",
+    "USER_TDA_NUM": "2023-5395"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.58186,
+     28.548221
+    ],
+    "type": "Point"
+   },
+   "id": 51,
+   "properties": {
+    "OBJECTID": 51,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "26-22-27-7195-30-002",
+    "USER_Sale_Date": "12/18/2025",
+    "USER_TDA_NUM": "2023-2122"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.419322,
+     28.545091
+    ],
+    "type": "Point"
+   },
+   "id": 52,
+   "properties": {
+    "OBJECTID": 52,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "28-22-29-6694-92-724",
+    "USER_Sale_Date": "12/11/2025",
+    "USER_TDA_NUM": "2023-2429"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.450343,
+     28.542756
+    ],
+    "type": "Point"
+   },
+   "id": 53,
+   "properties": {
+    "OBJECTID": 53,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "30-22-29-2784-47-641",
+    "USER_Sale_Date": "12/04/2025",
+    "USER_TDA_NUM": "2023-1596"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.452136,
+     28.527317
+    ],
+    "type": "Point"
+   },
+   "id": 54,
+   "properties": {
+    "OBJECTID": 54,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "31-22-29-3790-66-268",
+    "USER_Sale_Date": "12/04/2025",
+    "USER_TDA_NUM": "2023-6401"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.421986,
+     28.531188
+    ],
+    "type": "Point"
+   },
+   "id": 55,
+   "properties": {
+    "OBJECTID": 55,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "33-22-29-6254-86-209",
+    "USER_Sale_Date": "12/04/2025",
+    "USER_TDA_NUM": "2023-9175"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.419599,
+     28.538731
+    ],
+    "type": "Point"
+   },
+   "id": 56,
+   "properties": {
+    "OBJECTID": 56,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "33-22-29-8580-74-164",
+    "USER_Sale_Date": "12/11/2025",
+    "USER_TDA_NUM": "2023-8379"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.373111,
+     28.524197
+    ],
+    "type": "Point"
+   },
+   "id": 57,
+   "properties": {
+    "OBJECTID": 57,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "36-22-29-7588-61-315",
+    "USER_Sale_Date": "11/20/2025",
+    "USER_TDA_NUM": "2023-5421"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.372989,
+     28.526795
+    ],
+    "type": "Point"
+   },
+   "id": 58,
+   "properties": {
+    "OBJECTID": 58,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "36-22-29-7649-10-646",
+    "USER_Sale_Date": "12/04/2025",
+    "USER_TDA_NUM": "2023-7433"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.379361,
+     28.522698
+    ],
+    "type": "Point"
+   },
+   "id": 59,
+   "properties": {
+    "OBJECTID": 59,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "02-23-29-9668-53-239",
+    "USER_Sale_Date": "12/11/2025",
+    "USER_TDA_NUM": "2023-5273"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     -81.401471,
+     28.512196
+    ],
+    "type": "Point"
+   },
+   "id": 60,
+   "properties": {
+    "OBJECTID": 60,
+    "USER_Deed_Status": "Active Sale",
+    "USER_PARCEL": "03-23-29-8625-67-248",
+    "USER_Sale_Date": "12/04/2025",
+    "USER_TDA_NUM": "2023-5740"
+   },
+   "type": "Feature"
+  }
+ ],
+ "source": "tax_sales"
+}

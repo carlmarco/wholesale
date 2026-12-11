@@ -1,0 +1,5540 @@
+{
+ "records": [
+  {
+   "apno": "CE25-010000",
+   "casedt": "2025-10-26T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "5729 E ROBINSON ST",
+   "gpsx": "510827.09",
+   "gpsy": "1502463.18"
+  },
+  {
+   "apno": "CE25-010001",
+   "casedt": "2025-03-08T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "9173 E ROBINSON ST",
+   "gpsx": "526167.73",
+   "gpsy": "1536240.13"
+  },
+  {
+   "apno": "CE25-010002",
+   "casedt": "2025-06-17T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "4354 W CHURCH ST",
+   "gpsx": "524353.50",
+   "gpsy": "1509167.41"
+  },
+  {
+   "apno": "CE25-010003",
+   "casedt": "2025-04-06T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "4587 E ROBINSON ST",
+   "gpsx": "516836.13",
+   "gpsy": "1524624.41"
+  },
+  {
+   "apno": "CE25-010004",
+   "casedt": "2025-06-08T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Zoning",
+   "derived_address": "8275 CARTER ST",
+   "gpsx": "537400.16",
+   "gpsy": "1516669.39"
+  },
+  {
+   "apno": "CE25-010005",
+   "casedt": "2025-02-02T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Commercial",
+   "derived_address": "7603 W CHURCH ST",
+   "gpsx": "529370.67",
+   "gpsy": "1514021.21"
+  },
+  {
+   "apno": "CE25-010006",
+   "casedt": "2025-01-29T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "1418 MERCY DR",
+   "gpsx": "573884.01",
+   "gpsy": "1549878.91"
+  },
+  {
+   "apno": "CE25-010007",
+   "casedt": "2025-01-22T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Lot",
+   "derived_address": "4790 S KIRKMAN RD",
+   "gpsx": "534349.32",
+   "gpsy": "1547976.20"
+  },
+  {
+   "apno": "CE25-010008",
+   "casedt": "2025-06-20T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "9223 W COLONIAL DR",
+   "gpsx": "528025.61",
+   "gpsy": "1518822.61"
+  },
+  {
+   "apno": "CE25-010009",
+   "casedt": "2025-02-04T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Housing",
+   "derived_address": "9335 S KIRKMAN RD",
+   "gpsx": "532081.11",
+   "gpsy": "1556731.53"
+  },
+  {
+   "apno": "CE25-010010",
+   "casedt": "2025-09-07T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Sign",
+   "derived_address": "5989 S KIRKMAN RD",
+   "gpsx": "534566.53",
+   "gpsy": "1500884.89"
+  },
+  {
+   "apno": "CE25-010011",
+   "casedt": "2025-11-12T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Sign",
+   "derived_address": "3066 W COLONIAL DR",
+   "gpsx": "566342.81",
+   "gpsy": "1524820.90"
+  },
+  {
+   "apno": "CE25-010012",
+   "casedt": "2025-05-19T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "2224 N ORANGE BLVD",
+   "gpsx": "537365.42",
+   "gpsy": "1525147.57"
+  },
+  {
+   "apno": "CE25-010013",
+   "casedt": "2025-04-26T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "1686 CARTER ST",
+   "gpsx": "565165.98",
+   "gpsy": "1543283.54"
+  },
+  {
+   "apno": "CE25-010014",
+   "casedt": "2025-04-04T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Sign",
+   "derived_address": "9702 CARTER ST",
+   "gpsx": "545306.99",
+   "gpsy": "1537168.03"
+  },
+  {
+   "apno": "CE25-010015",
+   "casedt": "2025-04-22T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "4936 CARTER ST",
+   "gpsx": "521829.57",
+   "gpsy": "1510381.37"
+  },
+  {
+   "apno": "CE25-010016",
+   "casedt": "2025-10-11T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "587 CARTER ST",
+   "gpsx": "556126.78",
+   "gpsy": "1510904.97"
+  },
+  {
+   "apno": "CE25-010017",
+   "casedt": "2025-11-28T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Lot",
+   "derived_address": "6030 PARRAMORE AVE",
+   "gpsx": "519140.59",
+   "gpsy": "1527795.04"
+  },
+  {
+   "apno": "CE25-010018",
+   "casedt": "2025-04-24T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "269 S KIRKMAN RD",
+   "gpsx": "554119.26",
+   "gpsy": "1546547.88"
+  },
+  {
+   "apno": "CE25-010019",
+   "casedt": "2025-03-26T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Sign",
+   "derived_address": "1314 PARRAMORE AVE",
+   "gpsx": "553592.99",
+   "gpsy": "1507312.70"
+  },
+  {
+   "apno": "CE25-010020",
+   "casedt": "2025-11-12T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Zoning",
+   "derived_address": "7518 MERCY DR",
+   "gpsx": "552940.22",
+   "gpsy": "1532029.93"
+  },
+  {
+   "apno": "CE25-010021",
+   "casedt": "2025-11-24T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Sign",
+   "derived_address": "4136 W COLONIAL DR",
+   "gpsx": "530479.97",
+   "gpsy": "1549752.50"
+  },
+  {
+   "apno": "CE25-010022",
+   "casedt": "2025-02-11T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Zoning",
+   "derived_address": "9693 W CHURCH ST",
+   "gpsx": "511276.66",
+   "gpsy": "1522063.47"
+  },
+  {
+   "apno": "CE25-010023",
+   "casedt": "2025-10-13T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Sign",
+   "derived_address": "7164 S KIRKMAN RD",
+   "gpsx": "571486.11",
+   "gpsy": "1541646.02"
+  },
+  {
+   "apno": "CE25-010024",
+   "casedt": "2025-02-05T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Housing",
+   "derived_address": "8568 N ORANGE BLVD",
+   "gpsx": "556088.11",
+   "gpsy": "1537655.04"
+  },
+  {
+   "apno": "CE25-010025",
+   "casedt": "2025-04-10T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Sign",
+   "derived_address": "6139 E ROBINSON ST",
+   "gpsx": "519501.37",
+   "gpsy": "1546656.51"
+  },
+  {
+   "apno": "CE25-010026",
+   "casedt": "2025-01-26T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "865 S KIRKMAN RD",
+   "gpsx": "544257.70",
+   "gpsy": "1528666.86"
+  },
+  {
+   "apno": "CE25-010027",
+   "casedt": "2025-01-29T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Housing",
+   "derived_address": "574 N ORANGE BLVD",
+   "gpsx": "549436.64",
+   "gpsy": "1508882.01"
+  },
+  {
+   "apno": "CE25-010028",
+   "casedt": "2025-08-28T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Commercial",
+   "derived_address": "9283 N ORANGE BLVD",
+   "gpsx": "554605.97",
+   "gpsy": "1546246.73"
+  },
+  {
+   "apno": "CE25-010029",
+   "casedt": "2025-03-22T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "9512 W CHURCH ST",
+   "gpsx": "513728.41",
+   "gpsy": "1495791.53"
+  },
+  {
+   "apno": "CE25-010030",
+   "casedt": "2025-08-25T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Sign",
+   "derived_address": "1101 W CHURCH ST",
+   "gpsx": "547481.60",
+   "gpsy": "1500457.19"
+  },
+  {
+   "apno": "CE25-010031",
+   "casedt": "2025-05-03T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Zoning",
+   "derived_address": "1206 MERCY DR",
+   "gpsx": "529784.29",
+   "gpsy": "1536743.85"
+  },
+  {
+   "apno": "CE25-010032",
+   "casedt": "2025-11-26T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Commercial",
+   "derived_address": "1186 W CHURCH ST",
+   "gpsx": "519351.84",
+   "gpsy": "1529912.27"
+  },
+  {
+   "apno": "CE25-010033",
+   "casedt": "2025-11-02T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Lot",
+   "derived_address": "3950 W CHURCH ST",
+   "gpsx": "552191.58",
+   "gpsy": "1547229.26"
+  },
+  {
+   "apno": "CE25-010034",
+   "casedt": "2025-07-05T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Lot",
+   "derived_address": "6600 N ORANGE BLVD",
+   "gpsx": "549361.25",
+   "gpsy": "1543651.86"
+  },
+  {
+   "apno": "CE25-010035",
+   "casedt": "2025-12-01T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Housing",
+   "derived_address": "4880 N ORANGE BLVD",
+   "gpsx": "522629.20",
+   "gpsy": "1499591.80"
+  },
+  {
+   "apno": "CE25-010036",
+   "casedt": "2025-09-17T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Commercial",
+   "derived_address": "3509 PARRAMORE AVE",
+   "gpsx": "563091.77",
+   "gpsy": "1542722.67"
+  },
+  {
+   "apno": "CE25-010037",
+   "casedt": "2025-06-17T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Commercial",
+   "derived_address": "2894 PARRAMORE AVE",
+   "gpsx": "536354.68",
+   "gpsy": "1523704.89"
+  },
+  {
+   "apno": "CE25-010038",
+   "casedt": "2025-08-26T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Housing",
+   "derived_address": "2336 S KIRKMAN RD",
+   "gpsx": "508827.10",
+   "gpsy": "1529578.08"
+  },
+  {
+   "apno": "CE25-010039",
+   "casedt": "2025-07-03T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "2445 N ORANGE BLVD",
+   "gpsx": "539603.71",
+   "gpsy": "1543288.17"
+  },
+  {
+   "apno": "CE25-010040",
+   "casedt": "2025-01-25T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "4951 N ORANGE BLVD",
+   "gpsx": "531385.31",
+   "gpsy": "1548954.34"
+  },
+  {
+   "apno": "CE25-010041",
+   "casedt": "2025-03-26T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Sign",
+   "derived_address": "6764 CARTER ST",
+   "gpsx": "553625.36",
+   "gpsy": "1520944.23"
+  },
+  {
+   "apno": "CE25-010042",
+   "casedt": "2025-01-11T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Zoning",
+   "derived_address": "9461 MERCY DR",
+   "gpsx": "517579.00",
+   "gpsy": "1543797.70"
+  },
+  {
+   "apno": "CE25-010043",
+   "casedt": "2025-04-14T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Housing",
+   "derived_address": "7559 CARTER ST",
+   "gpsx": "546244.56",
+   "gpsy": "1502737.12"
+  },
+  {
+   "apno": "CE25-010044",
+   "casedt": "2025-07-15T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "4970 CARTER ST",
+   "gpsx": "551266.11",
+   "gpsy": "1529033.25"
+  },
+  {
+   "apno": "CE25-010045",
+   "casedt": "2025-05-19T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "7432 N ORANGE BLVD",
+   "gpsx": "512017.07",
+   "gpsy": "1549128.65"
+  },
+  {
+   "apno": "CE25-010046",
+   "casedt": "2025-04-06T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Sign",
+   "derived_address": "7165 S KIRKMAN RD",
+   "gpsx": "528635.35",
+   "gpsy": "1555466.34"
+  },
+  {
+   "apno": "CE25-010047",
+   "casedt": "2025-03-08T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Sign",
+   "derived_address": "4068 W COLONIAL DR",
+   "gpsx": "575990.11",
+   "gpsy": "1551533.79"
+  },
+  {
+   "apno": "CE25-010048",
+   "casedt": "2025-05-07T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Sign",
+   "derived_address": "7182 CARTER ST",
+   "gpsx": "517565.41",
+   "gpsy": "1527919.56"
+  },
+  {
+   "apno": "CE25-010049",
+   "casedt": "2025-06-14T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Lot",
+   "derived_address": "5491 W COLONIAL DR",
+   "gpsx": "556076.22",
+   "gpsy": "1524691.80"
+  },
+  {
+   "apno": "CE25-010050",
+   "casedt": "2025-02-17T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "1650 W COLONIAL DR",
+   "gpsx": "545456.88",
+   "gpsy": "1532341.10"
+  },
+  {
+   "apno": "CE25-010051",
+   "casedt": "2025-05-19T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Commercial",
+   "derived_address": "3121 N ORANGE BLVD",
+   "gpsx": "548015.33",
+   "gpsy": "1526073.46"
+  },
+  {
+   "apno": "CE25-010052",
+   "casedt": "2025-01-28T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Housing",
+   "derived_address": "9986 PARRAMORE AVE",
+   "gpsx": "574986.95",
+   "gpsy": "1494819.62"
+  },
+  {
+   "apno": "CE25-010053",
+   "casedt": "2025-07-10T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Sign",
+   "derived_address": "8404 CARTER ST",
+   "gpsx": "517028.19",
+   "gpsy": "1500967.55"
+  },
+  {
+   "apno": "CE25-010054",
+   "casedt": "2025-10-28T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Zoning",
+   "derived_address": "4331 MERCY DR",
+   "gpsx": "559043.42",
+   "gpsy": "1497600.80"
+  },
+  {
+   "apno": "CE25-010055",
+   "casedt": "2025-03-05T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Housing",
+   "derived_address": "8913 CARTER ST",
+   "gpsx": "565129.90",
+   "gpsy": "1540454.95"
+  },
+  {
+   "apno": "CE25-010056",
+   "casedt": "2025-09-17T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Commercial",
+   "derived_address": "538 W COLONIAL DR",
+   "gpsx": "574600.18",
+   "gpsy": "1507915.32"
+  },
+  {
+   "apno": "CE25-010057",
+   "casedt": "2025-11-02T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Commercial",
+   "derived_address": "4072 E ROBINSON ST",
+   "gpsx": "509134.77",
+   "gpsy": "1506587.14"
+  },
+  {
+   "apno": "CE25-010058",
+   "casedt": "2025-07-02T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "999 PARRAMORE AVE",
+   "gpsx": "512514.26",
+   "gpsy": "1551056.43"
+  },
+  {
+   "apno": "CE25-010059",
+   "casedt": "2025-08-06T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "4015 W CHURCH ST",
+   "gpsx": "567803.96",
+   "gpsy": "1505511.80"
+  },
+  {
+   "apno": "CE25-010060",
+   "casedt": "2025-02-07T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Commercial",
+   "derived_address": "6823 N ORANGE BLVD",
+   "gpsx": "513995.59",
+   "gpsy": "1523582.69"
+  },
+  {
+   "apno": "CE25-010061",
+   "casedt": "2025-10-26T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "158 CARTER ST",
+   "gpsx": "527885.49",
+   "gpsy": "1528466.21"
+  },
+  {
+   "apno": "CE25-010062",
+   "casedt": "2025-04-06T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Zoning",
+   "derived_address": "2088 W COLONIAL DR",
+   "gpsx": "531110.89",
+   "gpsy": "1506926.01"
+  },
+  {
+   "apno": "CE25-010063",
+   "casedt": "2025-11-09T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Zoning",
+   "derived_address": "7973 E ROBINSON ST",
+   "gpsx": "553158.03",
+   "gpsy": "1511182.18"
+  },
+  {
+   "apno": "CE25-010064",
+   "casedt": "2025-07-21T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Zoning",
+   "derived_address": "8421 W COLONIAL DR",
+   "gpsx": "513477.91",
+   "gpsy": "1511997.87"
+  },
+  {
+   "apno": "CE25-010065",
+   "casedt": "2025-02-16T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Housing",
+   "derived_address": "7799 W COLONIAL DR",
+   "gpsx": "529030.42",
+   "gpsy": "1515145.49"
+  },
+  {
+   "apno": "CE25-010066",
+   "casedt": "2025-02-03T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Lot",
+   "derived_address": "3396 W COLONIAL DR",
+   "gpsx": "533766.11",
+   "gpsy": "1512148.14"
+  },
+  {
+   "apno": "CE25-010067",
+   "casedt": "2025-04-06T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Lot",
+   "derived_address": "7665 W CHURCH ST",
+   "gpsx": "566244.44",
+   "gpsy": "1512808.86"
+  },
+  {
+   "apno": "CE25-010068",
+   "casedt": "2025-07-24T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Zoning",
+   "derived_address": "4784 N ORANGE BLVD",
+   "gpsx": "549573.04",
+   "gpsy": "1509690.29"
+  },
+  {
+   "apno": "CE25-010069",
+   "casedt": "2025-09-18T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Lot",
+   "derived_address": "3757 W COLONIAL DR",
+   "gpsx": "518788.04",
+   "gpsy": "1513246.60"
+  },
+  {
+   "apno": "CE25-010070",
+   "casedt": "2025-04-24T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "5366 PARRAMORE AVE",
+   "gpsx": "554189.47",
+   "gpsy": "1528509.80"
+  },
+  {
+   "apno": "CE25-010071",
+   "casedt": "2025-06-21T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Sign",
+   "derived_address": "9579 N ORANGE BLVD",
+   "gpsx": "0",
+   "gpsy": "0"
+  },
+  {
+   "apno": "CE25-010072",
+   "casedt": "2025-01-31T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Sign",
+   "derived_address": "830 E ROBINSON ST",
+   "gpsx": "545031.41",
+   "gpsy": "1537047.62"
+  },
+  {
+   "apno": "CE25-010073",
+   "casedt": "2025-07-09T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "1473 E ROBINSON ST",
+   "gpsx": "527942.93",
+   "gpsy": "1540104.22"
+  },
+  {
+   "apno": "CE25-010074",
+   "casedt": "2025-04-12T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Zoning",
+   "derived_address": "9190 S KIRKMAN RD",
+   "gpsx": "525852.68",
+   "gpsy": "1518751.38"
+  },
+  {
+   "apno": "CE25-010075",
+   "casedt": "2025-08-01T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Sign",
+   "derived_address": "5649 MERCY DR",
+   "gpsx": "508981.31",
+   "gpsy": "1552245.22"
+  },
+  {
+   "apno": "CE25-010076",
+   "casedt": "2025-01-06T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Sign",
+   "derived_address": "2875 W COLONIAL DR",
+   "gpsx": "0",
+   "gpsy": "0"
+  },
+  {
+   "apno": "CE25-010077",
+   "casedt": "2025-06-13T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Sign",
+   "derived_address": "4557 CARTER ST",
+   "gpsx": "521303.55",
+   "gpsy": "1495837.33"
+  },
+  {
+   "apno": "CE25-010078",
+   "casedt": "2025-06-17T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Commercial",
+   "derived_address": "5220 S KIRKMAN RD",
+   "gpsx": "511277.12",
+   "gpsy": "1514675.03"
+  },
+  {
+   "apno": "CE25-010079",
+   "casedt": "2025-01-07T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "9814 PARRAMORE AVE",
+   "gpsx": "573657.75",
+   "gpsy": "1505798.10"
+  },
+  {
+   "apno": "CE25-010080",
+   "casedt": "2025-10-28T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Lot",
+   "derived_address": "885 W COLONIAL DR",
+   "gpsx": "513079.06",
+   "gpsy": "1522928.09"
+  },
+  {
+   "apno": "CE25-010081",
+   "casedt": "2025-11-01T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Commercial",
+   "derived_address": "2186 W COLONIAL DR",
+   "gpsx": "530586.70",
+   "gpsy": "1513733.38"
+  },
+  {
+   "apno": "CE25-010082",
+   "casedt": "2025-02-07T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Commercial",
+   "derived_address": "5972 N ORANGE BLVD",
+   "gpsx": "576820.47",
+   "gpsy": "1550002.85"
+  },
+  {
+   "apno": "CE25-010083",
+   "casedt": "2025-03-09T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Lot",
+   "derived_address": "8788 CARTER ST",
+   "gpsx": "530993.71",
+   "gpsy": "1508021.94"
+  },
+  {
+   "apno": "CE25-010084",
+   "casedt": "2025-01-17T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "4204 W COLONIAL DR",
+   "gpsx": "543432.93",
+   "gpsy": "1505861.50"
+  },
+  {
+   "apno": "CE25-010085",
+   "casedt": "2025-06-30T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Housing",
+   "derived_address": "8686 MERCY DR",
+   "gpsx": "528926.15",
+   "gpsy": "1520118.04"
+  },
+  {
+   "apno": "CE25-010086",
+   "casedt": "2025-01-23T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Zoning",
+   "derived_address": "2755 CARTER ST",
+   "gpsx": "511115.46",
+   "gpsy": "1502253.47"
+  },
+  {
+   "apno": "CE25-010087",
+   "casedt": "2025-04-02T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "1452 E ROBINSON ST",
+   "gpsx": "547094.02",
+   "gpsy": "1518884.75"
+  },
+  {
+   "apno": "CE25-010088",
+   "casedt": "2025-02-21T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Housing",
+   "derived_address": "1336 MERCY DR",
+   "gpsx": "561605.64",
+   "gpsy": "1535032.43"
+  },
+  {
+   "apno": "CE25-010089",
+   "casedt": "2025-08-17T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Housing",
+   "derived_address": "6636 E ROBINSON ST",
+   "gpsx": "552462.95",
+   "gpsy": "1544165.43"
+  },
+  {
+   "apno": "CE25-010090",
+   "casedt": "2025-08-27T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Housing",
+   "derived_address": "9209 CARTER ST",
+   "gpsx": "539970.42",
+   "gpsy": "1535141.82"
+  },
+  {
+   "apno": "CE25-010091",
+   "casedt": "2025-07-27T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Zoning",
+   "derived_address": "6601 PARRAMORE AVE",
+   "gpsx": "516487.78",
+   "gpsy": "1551353.64"
+  },
+  {
+   "apno": "CE25-010092",
+   "casedt": "2025-10-15T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Lot",
+   "derived_address": "2527 CARTER ST",
+   "gpsx": "519530.83",
+   "gpsy": "1530489.00"
+  },
+  {
+   "apno": "CE25-010093",
+   "casedt": "2025-07-25T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "6116 E ROBINSON ST",
+   "gpsx": "515446.66",
+   "gpsy": "1503614.83"
+  },
+  {
+   "apno": "CE25-010094",
+   "casedt": "2025-03-04T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Zoning",
+   "derived_address": "1966 PARRAMORE AVE",
+   "gpsx": "515015.80",
+   "gpsy": "1539363.00"
+  },
+  {
+   "apno": "CE25-010095",
+   "casedt": "2025-05-29T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Commercial",
+   "derived_address": "2240 S KIRKMAN RD",
+   "gpsx": "548966.12",
+   "gpsy": "1499623.53"
+  },
+  {
+   "apno": "CE25-010096",
+   "casedt": "2025-03-22T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "6933 CARTER ST",
+   "gpsx": "548501.17",
+   "gpsy": "1503431.29"
+  },
+  {
+   "apno": "CE25-010097",
+   "casedt": "2025-06-15T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Housing",
+   "derived_address": "4661 N ORANGE BLVD",
+   "gpsx": "507670.79",
+   "gpsy": "1551989.18"
+  },
+  {
+   "apno": "CE25-010098",
+   "casedt": "2025-09-15T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "2233 W COLONIAL DR",
+   "gpsx": "517858.59",
+   "gpsy": "1539127.78"
+  },
+  {
+   "apno": "CE25-010099",
+   "casedt": "2025-10-23T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Commercial",
+   "derived_address": "1039 S KIRKMAN RD",
+   "gpsx": "525455.56",
+   "gpsy": "1516708.57"
+  },
+  {
+   "apno": "CE25-010100",
+   "casedt": "2025-04-01T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "1033 N ORANGE BLVD",
+   "gpsx": "521707.06",
+   "gpsy": "1525412.34"
+  },
+  {
+   "apno": "CE25-010101",
+   "casedt": "2025-09-12T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Zoning",
+   "derived_address": "2780 CARTER ST",
+   "gpsx": "574090.83",
+   "gpsy": "1508466.04"
+  },
+  {
+   "apno": "CE25-010102",
+   "casedt": "2025-08-05T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "2452 PARRAMORE AVE",
+   "gpsx": "559212.09",
+   "gpsy": "1527502.01"
+  },
+  {
+   "apno": "CE25-010103",
+   "casedt": "2025-04-29T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "9202 N ORANGE BLVD",
+   "gpsx": "508657.43",
+   "gpsy": "1508707.31"
+  },
+  {
+   "apno": "CE25-010104",
+   "casedt": "2025-11-07T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Housing",
+   "derived_address": "3294 E ROBINSON ST",
+   "gpsx": "556256.73",
+   "gpsy": "1510031.94"
+  },
+  {
+   "apno": "CE25-010105",
+   "casedt": "2025-09-23T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "8516 N ORANGE BLVD",
+   "gpsx": "556747.08",
+   "gpsy": "1547015.28"
+  },
+  {
+   "apno": "CE25-010106",
+   "casedt": "2025-11-03T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Sign",
+   "derived_address": "4878 E ROBINSON ST",
+   "gpsx": "574162.06",
+   "gpsy": "1525864.25"
+  },
+  {
+   "apno": "CE25-010107",
+   "casedt": "2025-08-30T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Lot",
+   "derived_address": "4540 W CHURCH ST",
+   "gpsx": "528529.91",
+   "gpsy": "1541201.36"
+  },
+  {
+   "apno": "CE25-010108",
+   "casedt": "2025-10-01T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Housing",
+   "derived_address": "6210 MERCY DR",
+   "gpsx": "535233.80",
+   "gpsy": "1539613.74"
+  },
+  {
+   "apno": "CE25-010109",
+   "casedt": "2025-04-14T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Sign",
+   "derived_address": "3363 CARTER ST",
+   "gpsx": "567178.11",
+   "gpsy": "1532205.71"
+  },
+  {
+   "apno": "CE25-010110",
+   "casedt": "2025-10-23T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Housing",
+   "derived_address": "6523 CARTER ST",
+   "gpsx": "533297.51",
+   "gpsy": "1510339.29"
+  },
+  {
+   "apno": "CE25-010111",
+   "casedt": "2025-02-06T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Housing",
+   "derived_address": "7602 N ORANGE BLVD",
+   "gpsx": "532906.35",
+   "gpsy": "1514286.95"
+  },
+  {
+   "apno": "CE25-010112",
+   "casedt": "2025-09-27T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Lot",
+   "derived_address": "5964 CARTER ST",
+   "gpsx": "540952.97",
+   "gpsy": "1500145.86"
+  },
+  {
+   "apno": "CE25-010113",
+   "casedt": "2025-06-17T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Sign",
+   "derived_address": "1979 E ROBINSON ST",
+   "gpsx": "554795.90",
+   "gpsy": "1509636.09"
+  },
+  {
+   "apno": "CE25-010114",
+   "casedt": "2025-06-21T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Sign",
+   "derived_address": "1966 E ROBINSON ST",
+   "gpsx": "535128.94",
+   "gpsy": "1524040.64"
+  },
+  {
+   "apno": "CE25-010115",
+   "casedt": "2025-09-28T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Sign",
+   "derived_address": "2226 E ROBINSON ST",
+   "gpsx": "550856.06",
+   "gpsy": "1503666.42"
+  },
+  {
+   "apno": "CE25-010116",
+   "casedt": "2025-05-10T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Sign",
+   "derived_address": "4732 CARTER ST",
+   "gpsx": "549130.94",
+   "gpsy": "1522122.64"
+  },
+  {
+   "apno": "CE25-010117",
+   "casedt": "2025-09-29T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Zoning",
+   "derived_address": "6609 CARTER ST",
+   "gpsx": "552999.23",
+   "gpsy": "1544889.76"
+  },
+  {
+   "apno": "CE25-010118",
+   "casedt": "2025-10-15T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Housing",
+   "derived_address": "5046 MERCY DR",
+   "gpsx": "558581.64",
+   "gpsy": "1499770.85"
+  },
+  {
+   "apno": "CE25-010119",
+   "casedt": "2025-09-05T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Commercial",
+   "derived_address": "1184 S KIRKMAN RD",
+   "gpsx": "523348.12",
+   "gpsy": "1519939.98"
+  },
+  {
+   "apno": "CE25-010120",
+   "casedt": "2025-08-11T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Lot",
+   "derived_address": "496 MERCY DR",
+   "gpsx": "559816.80",
+   "gpsy": "1556551.33"
+  },
+  {
+   "apno": "CE25-010121",
+   "casedt": "2025-02-21T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Lot",
+   "derived_address": "2344 CARTER ST",
+   "gpsx": "530059.93",
+   "gpsy": "1509589.82"
+  },
+  {
+   "apno": "CE25-010122",
+   "casedt": "2025-01-17T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "3168 W COLONIAL DR",
+   "gpsx": "558250.69",
+   "gpsy": "1523081.03"
+  },
+  {
+   "apno": "CE25-010123",
+   "casedt": "2025-04-01T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Lot",
+   "derived_address": "6210 W CHURCH ST",
+   "gpsx": "0",
+   "gpsy": "0"
+  },
+  {
+   "apno": "CE25-010124",
+   "casedt": "2025-11-15T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Sign",
+   "derived_address": "6750 W CHURCH ST",
+   "gpsx": "553087.96",
+   "gpsy": "1533179.24"
+  },
+  {
+   "apno": "CE25-010125",
+   "casedt": "2025-05-28T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Sign",
+   "derived_address": "7051 W CHURCH ST",
+   "gpsx": "573486.67",
+   "gpsy": "1511758.97"
+  },
+  {
+   "apno": "CE25-010126",
+   "casedt": "2025-07-07T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Housing",
+   "derived_address": "3719 W CHURCH ST",
+   "gpsx": "512370.03",
+   "gpsy": "1525022.12"
+  },
+  {
+   "apno": "CE25-010127",
+   "casedt": "2025-03-07T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Lot",
+   "derived_address": "2262 W CHURCH ST",
+   "gpsx": "511706.46",
+   "gpsy": "1509274.52"
+  },
+  {
+   "apno": "CE25-010128",
+   "casedt": "2025-03-06T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Lot",
+   "derived_address": "5698 N ORANGE BLVD",
+   "gpsx": "537361.78",
+   "gpsy": "1537720.79"
+  },
+  {
+   "apno": "CE25-010129",
+   "casedt": "2025-05-16T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "1110 CARTER ST",
+   "gpsx": "537031.79",
+   "gpsy": "1525261.10"
+  },
+  {
+   "apno": "CE25-010130",
+   "casedt": "2025-02-16T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Sign",
+   "derived_address": "9377 CARTER ST",
+   "gpsx": "531838.02",
+   "gpsy": "1555729.91"
+  },
+  {
+   "apno": "CE25-010131",
+   "casedt": "2025-01-31T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "8207 PARRAMORE AVE",
+   "gpsx": "521259.13",
+   "gpsy": "1511711.99"
+  },
+  {
+   "apno": "CE25-010132",
+   "casedt": "2025-09-16T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Commercial",
+   "derived_address": "3808 W CHURCH ST",
+   "gpsx": "570296.63",
+   "gpsy": "1493888.14"
+  },
+  {
+   "apno": "CE25-010133",
+   "casedt": "2025-08-27T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "2331 W COLONIAL DR",
+   "gpsx": "510469.75",
+   "gpsy": "1530690.46"
+  },
+  {
+   "apno": "CE25-010134",
+   "casedt": "2025-08-07T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "7491 PARRAMORE AVE",
+   "gpsx": "565875.34",
+   "gpsy": "1509010.45"
+  },
+  {
+   "apno": "CE25-010135",
+   "casedt": "2025-11-18T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Commercial",
+   "derived_address": "4104 E ROBINSON ST",
+   "gpsx": "508196.74",
+   "gpsy": "1550006.42"
+  },
+  {
+   "apno": "CE25-010136",
+   "casedt": "2025-09-18T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Sign",
+   "derived_address": "693 PARRAMORE AVE",
+   "gpsx": "530993.09",
+   "gpsy": "1528437.05"
+  },
+  {
+   "apno": "CE25-010137",
+   "casedt": "2025-01-24T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "7026 W COLONIAL DR",
+   "gpsx": "539916.41",
+   "gpsy": "1536933.62"
+  },
+  {
+   "apno": "CE25-010138",
+   "casedt": "2025-04-13T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Housing",
+   "derived_address": "9780 PARRAMORE AVE",
+   "gpsx": "530020.15",
+   "gpsy": "1531658.49"
+  },
+  {
+   "apno": "CE25-010139",
+   "casedt": "2025-05-27T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Housing",
+   "derived_address": "6641 W COLONIAL DR",
+   "gpsx": "530303.11",
+   "gpsy": "1535539.10"
+  },
+  {
+   "apno": "CE25-010140",
+   "casedt": "2025-05-29T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Housing",
+   "derived_address": "301 E ROBINSON ST",
+   "gpsx": "557961.93",
+   "gpsy": "1537961.02"
+  },
+  {
+   "apno": "CE25-010141",
+   "casedt": "2025-07-25T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "3954 E ROBINSON ST",
+   "gpsx": "555048.04",
+   "gpsy": "1513344.60"
+  },
+  {
+   "apno": "CE25-010142",
+   "casedt": "2025-09-21T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "2550 W CHURCH ST",
+   "gpsx": "530490.83",
+   "gpsy": "1537042.57"
+  },
+  {
+   "apno": "CE25-010143",
+   "casedt": "2025-08-07T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Sign",
+   "derived_address": "160 MERCY DR",
+   "gpsx": "559753.74",
+   "gpsy": "1497218.83"
+  },
+  {
+   "apno": "CE25-010144",
+   "casedt": "2025-04-12T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Zoning",
+   "derived_address": "8891 S KIRKMAN RD",
+   "gpsx": "512835.90",
+   "gpsy": "1498390.82"
+  },
+  {
+   "apno": "CE25-010145",
+   "casedt": "2025-09-13T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "9680 MERCY DR",
+   "gpsx": "518201.31",
+   "gpsy": "1519317.94"
+  },
+  {
+   "apno": "CE25-010146",
+   "casedt": "2025-09-25T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Lot",
+   "derived_address": "6674 W COLONIAL DR",
+   "gpsx": "523172.25",
+   "gpsy": "1529237.89"
+  },
+  {
+   "apno": "CE25-010147",
+   "casedt": "2025-04-07T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Sign",
+   "derived_address": "9479 PARRAMORE AVE",
+   "gpsx": "565978.30",
+   "gpsy": "1508350.17"
+  },
+  {
+   "apno": "CE25-010148",
+   "casedt": "2025-02-03T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Lot",
+   "derived_address": "7285 W CHURCH ST",
+   "gpsx": "519197.69",
+   "gpsy": "1530139.93"
+  },
+  {
+   "apno": "CE25-010149",
+   "casedt": "2025-09-24T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Sign",
+   "derived_address": "3909 PARRAMORE AVE",
+   "gpsx": "575287.55",
+   "gpsy": "1507955.43"
+  },
+  {
+   "apno": "CE25-010150",
+   "casedt": "2025-01-10T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Lot",
+   "derived_address": "3462 MERCY DR",
+   "gpsx": "552217.64",
+   "gpsy": "1542032.48"
+  },
+  {
+   "apno": "CE25-010151",
+   "casedt": "2025-03-15T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Zoning",
+   "derived_address": "5594 PARRAMORE AVE",
+   "gpsx": "571135.59",
+   "gpsy": "1549523.93"
+  },
+  {
+   "apno": "CE25-010152",
+   "casedt": "2025-05-03T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Housing",
+   "derived_address": "7293 W CHURCH ST",
+   "gpsx": "519137.16",
+   "gpsy": "1509440.71"
+  },
+  {
+   "apno": "CE25-010153",
+   "casedt": "2025-05-09T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Commercial",
+   "derived_address": "5277 N ORANGE BLVD",
+   "gpsx": "556008.95",
+   "gpsy": "1533683.33"
+  },
+  {
+   "apno": "CE25-010154",
+   "casedt": "2025-04-23T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Lot",
+   "derived_address": "672 N ORANGE BLVD",
+   "gpsx": "549759.15",
+   "gpsy": "1509141.82"
+  },
+  {
+   "apno": "CE25-010155",
+   "casedt": "2025-06-01T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Commercial",
+   "derived_address": "2350 W COLONIAL DR",
+   "gpsx": "553046.42",
+   "gpsy": "1512272.16"
+  },
+  {
+   "apno": "CE25-010156",
+   "casedt": "2025-06-29T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Zoning",
+   "derived_address": "8645 PARRAMORE AVE",
+   "gpsx": "515614.72",
+   "gpsy": "1503263.98"
+  },
+  {
+   "apno": "CE25-010157",
+   "casedt": "2025-10-08T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Housing",
+   "derived_address": "3683 S KIRKMAN RD",
+   "gpsx": "521734.24",
+   "gpsy": "1501954.47"
+  },
+  {
+   "apno": "CE25-010158",
+   "casedt": "2025-05-02T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Lot",
+   "derived_address": "9197 PARRAMORE AVE",
+   "gpsx": "512476.94",
+   "gpsy": "1531588.50"
+  },
+  {
+   "apno": "CE25-010159",
+   "casedt": "2025-05-20T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "3151 PARRAMORE AVE",
+   "gpsx": "537349.81",
+   "gpsy": "1536203.78"
+  },
+  {
+   "apno": "CE25-010160",
+   "casedt": "2025-03-03T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Housing",
+   "derived_address": "6726 W COLONIAL DR",
+   "gpsx": "554828.31",
+   "gpsy": "1547260.71"
+  },
+  {
+   "apno": "CE25-010161",
+   "casedt": "2025-03-16T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Sign",
+   "derived_address": "4735 S KIRKMAN RD",
+   "gpsx": "504577.99",
+   "gpsy": "1500167.00"
+  },
+  {
+   "apno": "CE25-010162",
+   "casedt": "2025-05-08T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Commercial",
+   "derived_address": "8436 W COLONIAL DR",
+   "gpsx": "575754.97",
+   "gpsy": "1527129.49"
+  },
+  {
+   "apno": "CE25-010163",
+   "casedt": "2025-10-15T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Housing",
+   "derived_address": "7999 W COLONIAL DR",
+   "gpsx": "536835.33",
+   "gpsy": "1516372.82"
+  },
+  {
+   "apno": "CE25-010164",
+   "casedt": "2025-09-02T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Sign",
+   "derived_address": "2989 N ORANGE BLVD",
+   "gpsx": "557158.32",
+   "gpsy": "1510358.45"
+  },
+  {
+   "apno": "CE25-010165",
+   "casedt": "2025-01-29T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Housing",
+   "derived_address": "2111 N ORANGE BLVD",
+   "gpsx": "556807.85",
+   "gpsy": "1511264.95"
+  },
+  {
+   "apno": "CE25-010166",
+   "casedt": "2025-11-16T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Lot",
+   "derived_address": "7915 CARTER ST",
+   "gpsx": "537324.96",
+   "gpsy": "1543541.11"
+  },
+  {
+   "apno": "CE25-010167",
+   "casedt": "2025-07-31T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Sign",
+   "derived_address": "9118 CARTER ST",
+   "gpsx": "510103.31",
+   "gpsy": "1509357.30"
+  },
+  {
+   "apno": "CE25-010168",
+   "casedt": "2025-04-09T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Sign",
+   "derived_address": "3257 W CHURCH ST",
+   "gpsx": "532058.35",
+   "gpsy": "1514342.90"
+  },
+  {
+   "apno": "CE25-010169",
+   "casedt": "2025-08-02T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Lot",
+   "derived_address": "7977 E ROBINSON ST",
+   "gpsx": "562674.12",
+   "gpsy": "1515611.04"
+  },
+  {
+   "apno": "CE25-010170",
+   "casedt": "2025-07-29T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Zoning",
+   "derived_address": "4938 MERCY DR",
+   "gpsx": "567055.56",
+   "gpsy": "1521107.43"
+  },
+  {
+   "apno": "CE25-010171",
+   "casedt": "2025-06-10T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Commercial",
+   "derived_address": "3729 W CHURCH ST",
+   "gpsx": "545685.20",
+   "gpsy": "1551711.15"
+  },
+  {
+   "apno": "CE25-010172",
+   "casedt": "2025-10-16T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Sign",
+   "derived_address": "779 W CHURCH ST",
+   "gpsx": "521729.79",
+   "gpsy": "1528696.60"
+  },
+  {
+   "apno": "CE25-010173",
+   "casedt": "2025-05-17T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Housing",
+   "derived_address": "4616 MERCY DR",
+   "gpsx": "550721.97",
+   "gpsy": "1507464.34"
+  },
+  {
+   "apno": "CE25-010174",
+   "casedt": "2025-08-08T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "941 W CHURCH ST",
+   "gpsx": "0",
+   "gpsy": "0"
+  },
+  {
+   "apno": "CE25-010175",
+   "casedt": "2025-01-13T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Commercial",
+   "derived_address": "8730 CARTER ST",
+   "gpsx": "561014.93",
+   "gpsy": "1543396.72"
+  },
+  {
+   "apno": "CE25-010176",
+   "casedt": "2025-08-14T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "3952 W CHURCH ST",
+   "gpsx": "529799.31",
+   "gpsy": "1520014.97"
+  },
+  {
+   "apno": "CE25-010177",
+   "casedt": "2025-04-07T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Zoning",
+   "derived_address": "9663 E ROBINSON ST",
+   "gpsx": "553848.56",
+   "gpsy": "1512799.24"
+  },
+  {
+   "apno": "CE25-010178",
+   "casedt": "2025-11-02T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Zoning",
+   "derived_address": "5420 W COLONIAL DR",
+   "gpsx": "521121.76",
+   "gpsy": "1497630.68"
+  },
+  {
+   "apno": "CE25-010179",
+   "casedt": "2025-11-15T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "3085 MERCY DR",
+   "gpsx": "525524.17",
+   "gpsy": "1527687.85"
+  },
+  {
+   "apno": "CE25-010180",
+   "casedt": "2025-10-13T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Lot",
+   "derived_address": "4216 S KIRKMAN RD",
+   "gpsx": "527013.52",
+   "gpsy": "1521356.65"
+  },
+  {
+   "apno": "CE25-010181",
+   "casedt": "2025-03-23T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "349 MERCY DR",
+   "gpsx": "562792.78",
+   "gpsy": "1515862.70"
+  },
+  {
+   "apno": "CE25-010182",
+   "casedt": "2025-06-11T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Zoning",
+   "derived_address": "4336 MERCY DR",
+   "gpsx": "530738.87",
+   "gpsy": "1501050.80"
+  },
+  {
+   "apno": "CE25-010183",
+   "casedt": "2025-10-02T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Zoning",
+   "derived_address": "9827 CARTER ST",
+   "gpsx": "533568.75",
+   "gpsy": "1500418.01"
+  },
+  {
+   "apno": "CE25-010184",
+   "casedt": "2025-08-28T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "3914 PARRAMORE AVE",
+   "gpsx": "548160.92",
+   "gpsy": "1511455.72"
+  },
+  {
+   "apno": "CE25-010185",
+   "casedt": "2025-11-15T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Zoning",
+   "derived_address": "1887 CARTER ST",
+   "gpsx": "544963.18",
+   "gpsy": "1548980.68"
+  },
+  {
+   "apno": "CE25-010186",
+   "casedt": "2025-07-13T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Lot",
+   "derived_address": "1115 PARRAMORE AVE",
+   "gpsx": "527375.16",
+   "gpsy": "1538839.29"
+  },
+  {
+   "apno": "CE25-010187",
+   "casedt": "2025-08-07T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Sign",
+   "derived_address": "3136 E ROBINSON ST",
+   "gpsx": "544905.65",
+   "gpsy": "1532811.66"
+  },
+  {
+   "apno": "CE25-010188",
+   "casedt": "2025-07-16T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Sign",
+   "derived_address": "2202 S KIRKMAN RD",
+   "gpsx": "565298.32",
+   "gpsy": "1545430.76"
+  },
+  {
+   "apno": "CE25-010189",
+   "casedt": "2025-07-26T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Sign",
+   "derived_address": "1224 W CHURCH ST",
+   "gpsx": "560378.75",
+   "gpsy": "1511529.40"
+  },
+  {
+   "apno": "CE25-010190",
+   "casedt": "2025-08-28T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "3572 S KIRKMAN RD",
+   "gpsx": "523447.39",
+   "gpsy": "1519685.27"
+  },
+  {
+   "apno": "CE25-010191",
+   "casedt": "2025-08-24T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Sign",
+   "derived_address": "4894 MERCY DR",
+   "gpsx": "553466.94",
+   "gpsy": "1511306.00"
+  },
+  {
+   "apno": "CE25-010192",
+   "casedt": "2025-08-03T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Zoning",
+   "derived_address": "199 E ROBINSON ST",
+   "gpsx": "526136.30",
+   "gpsy": "1519565.09"
+  },
+  {
+   "apno": "CE25-010193",
+   "casedt": "2025-09-19T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "6488 W COLONIAL DR",
+   "gpsx": "529342.29",
+   "gpsy": "1499169.18"
+  },
+  {
+   "apno": "CE25-010194",
+   "casedt": "2025-08-03T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Housing",
+   "derived_address": "8929 E ROBINSON ST",
+   "gpsx": "568378.88",
+   "gpsy": "1542700.83"
+  },
+  {
+   "apno": "CE25-010195",
+   "casedt": "2025-03-19T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Sign",
+   "derived_address": "1122 MERCY DR",
+   "gpsx": "532095.51",
+   "gpsy": "1500650.55"
+  },
+  {
+   "apno": "CE25-010196",
+   "casedt": "2025-07-03T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "2137 E ROBINSON ST",
+   "gpsx": "554673.21",
+   "gpsy": "1512811.17"
+  },
+  {
+   "apno": "CE25-010197",
+   "casedt": "2025-06-27T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Lot",
+   "derived_address": "9366 CARTER ST",
+   "gpsx": "0",
+   "gpsy": "0"
+  },
+  {
+   "apno": "CE25-010198",
+   "casedt": "2025-08-30T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "170 E ROBINSON ST",
+   "gpsx": "551869.43",
+   "gpsy": "1511964.28"
+  },
+  {
+   "apno": "CE25-010199",
+   "casedt": "2025-06-11T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Sign",
+   "derived_address": "7071 PARRAMORE AVE",
+   "gpsx": "522137.69",
+   "gpsy": "1533903.71"
+  },
+  {
+   "apno": "CE25-010200",
+   "casedt": "2025-10-13T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "5667 W CHURCH ST",
+   "gpsx": "567649.61",
+   "gpsy": "1532304.50"
+  },
+  {
+   "apno": "CE25-010201",
+   "casedt": "2025-05-18T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Lot",
+   "derived_address": "9624 S KIRKMAN RD",
+   "gpsx": "531014.17",
+   "gpsy": "1493918.32"
+  },
+  {
+   "apno": "CE25-010202",
+   "casedt": "2025-10-24T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Sign",
+   "derived_address": "6077 W COLONIAL DR",
+   "gpsx": "553961.37",
+   "gpsy": "1508736.26"
+  },
+  {
+   "apno": "CE25-010203",
+   "casedt": "2025-08-10T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Commercial",
+   "derived_address": "9558 PARRAMORE AVE",
+   "gpsx": "561772.39",
+   "gpsy": "1512013.48"
+  },
+  {
+   "apno": "CE25-010204",
+   "casedt": "2025-06-17T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Sign",
+   "derived_address": "5089 S KIRKMAN RD",
+   "gpsx": "535846.29",
+   "gpsy": "1500236.07"
+  },
+  {
+   "apno": "CE25-010205",
+   "casedt": "2025-03-12T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Lot",
+   "derived_address": "4165 S KIRKMAN RD",
+   "gpsx": "553838.94",
+   "gpsy": "1547299.52"
+  },
+  {
+   "apno": "CE25-010206",
+   "casedt": "2025-03-15T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Zoning",
+   "derived_address": "7723 N ORANGE BLVD",
+   "gpsx": "558855.99",
+   "gpsy": "1546597.88"
+  },
+  {
+   "apno": "CE25-010207",
+   "casedt": "2025-01-13T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Commercial",
+   "derived_address": "9870 PARRAMORE AVE",
+   "gpsx": "517346.29",
+   "gpsy": "1536561.85"
+  },
+  {
+   "apno": "CE25-010208",
+   "casedt": "2025-02-21T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Zoning",
+   "derived_address": "2994 S KIRKMAN RD",
+   "gpsx": "540158.88",
+   "gpsy": "1500710.78"
+  },
+  {
+   "apno": "CE25-010209",
+   "casedt": "2025-07-28T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Lot",
+   "derived_address": "4706 W COLONIAL DR",
+   "gpsx": "566360.34",
+   "gpsy": "1508061.29"
+  },
+  {
+   "apno": "CE25-010210",
+   "casedt": "2025-01-09T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Commercial",
+   "derived_address": "8836 MERCY DR",
+   "gpsx": "554300.46",
+   "gpsy": "1523796.33"
+  },
+  {
+   "apno": "CE25-010211",
+   "casedt": "2025-04-09T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Sign",
+   "derived_address": "3565 W CHURCH ST",
+   "gpsx": "575178.21",
+   "gpsy": "1512661.91"
+  },
+  {
+   "apno": "CE25-010212",
+   "casedt": "2025-03-19T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Housing",
+   "derived_address": "5599 MERCY DR",
+   "gpsx": "510953.87",
+   "gpsy": "1509097.19"
+  },
+  {
+   "apno": "CE25-010213",
+   "casedt": "2025-08-06T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Zoning",
+   "derived_address": "3059 S KIRKMAN RD",
+   "gpsx": "538839.37",
+   "gpsy": "1536010.88"
+  },
+  {
+   "apno": "CE25-010214",
+   "casedt": "2025-10-07T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "9509 W CHURCH ST",
+   "gpsx": "530202.49",
+   "gpsy": "1541311.19"
+  },
+  {
+   "apno": "CE25-010215",
+   "casedt": "2025-08-11T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Sign",
+   "derived_address": "3162 W CHURCH ST",
+   "gpsx": "528590.48",
+   "gpsy": "1556145.34"
+  },
+  {
+   "apno": "CE25-010216",
+   "casedt": "2025-11-29T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Sign",
+   "derived_address": "3389 CARTER ST",
+   "gpsx": "529380.24",
+   "gpsy": "1529567.32"
+  },
+  {
+   "apno": "CE25-010217",
+   "casedt": "2025-08-26T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Housing",
+   "derived_address": "8196 MERCY DR",
+   "gpsx": "0",
+   "gpsy": "0"
+  },
+  {
+   "apno": "CE25-010218",
+   "casedt": "2025-06-19T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Sign",
+   "derived_address": "8572 MERCY DR",
+   "gpsx": "550621.35",
+   "gpsy": "1508975.73"
+  },
+  {
+   "apno": "CE25-010219",
+   "casedt": "2025-06-22T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Commercial",
+   "derived_address": "928 W COLONIAL DR",
+   "gpsx": "531042.76",
+   "gpsy": "1557698.98"
+  },
+  {
+   "apno": "CE25-010220",
+   "casedt": "2025-02-11T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "9586 E ROBINSON ST",
+   "gpsx": "557895.81",
+   "gpsy": "1513462.36"
+  },
+  {
+   "apno": "CE25-010221",
+   "casedt": "2025-10-25T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Lot",
+   "derived_address": "6011 N ORANGE BLVD",
+   "gpsx": "506212.44",
+   "gpsy": "1550886.32"
+  },
+  {
+   "apno": "CE25-010222",
+   "casedt": "2025-01-13T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Sign",
+   "derived_address": "3671 W COLONIAL DR",
+   "gpsx": "516066.28",
+   "gpsy": "1550478.42"
+  },
+  {
+   "apno": "CE25-010223",
+   "casedt": "2025-01-15T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Zoning",
+   "derived_address": "6325 PARRAMORE AVE",
+   "gpsx": "572894.27",
+   "gpsy": "1518708.59"
+  },
+  {
+   "apno": "CE25-010224",
+   "casedt": "2025-11-10T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "4476 N ORANGE BLVD",
+   "gpsx": "532441.24",
+   "gpsy": "1536776.42"
+  },
+  {
+   "apno": "CE25-010225",
+   "casedt": "2025-02-06T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Sign",
+   "derived_address": "2431 N ORANGE BLVD",
+   "gpsx": "503900.65",
+   "gpsy": "1500397.63"
+  },
+  {
+   "apno": "CE25-010226",
+   "casedt": "2025-10-24T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Commercial",
+   "derived_address": "2711 W COLONIAL DR",
+   "gpsx": "548715.55",
+   "gpsy": "1529954.55"
+  },
+  {
+   "apno": "CE25-010227",
+   "casedt": "2025-09-12T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Zoning",
+   "derived_address": "3162 MERCY DR",
+   "gpsx": "544318.33",
+   "gpsy": "1506083.98"
+  },
+  {
+   "apno": "CE25-010228",
+   "casedt": "2025-09-25T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Commercial",
+   "derived_address": "1792 W CHURCH ST",
+   "gpsx": "507106.43",
+   "gpsy": "1554761.34"
+  },
+  {
+   "apno": "CE25-010229",
+   "casedt": "2025-04-02T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Housing",
+   "derived_address": "9358 S KIRKMAN RD",
+   "gpsx": "508839.92",
+   "gpsy": "1521612.67"
+  },
+  {
+   "apno": "CE25-010230",
+   "casedt": "2025-02-16T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Lot",
+   "derived_address": "1432 E ROBINSON ST",
+   "gpsx": "534768.48",
+   "gpsy": "1514374.23"
+  },
+  {
+   "apno": "CE25-010231",
+   "casedt": "2025-02-10T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Lot",
+   "derived_address": "1404 S KIRKMAN RD",
+   "gpsx": "516820.81",
+   "gpsy": "1526087.49"
+  },
+  {
+   "apno": "CE25-010232",
+   "casedt": "2025-12-01T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "9659 MERCY DR",
+   "gpsx": "524815.67",
+   "gpsy": "1517103.11"
+  },
+  {
+   "apno": "CE25-010233",
+   "casedt": "2025-04-14T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Sign",
+   "derived_address": "7911 S KIRKMAN RD",
+   "gpsx": "563336.13",
+   "gpsy": "1545062.65"
+  },
+  {
+   "apno": "CE25-010234",
+   "casedt": "2025-05-23T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Zoning",
+   "derived_address": "7079 W COLONIAL DR",
+   "gpsx": "537997.79",
+   "gpsy": "1522090.09"
+  },
+  {
+   "apno": "CE25-010235",
+   "casedt": "2025-06-17T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Housing",
+   "derived_address": "1850 E ROBINSON ST",
+   "gpsx": "536949.81",
+   "gpsy": "1526529.71"
+  },
+  {
+   "apno": "CE25-010236",
+   "casedt": "2025-09-23T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "2643 MERCY DR",
+   "gpsx": "553458.21",
+   "gpsy": "1521840.28"
+  },
+  {
+   "apno": "CE25-010237",
+   "casedt": "2025-11-27T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Zoning",
+   "derived_address": "7463 CARTER ST",
+   "gpsx": "549056.31",
+   "gpsy": "1505205.77"
+  },
+  {
+   "apno": "CE25-010238",
+   "casedt": "2025-11-26T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Lot",
+   "derived_address": "466 CARTER ST",
+   "gpsx": "545928.11",
+   "gpsy": "1516184.26"
+  },
+  {
+   "apno": "CE25-010239",
+   "casedt": "2025-02-10T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "165 W COLONIAL DR",
+   "gpsx": "518285.70",
+   "gpsy": "1525365.48"
+  },
+  {
+   "apno": "CE25-010240",
+   "casedt": "2025-08-20T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Sign",
+   "derived_address": "9763 W CHURCH ST",
+   "gpsx": "550044.82",
+   "gpsy": "1498794.50"
+  },
+  {
+   "apno": "CE25-010241",
+   "casedt": "2025-01-08T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "9710 MERCY DR",
+   "gpsx": "509535.20",
+   "gpsy": "1529659.75"
+  },
+  {
+   "apno": "CE25-010242",
+   "casedt": "2025-01-05T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Sign",
+   "derived_address": "2282 W CHURCH ST",
+   "gpsx": "544439.14",
+   "gpsy": "1496315.46"
+  },
+  {
+   "apno": "CE25-010243",
+   "casedt": "2025-02-12T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "1921 S KIRKMAN RD",
+   "gpsx": "512821.06",
+   "gpsy": "1542270.32"
+  },
+  {
+   "apno": "CE25-010244",
+   "casedt": "2025-04-11T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Sign",
+   "derived_address": "2856 MERCY DR",
+   "gpsx": "565113.91",
+   "gpsy": "1543097.05"
+  },
+  {
+   "apno": "CE25-010245",
+   "casedt": "2025-05-02T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Housing",
+   "derived_address": "8601 N ORANGE BLVD",
+   "gpsx": "575810.95",
+   "gpsy": "1505891.73"
+  },
+  {
+   "apno": "CE25-010246",
+   "casedt": "2025-11-19T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Housing",
+   "derived_address": "656 PARRAMORE AVE",
+   "gpsx": "543947.96",
+   "gpsy": "1509129.69"
+  },
+  {
+   "apno": "CE25-010247",
+   "casedt": "2025-11-10T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Sign",
+   "derived_address": "7907 N ORANGE BLVD",
+   "gpsx": "535731.72",
+   "gpsy": "1539594.92"
+  },
+  {
+   "apno": "CE25-010248",
+   "casedt": "2025-05-27T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "2997 S KIRKMAN RD",
+   "gpsx": "574081.02",
+   "gpsy": "1518498.10"
+  },
+  {
+   "apno": "CE25-010249",
+   "casedt": "2025-04-05T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "6751 S KIRKMAN RD",
+   "gpsx": "534198.96",
+   "gpsy": "1540201.81"
+  },
+  {
+   "apno": "CE25-010250",
+   "casedt": "2025-08-13T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Commercial",
+   "derived_address": "212 MERCY DR",
+   "gpsx": "538017.69",
+   "gpsy": "1524144.07"
+  },
+  {
+   "apno": "CE25-010251",
+   "casedt": "2025-07-25T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Zoning",
+   "derived_address": "7930 W CHURCH ST",
+   "gpsx": "551982.40",
+   "gpsy": "1527934.76"
+  },
+  {
+   "apno": "CE25-010252",
+   "casedt": "2025-06-05T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "4281 MERCY DR",
+   "gpsx": "579058.33",
+   "gpsy": "1513582.47"
+  },
+  {
+   "apno": "CE25-010253",
+   "casedt": "2025-04-16T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "7337 CARTER ST",
+   "gpsx": "574089.55",
+   "gpsy": "1533485.96"
+  },
+  {
+   "apno": "CE25-010254",
+   "casedt": "2025-01-27T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Zoning",
+   "derived_address": "5685 MERCY DR",
+   "gpsx": "562543.45",
+   "gpsy": "1552756.07"
+  },
+  {
+   "apno": "CE25-010255",
+   "casedt": "2025-11-10T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Lot",
+   "derived_address": "6736 E ROBINSON ST",
+   "gpsx": "518179.22",
+   "gpsy": "1535584.15"
+  },
+  {
+   "apno": "CE25-010256",
+   "casedt": "2025-06-24T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Zoning",
+   "derived_address": "1233 W COLONIAL DR",
+   "gpsx": "565470.34",
+   "gpsy": "1503613.64"
+  },
+  {
+   "apno": "CE25-010257",
+   "casedt": "2025-09-12T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "9425 S KIRKMAN RD",
+   "gpsx": "557778.00",
+   "gpsy": "1534638.79"
+  },
+  {
+   "apno": "CE25-010258",
+   "casedt": "2025-02-19T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Housing",
+   "derived_address": "3843 PARRAMORE AVE",
+   "gpsx": "523186.63",
+   "gpsy": "1510815.76"
+  },
+  {
+   "apno": "CE25-010259",
+   "casedt": "2025-05-06T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Lot",
+   "derived_address": "3296 E ROBINSON ST",
+   "gpsx": "544240.65",
+   "gpsy": "1513404.93"
+  },
+  {
+   "apno": "CE25-010260",
+   "casedt": "2025-02-17T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Zoning",
+   "derived_address": "9651 PARRAMORE AVE",
+   "gpsx": "515953.36",
+   "gpsy": "1504814.91"
+  },
+  {
+   "apno": "CE25-010261",
+   "casedt": "2025-07-26T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Commercial",
+   "derived_address": "5493 CARTER ST",
+   "gpsx": "533707.00",
+   "gpsy": "1501885.93"
+  },
+  {
+   "apno": "CE25-010262",
+   "casedt": "2025-03-28T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Lot",
+   "derived_address": "8611 CARTER ST",
+   "gpsx": "540774.97",
+   "gpsy": "1527505.47"
+  },
+  {
+   "apno": "CE25-010263",
+   "casedt": "2025-09-06T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "3675 W COLONIAL DR",
+   "gpsx": "506161.40",
+   "gpsy": "1499654.17"
+  },
+  {
+   "apno": "CE25-010264",
+   "casedt": "2025-03-13T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Housing",
+   "derived_address": "6180 MERCY DR",
+   "gpsx": "572943.49",
+   "gpsy": "1507949.50"
+  },
+  {
+   "apno": "CE25-010265",
+   "casedt": "2025-11-10T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "6378 PARRAMORE AVE",
+   "gpsx": "0",
+   "gpsy": "0"
+  },
+  {
+   "apno": "CE25-010266",
+   "casedt": "2025-03-04T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "599 W COLONIAL DR",
+   "gpsx": "578839.25",
+   "gpsy": "1510507.74"
+  },
+  {
+   "apno": "CE25-010267",
+   "casedt": "2025-04-23T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Zoning",
+   "derived_address": "6234 S KIRKMAN RD",
+   "gpsx": "558233.59",
+   "gpsy": "1549948.21"
+  },
+  {
+   "apno": "CE25-010268",
+   "casedt": "2025-09-07T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Zoning",
+   "derived_address": "9625 PARRAMORE AVE",
+   "gpsx": "555291.65",
+   "gpsy": "1511567.93"
+  },
+  {
+   "apno": "CE25-010269",
+   "casedt": "2025-03-03T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Commercial",
+   "derived_address": "4527 E ROBINSON ST",
+   "gpsx": "537730.95",
+   "gpsy": "1545375.14"
+  },
+  {
+   "apno": "CE25-010270",
+   "casedt": "2025-10-18T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "4384 S KIRKMAN RD",
+   "gpsx": "511430.67",
+   "gpsy": "1511861.21"
+  },
+  {
+   "apno": "CE25-010271",
+   "casedt": "2025-04-16T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Zoning",
+   "derived_address": "3482 MERCY DR",
+   "gpsx": "550991.73",
+   "gpsy": "1510112.21"
+  },
+  {
+   "apno": "CE25-010272",
+   "casedt": "2025-02-05T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Housing",
+   "derived_address": "3686 E ROBINSON ST",
+   "gpsx": "522811.98",
+   "gpsy": "1533239.96"
+  },
+  {
+   "apno": "CE25-010273",
+   "casedt": "2025-04-08T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Lot",
+   "derived_address": "8905 W COLONIAL DR",
+   "gpsx": "537770.90",
+   "gpsy": "1510275.37"
+  },
+  {
+   "apno": "CE25-010274",
+   "casedt": "2025-11-10T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Housing",
+   "derived_address": "9818 N ORANGE BLVD",
+   "gpsx": "537069.87",
+   "gpsy": "1521042.50"
+  },
+  {
+   "apno": "CE25-010275",
+   "casedt": "2025-07-04T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Sign",
+   "derived_address": "2616 PARRAMORE AVE",
+   "gpsx": "570451.34",
+   "gpsy": "1551906.00"
+  },
+  {
+   "apno": "CE25-010276",
+   "casedt": "2025-05-22T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Commercial",
+   "derived_address": "2998 S KIRKMAN RD",
+   "gpsx": "521126.57",
+   "gpsy": "1530482.57"
+  },
+  {
+   "apno": "CE25-010277",
+   "casedt": "2025-05-28T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Housing",
+   "derived_address": "9953 PARRAMORE AVE",
+   "gpsx": "508354.66",
+   "gpsy": "1520441.42"
+  },
+  {
+   "apno": "CE25-010278",
+   "casedt": "2025-08-09T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Commercial",
+   "derived_address": "599 CARTER ST",
+   "gpsx": "0",
+   "gpsy": "0"
+  },
+  {
+   "apno": "CE25-010279",
+   "casedt": "2025-08-14T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "9369 S KIRKMAN RD",
+   "gpsx": "518206.04",
+   "gpsy": "1539730.46"
+  },
+  {
+   "apno": "CE25-010280",
+   "casedt": "2025-09-30T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "4285 S KIRKMAN RD",
+   "gpsx": "537673.21",
+   "gpsy": "1535973.55"
+  },
+  {
+   "apno": "CE25-010281",
+   "casedt": "2025-11-22T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Zoning",
+   "derived_address": "3462 W COLONIAL DR",
+   "gpsx": "533998.45",
+   "gpsy": "1511059.54"
+  },
+  {
+   "apno": "CE25-010282",
+   "casedt": "2025-01-20T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "2525 S KIRKMAN RD",
+   "gpsx": "565902.36",
+   "gpsy": "1517106.81"
+  },
+  {
+   "apno": "CE25-010283",
+   "casedt": "2025-05-11T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "1823 MERCY DR",
+   "gpsx": "577199.20",
+   "gpsy": "1511817.95"
+  },
+  {
+   "apno": "CE25-010284",
+   "casedt": "2025-01-25T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "5368 MERCY DR",
+   "gpsx": "524232.56",
+   "gpsy": "1517268.92"
+  },
+  {
+   "apno": "CE25-010285",
+   "casedt": "2025-07-30T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Commercial",
+   "derived_address": "2018 E ROBINSON ST",
+   "gpsx": "554958.67",
+   "gpsy": "1537370.29"
+  },
+  {
+   "apno": "CE25-010286",
+   "casedt": "2025-06-05T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "9565 W COLONIAL DR",
+   "gpsx": "549995.94",
+   "gpsy": "1499650.23"
+  },
+  {
+   "apno": "CE25-010287",
+   "casedt": "2025-03-04T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "886 E ROBINSON ST",
+   "gpsx": "527609.75",
+   "gpsy": "1519086.73"
+  },
+  {
+   "apno": "CE25-010288",
+   "casedt": "2025-06-03T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "1208 S KIRKMAN RD",
+   "gpsx": "506371.13",
+   "gpsy": "1500606.15"
+  },
+  {
+   "apno": "CE25-010289",
+   "casedt": "2025-05-01T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "2576 CARTER ST",
+   "gpsx": "538180.70",
+   "gpsy": "1538005.05"
+  },
+  {
+   "apno": "CE25-010290",
+   "casedt": "2025-11-11T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Lot",
+   "derived_address": "4281 PARRAMORE AVE",
+   "gpsx": "510905.43",
+   "gpsy": "1530113.81"
+  },
+  {
+   "apno": "CE25-010291",
+   "casedt": "2025-02-11T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Housing",
+   "derived_address": "7612 N ORANGE BLVD",
+   "gpsx": "528520.74",
+   "gpsy": "1556809.53"
+  },
+  {
+   "apno": "CE25-010292",
+   "casedt": "2025-08-17T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Housing",
+   "derived_address": "9220 N ORANGE BLVD",
+   "gpsx": "518038.58",
+   "gpsy": "1514243.17"
+  },
+  {
+   "apno": "CE25-010293",
+   "casedt": "2025-03-29T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "4552 W CHURCH ST",
+   "gpsx": "529975.11",
+   "gpsy": "1525468.82"
+  },
+  {
+   "apno": "CE25-010294",
+   "casedt": "2025-02-19T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Lot",
+   "derived_address": "7210 E ROBINSON ST",
+   "gpsx": "509805.68",
+   "gpsy": "1526700.77"
+  },
+  {
+   "apno": "CE25-010295",
+   "casedt": "2025-11-21T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Lot",
+   "derived_address": "2498 W CHURCH ST",
+   "gpsx": "575699.37",
+   "gpsy": "1493044.83"
+  },
+  {
+   "apno": "CE25-010296",
+   "casedt": "2025-09-24T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "6229 PARRAMORE AVE",
+   "gpsx": "557346.82",
+   "gpsy": "1512002.36"
+  },
+  {
+   "apno": "CE25-010297",
+   "casedt": "2025-10-07T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Zoning",
+   "derived_address": "2805 PARRAMORE AVE",
+   "gpsx": "520748.82",
+   "gpsy": "1510364.73"
+  },
+  {
+   "apno": "CE25-010298",
+   "casedt": "2025-08-08T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Commercial",
+   "derived_address": "2075 W COLONIAL DR",
+   "gpsx": "564511.70",
+   "gpsy": "1506130.43"
+  },
+  {
+   "apno": "CE25-010299",
+   "casedt": "2025-05-30T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Commercial",
+   "derived_address": "2726 PARRAMORE AVE",
+   "gpsx": "527209.60",
+   "gpsy": "1537988.05"
+  },
+  {
+   "apno": "CE25-010300",
+   "casedt": "2025-01-14T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Zoning",
+   "derived_address": "430 MERCY DR",
+   "gpsx": "536744.69",
+   "gpsy": "1523468.31"
+  },
+  {
+   "apno": "CE25-010301",
+   "casedt": "2025-05-10T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Lot",
+   "derived_address": "3061 E ROBINSON ST",
+   "gpsx": "547128.05",
+   "gpsy": "1501089.88"
+  },
+  {
+   "apno": "CE25-010302",
+   "casedt": "2025-09-19T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Zoning",
+   "derived_address": "976 N ORANGE BLVD",
+   "gpsx": "516729.77",
+   "gpsy": "1550485.14"
+  },
+  {
+   "apno": "CE25-010303",
+   "casedt": "2025-02-03T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "5637 W COLONIAL DR",
+   "gpsx": "572620.42",
+   "gpsy": "1525957.88"
+  },
+  {
+   "apno": "CE25-010304",
+   "casedt": "2025-06-10T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Sign",
+   "derived_address": "5762 N ORANGE BLVD",
+   "gpsx": "511260.00",
+   "gpsy": "1508874.03"
+  },
+  {
+   "apno": "CE25-010305",
+   "casedt": "2025-09-24T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Lot",
+   "derived_address": "4591 E ROBINSON ST",
+   "gpsx": "530974.48",
+   "gpsy": "1498466.98"
+  },
+  {
+   "apno": "CE25-010306",
+   "casedt": "2025-06-06T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Zoning",
+   "derived_address": "2397 MERCY DR",
+   "gpsx": "514780.31",
+   "gpsy": "1509078.60"
+  },
+  {
+   "apno": "CE25-010307",
+   "casedt": "2025-06-21T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Lot",
+   "derived_address": "135 MERCY DR",
+   "gpsx": "576961.69",
+   "gpsy": "1510361.75"
+  },
+  {
+   "apno": "CE25-010308",
+   "casedt": "2025-03-08T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Zoning",
+   "derived_address": "2763 S KIRKMAN RD",
+   "gpsx": "528996.49",
+   "gpsy": "1554999.30"
+  },
+  {
+   "apno": "CE25-010309",
+   "casedt": "2025-09-17T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "7008 MERCY DR",
+   "gpsx": "507691.55",
+   "gpsy": "1549530.13"
+  },
+  {
+   "apno": "CE25-010310",
+   "casedt": "2025-06-30T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Lot",
+   "derived_address": "3961 W COLONIAL DR",
+   "gpsx": "557207.44",
+   "gpsy": "1521534.16"
+  },
+  {
+   "apno": "CE25-010311",
+   "casedt": "2025-05-16T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Sign",
+   "derived_address": "7406 W CHURCH ST",
+   "gpsx": "511108.15",
+   "gpsy": "1496271.08"
+  },
+  {
+   "apno": "CE25-010312",
+   "casedt": "2025-08-21T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "7024 PARRAMORE AVE",
+   "gpsx": "510742.32",
+   "gpsy": "1523119.25"
+  },
+  {
+   "apno": "CE25-010313",
+   "casedt": "2025-06-26T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "3824 W CHURCH ST",
+   "gpsx": "573337.97",
+   "gpsy": "1537960.39"
+  },
+  {
+   "apno": "CE25-010314",
+   "casedt": "2025-06-20T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Commercial",
+   "derived_address": "3894 PARRAMORE AVE",
+   "gpsx": "506182.65",
+   "gpsy": "1553095.69"
+  },
+  {
+   "apno": "CE25-010315",
+   "casedt": "2025-09-08T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Commercial",
+   "derived_address": "7841 S KIRKMAN RD",
+   "gpsx": "0",
+   "gpsy": "0"
+  },
+  {
+   "apno": "CE25-010316",
+   "casedt": "2025-07-23T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Sign",
+   "derived_address": "1667 N ORANGE BLVD",
+   "gpsx": "525459.56",
+   "gpsy": "1501420.23"
+  },
+  {
+   "apno": "CE25-010317",
+   "casedt": "2025-05-20T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "3534 PARRAMORE AVE",
+   "gpsx": "543625.68",
+   "gpsy": "1517258.83"
+  },
+  {
+   "apno": "CE25-010318",
+   "casedt": "2025-08-07T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Sign",
+   "derived_address": "8854 CARTER ST",
+   "gpsx": "556189.56",
+   "gpsy": "1534298.79"
+  },
+  {
+   "apno": "CE25-010319",
+   "casedt": "2025-01-28T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "3527 W COLONIAL DR",
+   "gpsx": "534956.85",
+   "gpsy": "1529411.42"
+  },
+  {
+   "apno": "CE25-010320",
+   "casedt": "2025-08-01T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Commercial",
+   "derived_address": "5168 N ORANGE BLVD",
+   "gpsx": "516868.96",
+   "gpsy": "1524495.98"
+  },
+  {
+   "apno": "CE25-010321",
+   "casedt": "2025-05-30T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "7336 CARTER ST",
+   "gpsx": "548762.47",
+   "gpsy": "1526650.79"
+  },
+  {
+   "apno": "CE25-010322",
+   "casedt": "2025-11-16T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Commercial",
+   "derived_address": "1648 MERCY DR",
+   "gpsx": "576023.02",
+   "gpsy": "1504717.67"
+  },
+  {
+   "apno": "CE25-010323",
+   "casedt": "2025-04-20T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Lot",
+   "derived_address": "1110 PARRAMORE AVE",
+   "gpsx": "549823.66",
+   "gpsy": "1537819.12"
+  },
+  {
+   "apno": "CE25-010324",
+   "casedt": "2025-01-07T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Lot",
+   "derived_address": "9779 E ROBINSON ST",
+   "gpsx": "534893.72",
+   "gpsy": "1524211.90"
+  },
+  {
+   "apno": "CE25-010325",
+   "casedt": "2025-08-08T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "7483 MERCY DR",
+   "gpsx": "507004.95",
+   "gpsy": "1520527.37"
+  },
+  {
+   "apno": "CE25-010326",
+   "casedt": "2025-09-18T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Sign",
+   "derived_address": "6467 N ORANGE BLVD",
+   "gpsx": "557560.94",
+   "gpsy": "1522569.89"
+  },
+  {
+   "apno": "CE25-010327",
+   "casedt": "2025-01-20T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Sign",
+   "derived_address": "6227 S KIRKMAN RD",
+   "gpsx": "556578.94",
+   "gpsy": "1541118.30"
+  },
+  {
+   "apno": "CE25-010328",
+   "casedt": "2025-05-24T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Zoning",
+   "derived_address": "843 S KIRKMAN RD",
+   "gpsx": "516676.73",
+   "gpsy": "1526859.94"
+  },
+  {
+   "apno": "CE25-010329",
+   "casedt": "2025-05-01T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Zoning",
+   "derived_address": "4752 S KIRKMAN RD",
+   "gpsx": "573076.47",
+   "gpsy": "1537975.97"
+  },
+  {
+   "apno": "CE25-010330",
+   "casedt": "2025-09-04T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "3212 W COLONIAL DR",
+   "gpsx": "538616.23",
+   "gpsy": "1547933.73"
+  },
+  {
+   "apno": "CE25-010331",
+   "casedt": "2025-06-19T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Sign",
+   "derived_address": "8986 MERCY DR",
+   "gpsx": "516918.02",
+   "gpsy": "1553113.29"
+  },
+  {
+   "apno": "CE25-010332",
+   "casedt": "2025-05-07T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Sign",
+   "derived_address": "9287 MERCY DR",
+   "gpsx": "536875.22",
+   "gpsy": "1525202.62"
+  },
+  {
+   "apno": "CE25-010333",
+   "casedt": "2025-02-18T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Lot",
+   "derived_address": "3780 W COLONIAL DR",
+   "gpsx": "518832.99",
+   "gpsy": "1525723.55"
+  },
+  {
+   "apno": "CE25-010334",
+   "casedt": "2025-09-10T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Commercial",
+   "derived_address": "2972 E ROBINSON ST",
+   "gpsx": "516633.61",
+   "gpsy": "1537703.13"
+  },
+  {
+   "apno": "CE25-010335",
+   "casedt": "2025-11-15T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Lot",
+   "derived_address": "1598 PARRAMORE AVE",
+   "gpsx": "515804.91",
+   "gpsy": "1504219.80"
+  },
+  {
+   "apno": "CE25-010336",
+   "casedt": "2025-10-13T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "7625 CARTER ST",
+   "gpsx": "553697.88",
+   "gpsy": "1546981.99"
+  },
+  {
+   "apno": "CE25-010337",
+   "casedt": "2025-07-29T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Lot",
+   "derived_address": "1395 E ROBINSON ST",
+   "gpsx": "576082.06",
+   "gpsy": "1508929.75"
+  },
+  {
+   "apno": "CE25-010338",
+   "casedt": "2025-06-12T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Lot",
+   "derived_address": "6591 W CHURCH ST",
+   "gpsx": "511612.14",
+   "gpsy": "1524871.36"
+  },
+  {
+   "apno": "CE25-010339",
+   "casedt": "2025-11-03T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Lot",
+   "derived_address": "4990 CARTER ST",
+   "gpsx": "567584.46",
+   "gpsy": "1502963.44"
+  },
+  {
+   "apno": "CE25-010340",
+   "casedt": "2025-03-14T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Commercial",
+   "derived_address": "6984 MERCY DR",
+   "gpsx": "529032.27",
+   "gpsy": "1519593.44"
+  },
+  {
+   "apno": "CE25-010341",
+   "casedt": "2025-04-18T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Lot",
+   "derived_address": "6193 W COLONIAL DR",
+   "gpsx": "554221.91",
+   "gpsy": "1539656.32"
+  },
+  {
+   "apno": "CE25-010342",
+   "casedt": "2025-06-12T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Lot",
+   "derived_address": "6683 S KIRKMAN RD",
+   "gpsx": "555494.11",
+   "gpsy": "1520362.32"
+  },
+  {
+   "apno": "CE25-010343",
+   "casedt": "2025-02-08T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Commercial",
+   "derived_address": "3076 W COLONIAL DR",
+   "gpsx": "0",
+   "gpsy": "0"
+  },
+  {
+   "apno": "CE25-010344",
+   "casedt": "2025-07-12T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Housing",
+   "derived_address": "3837 CARTER ST",
+   "gpsx": "566787.57",
+   "gpsy": "1540694.90"
+  },
+  {
+   "apno": "CE25-010345",
+   "casedt": "2025-01-15T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Commercial",
+   "derived_address": "3710 E ROBINSON ST",
+   "gpsx": "524595.28",
+   "gpsy": "1519909.26"
+  },
+  {
+   "apno": "CE25-010346",
+   "casedt": "2025-06-24T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Zoning",
+   "derived_address": "1425 W COLONIAL DR",
+   "gpsx": "533919.16",
+   "gpsy": "1496747.53"
+  },
+  {
+   "apno": "CE25-010347",
+   "casedt": "2025-04-25T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Zoning",
+   "derived_address": "5025 N ORANGE BLVD",
+   "gpsx": "515756.00",
+   "gpsy": "1521343.85"
+  },
+  {
+   "apno": "CE25-010348",
+   "casedt": "2025-03-27T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "1595 PARRAMORE AVE",
+   "gpsx": "558447.62",
+   "gpsy": "1555447.77"
+  },
+  {
+   "apno": "CE25-010349",
+   "casedt": "2025-07-07T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Lot",
+   "derived_address": "5885 W COLONIAL DR",
+   "gpsx": "517517.64",
+   "gpsy": "1503829.68"
+  },
+  {
+   "apno": "CE25-010350",
+   "casedt": "2025-09-07T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "9951 E ROBINSON ST",
+   "gpsx": "509548.13",
+   "gpsy": "1546208.73"
+  },
+  {
+   "apno": "CE25-010351",
+   "casedt": "2025-03-05T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "308 CARTER ST",
+   "gpsx": "0",
+   "gpsy": "0"
+  },
+  {
+   "apno": "CE25-010352",
+   "casedt": "2025-09-20T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Housing",
+   "derived_address": "6613 W COLONIAL DR",
+   "gpsx": "510652.05",
+   "gpsy": "1532509.97"
+  },
+  {
+   "apno": "CE25-010353",
+   "casedt": "2025-09-12T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Lot",
+   "derived_address": "8482 W CHURCH ST",
+   "gpsx": "549120.26",
+   "gpsy": "1501523.78"
+  },
+  {
+   "apno": "CE25-010354",
+   "casedt": "2025-11-22T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Commercial",
+   "derived_address": "2138 W CHURCH ST",
+   "gpsx": "550201.62",
+   "gpsy": "1500203.59"
+  },
+  {
+   "apno": "CE25-010355",
+   "casedt": "2025-04-01T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Housing",
+   "derived_address": "8819 W COLONIAL DR",
+   "gpsx": "554750.17",
+   "gpsy": "1507985.22"
+  },
+  {
+   "apno": "CE25-010356",
+   "casedt": "2025-11-08T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Commercial",
+   "derived_address": "4906 N ORANGE BLVD",
+   "gpsx": "532426.14",
+   "gpsy": "1532403.63"
+  },
+  {
+   "apno": "CE25-010357",
+   "casedt": "2025-11-28T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Housing",
+   "derived_address": "4671 CARTER ST",
+   "gpsx": "572188.31",
+   "gpsy": "1536369.81"
+  },
+  {
+   "apno": "CE25-010358",
+   "casedt": "2025-11-09T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Lot",
+   "derived_address": "5269 N ORANGE BLVD",
+   "gpsx": "538563.80",
+   "gpsy": "1500060.10"
+  },
+  {
+   "apno": "CE25-010359",
+   "casedt": "2025-09-03T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Sign",
+   "derived_address": "6478 W CHURCH ST",
+   "gpsx": "0",
+   "gpsy": "0"
+  },
+  {
+   "apno": "CE25-010360",
+   "casedt": "2025-03-07T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "6976 W CHURCH ST",
+   "gpsx": "532818.57",
+   "gpsy": "1536337.83"
+  },
+  {
+   "apno": "CE25-010361",
+   "casedt": "2025-05-25T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Commercial",
+   "derived_address": "2054 S KIRKMAN RD",
+   "gpsx": "517178.83",
+   "gpsy": "1538288.57"
+  },
+  {
+   "apno": "CE25-010362",
+   "casedt": "2025-04-19T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Sign",
+   "derived_address": "8213 N ORANGE BLVD",
+   "gpsx": "507544.59",
+   "gpsy": "1497827.20"
+  },
+  {
+   "apno": "CE25-010363",
+   "casedt": "2025-01-18T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Lot",
+   "derived_address": "8868 CARTER ST",
+   "gpsx": "531413.27",
+   "gpsy": "1499669.53"
+  },
+  {
+   "apno": "CE25-010364",
+   "casedt": "2025-05-16T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "5147 PARRAMORE AVE",
+   "gpsx": "531869.45",
+   "gpsy": "1555541.22"
+  },
+  {
+   "apno": "CE25-010365",
+   "casedt": "2025-08-24T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Lot",
+   "derived_address": "7357 PARRAMORE AVE",
+   "gpsx": "508683.65",
+   "gpsy": "1518828.52"
+  },
+  {
+   "apno": "CE25-010366",
+   "casedt": "2025-07-06T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Commercial",
+   "derived_address": "5693 W COLONIAL DR",
+   "gpsx": "532417.98",
+   "gpsy": "1503755.95"
+  },
+  {
+   "apno": "CE25-010367",
+   "casedt": "2025-09-12T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Lot",
+   "derived_address": "5108 CARTER ST",
+   "gpsx": "563269.69",
+   "gpsy": "1507493.47"
+  },
+  {
+   "apno": "CE25-010368",
+   "casedt": "2025-02-04T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Lot",
+   "derived_address": "5654 MERCY DR",
+   "gpsx": "511522.62",
+   "gpsy": "1508177.40"
+  },
+  {
+   "apno": "CE25-010369",
+   "casedt": "2025-11-27T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "4722 W COLONIAL DR",
+   "gpsx": "531774.50",
+   "gpsy": "1499126.32"
+  },
+  {
+   "apno": "CE25-010370",
+   "casedt": "2025-06-08T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Commercial",
+   "derived_address": "1936 E ROBINSON ST",
+   "gpsx": "523622.50",
+   "gpsy": "1506955.03"
+  },
+  {
+   "apno": "CE25-010371",
+   "casedt": "2025-11-27T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Lot",
+   "derived_address": "2242 S KIRKMAN RD",
+   "gpsx": "555337.98",
+   "gpsy": "1548763.77"
+  },
+  {
+   "apno": "CE25-010372",
+   "casedt": "2025-09-16T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "8996 E ROBINSON ST",
+   "gpsx": "559234.21",
+   "gpsy": "1553362.01"
+  },
+  {
+   "apno": "CE25-010373",
+   "casedt": "2025-11-07T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Sign",
+   "derived_address": "3756 W COLONIAL DR",
+   "gpsx": "536278.46",
+   "gpsy": "1541832.48"
+  },
+  {
+   "apno": "CE25-010374",
+   "casedt": "2025-07-14T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Housing",
+   "derived_address": "6358 PARRAMORE AVE",
+   "gpsx": "572838.65",
+   "gpsy": "1502144.76"
+  },
+  {
+   "apno": "CE25-010375",
+   "casedt": "2025-10-30T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Zoning",
+   "derived_address": "2551 PARRAMORE AVE",
+   "gpsx": "512861.74",
+   "gpsy": "1509412.96"
+  },
+  {
+   "apno": "CE25-010376",
+   "casedt": "2025-04-26T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "3927 MERCY DR",
+   "gpsx": "540647.42",
+   "gpsy": "1532383.99"
+  },
+  {
+   "apno": "CE25-010377",
+   "casedt": "2025-01-20T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "8143 W COLONIAL DR",
+   "gpsx": "571659.19",
+   "gpsy": "1517623.50"
+  },
+  {
+   "apno": "CE25-010378",
+   "casedt": "2025-11-24T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Sign",
+   "derived_address": "3130 W COLONIAL DR",
+   "gpsx": "525733.89",
+   "gpsy": "1515033.49"
+  },
+  {
+   "apno": "CE25-010379",
+   "casedt": "2025-09-08T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Sign",
+   "derived_address": "8786 W COLONIAL DR",
+   "gpsx": "556947.67",
+   "gpsy": "1548466.79"
+  },
+  {
+   "apno": "CE25-010380",
+   "casedt": "2025-11-22T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Commercial",
+   "derived_address": "3945 S KIRKMAN RD",
+   "gpsx": "554362.07",
+   "gpsy": "1521688.56"
+  },
+  {
+   "apno": "CE25-010381",
+   "casedt": "2025-04-02T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Sign",
+   "derived_address": "2829 S KIRKMAN RD",
+   "gpsx": "557825.55",
+   "gpsy": "1548212.54"
+  },
+  {
+   "apno": "CE25-010382",
+   "casedt": "2025-11-28T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Commercial",
+   "derived_address": "4871 W COLONIAL DR",
+   "gpsx": "558775.28",
+   "gpsy": "1532008.46"
+  },
+  {
+   "apno": "CE25-010383",
+   "casedt": "2025-08-25T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Zoning",
+   "derived_address": "2673 N ORANGE BLVD",
+   "gpsx": "535375.87",
+   "gpsy": "1515039.06"
+  },
+  {
+   "apno": "CE25-010384",
+   "casedt": "2025-02-03T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Housing",
+   "derived_address": "1529 S KIRKMAN RD",
+   "gpsx": "529905.46",
+   "gpsy": "1516281.77"
+  },
+  {
+   "apno": "CE25-010385",
+   "casedt": "2025-05-13T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Housing",
+   "derived_address": "5776 MERCY DR",
+   "gpsx": "530817.64",
+   "gpsy": "1498815.26"
+  },
+  {
+   "apno": "CE25-010386",
+   "casedt": "2025-09-27T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "6570 W COLONIAL DR",
+   "gpsx": "534885.68",
+   "gpsy": "1522396.15"
+  },
+  {
+   "apno": "CE25-010387",
+   "casedt": "2025-04-07T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Housing",
+   "derived_address": "6642 E ROBINSON ST",
+   "gpsx": "554454.04",
+   "gpsy": "1512807.12"
+  },
+  {
+   "apno": "CE25-010388",
+   "casedt": "2025-07-10T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Housing",
+   "derived_address": "7602 CARTER ST",
+   "gpsx": "556074.58",
+   "gpsy": "1524439.46"
+  },
+  {
+   "apno": "CE25-010389",
+   "casedt": "2025-06-24T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "3126 N ORANGE BLVD",
+   "gpsx": "552100.42",
+   "gpsy": "1520319.16"
+  },
+  {
+   "apno": "CE25-010390",
+   "casedt": "2025-08-18T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Housing",
+   "derived_address": "373 MERCY DR",
+   "gpsx": "533228.68",
+   "gpsy": "1540251.08"
+  },
+  {
+   "apno": "CE25-010391",
+   "casedt": "2025-05-17T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Commercial",
+   "derived_address": "2756 N ORANGE BLVD",
+   "gpsx": "521632.22",
+   "gpsy": "1523943.30"
+  },
+  {
+   "apno": "CE25-010392",
+   "casedt": "2025-07-01T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "793 N ORANGE BLVD",
+   "gpsx": "532344.17",
+   "gpsy": "1522889.48"
+  },
+  {
+   "apno": "CE25-010393",
+   "casedt": "2025-11-13T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Sign",
+   "derived_address": "6156 MERCY DR",
+   "gpsx": "506962.03",
+   "gpsy": "1551206.67"
+  },
+  {
+   "apno": "CE25-010394",
+   "casedt": "2025-01-16T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Housing",
+   "derived_address": "9233 W CHURCH ST",
+   "gpsx": "553233.34",
+   "gpsy": "1545374.27"
+  },
+  {
+   "apno": "CE25-010395",
+   "casedt": "2025-04-29T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "6393 CARTER ST",
+   "gpsx": "559596.16",
+   "gpsy": "1539818.19"
+  },
+  {
+   "apno": "CE25-010396",
+   "casedt": "2025-05-30T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "4314 S KIRKMAN RD",
+   "gpsx": "536279.74",
+   "gpsy": "1524867.32"
+  },
+  {
+   "apno": "CE25-010397",
+   "casedt": "2025-09-05T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "4402 N ORANGE BLVD",
+   "gpsx": "508257.58",
+   "gpsy": "1549953.99"
+  },
+  {
+   "apno": "CE25-010398",
+   "casedt": "2025-01-31T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Sign",
+   "derived_address": "9131 CARTER ST",
+   "gpsx": "522138.70",
+   "gpsy": "1511092.12"
+  },
+  {
+   "apno": "CE25-010399",
+   "casedt": "2025-03-03T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Lot",
+   "derived_address": "3943 MERCY DR",
+   "gpsx": "528823.27",
+   "gpsy": "1516615.84"
+  },
+  {
+   "apno": "CE25-010400",
+   "casedt": "2025-08-16T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Zoning",
+   "derived_address": "8883 PARRAMORE AVE",
+   "gpsx": "529660.46",
+   "gpsy": "1527970.49"
+  },
+  {
+   "apno": "CE25-010401",
+   "casedt": "2025-04-30T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Commercial",
+   "derived_address": "571 W CHURCH ST",
+   "gpsx": "529107.40",
+   "gpsy": "1539338.54"
+  },
+  {
+   "apno": "CE25-010402",
+   "casedt": "2025-03-23T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Zoning",
+   "derived_address": "4211 W COLONIAL DR",
+   "gpsx": "539653.93",
+   "gpsy": "1535611.77"
+  },
+  {
+   "apno": "CE25-010403",
+   "casedt": "2025-07-30T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Lot",
+   "derived_address": "6650 W COLONIAL DR",
+   "gpsx": "521117.31",
+   "gpsy": "1534320.60"
+  },
+  {
+   "apno": "CE25-010404",
+   "casedt": "2025-09-04T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "5741 MERCY DR",
+   "gpsx": "534188.81",
+   "gpsy": "1500570.18"
+  },
+  {
+   "apno": "CE25-010405",
+   "casedt": "2025-01-17T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Lot",
+   "derived_address": "9099 CARTER ST",
+   "gpsx": "531221.32",
+   "gpsy": "1557296.17"
+  },
+  {
+   "apno": "CE25-010406",
+   "casedt": "2025-06-19T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "7365 W COLONIAL DR",
+   "gpsx": "534925.91",
+   "gpsy": "1496917.63"
+  },
+  {
+   "apno": "CE25-010407",
+   "casedt": "2025-08-19T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Lot",
+   "derived_address": "2640 W COLONIAL DR",
+   "gpsx": "540444.78",
+   "gpsy": "1533999.18"
+  },
+  {
+   "apno": "CE25-010408",
+   "casedt": "2025-10-28T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "2840 W CHURCH ST",
+   "gpsx": "547230.14",
+   "gpsy": "1498506.77"
+  },
+  {
+   "apno": "CE25-010409",
+   "casedt": "2025-02-20T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Zoning",
+   "derived_address": "5730 PARRAMORE AVE",
+   "gpsx": "0",
+   "gpsy": "0"
+  },
+  {
+   "apno": "CE25-010410",
+   "casedt": "2025-05-03T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "864 MERCY DR",
+   "gpsx": "575444.79",
+   "gpsy": "1533527.33"
+  },
+  {
+   "apno": "CE25-010411",
+   "casedt": "2025-04-18T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "8133 W COLONIAL DR",
+   "gpsx": "572651.44",
+   "gpsy": "1536883.34"
+  },
+  {
+   "apno": "CE25-010412",
+   "casedt": "2025-03-06T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Sign",
+   "derived_address": "6683 W COLONIAL DR",
+   "gpsx": "530085.78",
+   "gpsy": "1546506.28"
+  },
+  {
+   "apno": "CE25-010413",
+   "casedt": "2025-10-16T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Lot",
+   "derived_address": "3981 W COLONIAL DR",
+   "gpsx": "0",
+   "gpsy": "0"
+  },
+  {
+   "apno": "CE25-010414",
+   "casedt": "2025-05-13T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Sign",
+   "derived_address": "5647 CARTER ST",
+   "gpsx": "517582.35",
+   "gpsy": "1550811.68"
+  },
+  {
+   "apno": "CE25-010415",
+   "casedt": "2025-09-27T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "3576 CARTER ST",
+   "gpsx": "577732.94",
+   "gpsy": "1511277.22"
+  },
+  {
+   "apno": "CE25-010416",
+   "casedt": "2025-04-20T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Sign",
+   "derived_address": "4272 MERCY DR",
+   "gpsx": "566677.95",
+   "gpsy": "1496795.45"
+  },
+  {
+   "apno": "CE25-010417",
+   "casedt": "2025-02-21T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Housing",
+   "derived_address": "4003 W COLONIAL DR",
+   "gpsx": "531168.33",
+   "gpsy": "1530731.93"
+  },
+  {
+   "apno": "CE25-010418",
+   "casedt": "2025-10-30T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Sign",
+   "derived_address": "5996 W COLONIAL DR",
+   "gpsx": "520197.85",
+   "gpsy": "1531081.22"
+  },
+  {
+   "apno": "CE25-010419",
+   "casedt": "2025-11-15T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "3297 CARTER ST",
+   "gpsx": "532358.22",
+   "gpsy": "1549411.86"
+  },
+  {
+   "apno": "CE25-010420",
+   "casedt": "2025-03-07T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Sign",
+   "derived_address": "2125 S KIRKMAN RD",
+   "gpsx": "0",
+   "gpsy": "0"
+  },
+  {
+   "apno": "CE25-010421",
+   "casedt": "2025-01-08T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Lot",
+   "derived_address": "8502 S KIRKMAN RD",
+   "gpsx": "556454.43",
+   "gpsy": "1517162.69"
+  },
+  {
+   "apno": "CE25-010422",
+   "casedt": "2025-05-13T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "7139 S KIRKMAN RD",
+   "gpsx": "522211.64",
+   "gpsy": "1556140.43"
+  },
+  {
+   "apno": "CE25-010423",
+   "casedt": "2025-10-08T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Lot",
+   "derived_address": "2544 W CHURCH ST",
+   "gpsx": "554842.72",
+   "gpsy": "1554189.94"
+  },
+  {
+   "apno": "CE25-010424",
+   "casedt": "2025-04-09T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Housing",
+   "derived_address": "2652 W COLONIAL DR",
+   "gpsx": "569264.36",
+   "gpsy": "1526688.77"
+  },
+  {
+   "apno": "CE25-010425",
+   "casedt": "2025-06-27T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Commercial",
+   "derived_address": "1950 CARTER ST",
+   "gpsx": "575836.55",
+   "gpsy": "1513866.53"
+  },
+  {
+   "apno": "CE25-010426",
+   "casedt": "2025-11-06T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "1727 N ORANGE BLVD",
+   "gpsx": "529976.62",
+   "gpsy": "1549084.66"
+  },
+  {
+   "apno": "CE25-010427",
+   "casedt": "2025-10-17T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Sign",
+   "derived_address": "735 S KIRKMAN RD",
+   "gpsx": "534927.95",
+   "gpsy": "1498995.67"
+  },
+  {
+   "apno": "CE25-010428",
+   "casedt": "2025-06-15T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Sign",
+   "derived_address": "115 CARTER ST",
+   "gpsx": "563222.54",
+   "gpsy": "1552909.30"
+  },
+  {
+   "apno": "CE25-010429",
+   "casedt": "2025-02-25T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Commercial",
+   "derived_address": "1530 W CHURCH ST",
+   "gpsx": "509872.19",
+   "gpsy": "1514557.08"
+  },
+  {
+   "apno": "CE25-010430",
+   "casedt": "2025-04-13T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "1833 MERCY DR",
+   "gpsx": "531714.66",
+   "gpsy": "1512091.40"
+  },
+  {
+   "apno": "CE25-010431",
+   "casedt": "2025-11-05T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Sign",
+   "derived_address": "9251 S KIRKMAN RD",
+   "gpsx": "528744.04",
+   "gpsy": "1539937.51"
+  },
+  {
+   "apno": "CE25-010432",
+   "casedt": "2025-03-29T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Commercial",
+   "derived_address": "8035 S KIRKMAN RD",
+   "gpsx": "562721.55",
+   "gpsy": "1543500.09"
+  },
+  {
+   "apno": "CE25-010433",
+   "casedt": "2025-11-22T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Lot",
+   "derived_address": "5992 N ORANGE BLVD",
+   "gpsx": "524450.78",
+   "gpsy": "1560943.81"
+  },
+  {
+   "apno": "CE25-010434",
+   "casedt": "2025-10-02T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Zoning",
+   "derived_address": "2659 N ORANGE BLVD",
+   "gpsx": "521853.58",
+   "gpsy": "1530309.08"
+  },
+  {
+   "apno": "CE25-010435",
+   "casedt": "2025-06-20T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "6039 W COLONIAL DR",
+   "gpsx": "577638.15",
+   "gpsy": "1510314.56"
+  },
+  {
+   "apno": "CE25-010436",
+   "casedt": "2025-05-19T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Zoning",
+   "derived_address": "1636 E ROBINSON ST",
+   "gpsx": "516962.39",
+   "gpsy": "1505257.56"
+  },
+  {
+   "apno": "CE25-010437",
+   "casedt": "2025-07-02T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Lot",
+   "derived_address": "5955 MERCY DR",
+   "gpsx": "533093.46",
+   "gpsy": "1497734.48"
+  },
+  {
+   "apno": "CE25-010438",
+   "casedt": "2025-07-24T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Sign",
+   "derived_address": "1871 N ORANGE BLVD",
+   "gpsx": "528709.35",
+   "gpsy": "1556740.22"
+  },
+  {
+   "apno": "CE25-010439",
+   "casedt": "2025-04-30T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Commercial",
+   "derived_address": "2421 PARRAMORE AVE",
+   "gpsx": "558424.71",
+   "gpsy": "1521014.49"
+  },
+  {
+   "apno": "CE25-010440",
+   "casedt": "2025-05-01T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Lot",
+   "derived_address": "4916 PARRAMORE AVE",
+   "gpsx": "506940.16",
+   "gpsy": "1552306.61"
+  },
+  {
+   "apno": "CE25-010441",
+   "casedt": "2025-11-08T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Housing",
+   "derived_address": "3443 S KIRKMAN RD",
+   "gpsx": "568124.01",
+   "gpsy": "1510823.99"
+  },
+  {
+   "apno": "CE25-010442",
+   "casedt": "2025-05-24T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Lot",
+   "derived_address": "1588 N ORANGE BLVD",
+   "gpsx": "526773.39",
+   "gpsy": "1539130.73"
+  },
+  {
+   "apno": "CE25-010443",
+   "casedt": "2025-01-16T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Housing",
+   "derived_address": "1127 CARTER ST",
+   "gpsx": "555153.50",
+   "gpsy": "1509815.51"
+  },
+  {
+   "apno": "CE25-010444",
+   "casedt": "2025-09-28T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Housing",
+   "derived_address": "8421 N ORANGE BLVD",
+   "gpsx": "0",
+   "gpsy": "0"
+  },
+  {
+   "apno": "CE25-010445",
+   "casedt": "2025-05-01T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Commercial",
+   "derived_address": "8664 E ROBINSON ST",
+   "gpsx": "518192.65",
+   "gpsy": "1505605.84"
+  },
+  {
+   "apno": "CE25-010446",
+   "casedt": "2025-09-21T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "1606 E ROBINSON ST",
+   "gpsx": "577191.96",
+   "gpsy": "1550581.05"
+  },
+  {
+   "apno": "CE25-010447",
+   "casedt": "2025-07-15T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Sign",
+   "derived_address": "3798 W CHURCH ST",
+   "gpsx": "564918.83",
+   "gpsy": "1543021.79"
+  },
+  {
+   "apno": "CE25-010448",
+   "casedt": "2025-02-23T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Sign",
+   "derived_address": "7040 W CHURCH ST",
+   "gpsx": "534526.82",
+   "gpsy": "1500686.64"
+  },
+  {
+   "apno": "CE25-010449",
+   "casedt": "2025-03-11T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Housing",
+   "derived_address": "2959 E ROBINSON ST",
+   "gpsx": "559105.06",
+   "gpsy": "1554839.71"
+  },
+  {
+   "apno": "CE25-010450",
+   "casedt": "2025-10-27T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Commercial",
+   "derived_address": "3265 S KIRKMAN RD",
+   "gpsx": "529956.52",
+   "gpsy": "1530055.57"
+  },
+  {
+   "apno": "CE25-010451",
+   "casedt": "2025-02-11T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Zoning",
+   "derived_address": "3350 W CHURCH ST",
+   "gpsx": "574500.40",
+   "gpsy": "1504333.03"
+  },
+  {
+   "apno": "CE25-010452",
+   "casedt": "2025-07-22T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Housing",
+   "derived_address": "1648 S KIRKMAN RD",
+   "gpsx": "567407.35",
+   "gpsy": "1510719.02"
+  },
+  {
+   "apno": "CE25-010453",
+   "casedt": "2025-08-09T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Commercial",
+   "derived_address": "9641 E ROBINSON ST",
+   "gpsx": "534686.65",
+   "gpsy": "1529855.91"
+  },
+  {
+   "apno": "CE25-010454",
+   "casedt": "2025-03-01T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Sign",
+   "derived_address": "7074 W COLONIAL DR",
+   "gpsx": "554605.77",
+   "gpsy": "1508783.66"
+  },
+  {
+   "apno": "CE25-010455",
+   "casedt": "2025-08-02T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "3542 S KIRKMAN RD",
+   "gpsx": "519309.98",
+   "gpsy": "1512286.89"
+  },
+  {
+   "apno": "CE25-010456",
+   "casedt": "2025-10-29T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Sign",
+   "derived_address": "4278 N ORANGE BLVD",
+   "gpsx": "557420.36",
+   "gpsy": "1554019.18"
+  },
+  {
+   "apno": "CE25-010457",
+   "casedt": "2025-01-24T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Housing",
+   "derived_address": "6939 CARTER ST",
+   "gpsx": "528313.56",
+   "gpsy": "1521162.69"
+  },
+  {
+   "apno": "CE25-010458",
+   "casedt": "2025-10-09T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Lot",
+   "derived_address": "3157 CARTER ST",
+   "gpsx": "521204.46",
+   "gpsy": "1526829.27"
+  },
+  {
+   "apno": "CE25-010459",
+   "casedt": "2025-03-05T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Lot",
+   "derived_address": "9409 W CHURCH ST",
+   "gpsx": "533273.51",
+   "gpsy": "1527627.58"
+  },
+  {
+   "apno": "CE25-010460",
+   "casedt": "2025-04-17T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Sign",
+   "derived_address": "9423 E ROBINSON ST",
+   "gpsx": "535676.40",
+   "gpsy": "1522560.82"
+  },
+  {
+   "apno": "CE25-010461",
+   "casedt": "2025-03-04T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Sign",
+   "derived_address": "3506 W CHURCH ST",
+   "gpsx": "532525.06",
+   "gpsy": "1501974.72"
+  },
+  {
+   "apno": "CE25-010462",
+   "casedt": "2025-08-20T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Commercial",
+   "derived_address": "6768 PARRAMORE AVE",
+   "gpsx": "569054.72",
+   "gpsy": "1508428.20"
+  },
+  {
+   "apno": "CE25-010463",
+   "casedt": "2025-07-13T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Lot",
+   "derived_address": "8888 E ROBINSON ST",
+   "gpsx": "577663.27",
+   "gpsy": "1547648.56"
+  },
+  {
+   "apno": "CE25-010464",
+   "casedt": "2025-01-05T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "2742 W COLONIAL DR",
+   "gpsx": "505438.32",
+   "gpsy": "1522069.54"
+  },
+  {
+   "apno": "CE25-010465",
+   "casedt": "2025-07-06T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Housing",
+   "derived_address": "5317 W COLONIAL DR",
+   "gpsx": "529799.22",
+   "gpsy": "1501841.20"
+  },
+  {
+   "apno": "CE25-010466",
+   "casedt": "2025-04-03T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "2293 W CHURCH ST",
+   "gpsx": "557588.53",
+   "gpsy": "1518227.49"
+  },
+  {
+   "apno": "CE25-010467",
+   "casedt": "2025-02-04T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Zoning",
+   "derived_address": "6528 W COLONIAL DR",
+   "gpsx": "518920.70",
+   "gpsy": "1553954.20"
+  },
+  {
+   "apno": "CE25-010468",
+   "casedt": "2025-05-30T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "3478 W CHURCH ST",
+   "gpsx": "567328.21",
+   "gpsy": "1542830.46"
+  },
+  {
+   "apno": "CE25-010469",
+   "casedt": "2025-02-23T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "236 S KIRKMAN RD",
+   "gpsx": "523993.98",
+   "gpsy": "1510284.75"
+  },
+  {
+   "apno": "CE25-010470",
+   "casedt": "2025-05-05T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "8493 W CHURCH ST",
+   "gpsx": "509784.58",
+   "gpsy": "1514271.90"
+  },
+  {
+   "apno": "CE25-010471",
+   "casedt": "2025-09-04T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Sign",
+   "derived_address": "9631 PARRAMORE AVE",
+   "gpsx": "529928.17",
+   "gpsy": "1513539.96"
+  },
+  {
+   "apno": "CE25-010472",
+   "casedt": "2025-05-23T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "5885 N ORANGE BLVD",
+   "gpsx": "531280.49",
+   "gpsy": "1501660.01"
+  },
+  {
+   "apno": "CE25-010473",
+   "casedt": "2025-05-02T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "8035 CARTER ST",
+   "gpsx": "511201.03",
+   "gpsy": "1510468.21"
+  },
+  {
+   "apno": "CE25-010474",
+   "casedt": "2025-09-25T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Housing",
+   "derived_address": "4750 W COLONIAL DR",
+   "gpsx": "517990.56",
+   "gpsy": "1526547.07"
+  },
+  {
+   "apno": "CE25-010475",
+   "casedt": "2025-06-03T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Lot",
+   "derived_address": "7043 CARTER ST",
+   "gpsx": "529242.71",
+   "gpsy": "1549745.39"
+  },
+  {
+   "apno": "CE25-010476",
+   "casedt": "2025-09-29T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Commercial",
+   "derived_address": "8474 W CHURCH ST",
+   "gpsx": "541885.81",
+   "gpsy": "1519758.03"
+  },
+  {
+   "apno": "CE25-010477",
+   "casedt": "2025-02-23T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Lot",
+   "derived_address": "6674 CARTER ST",
+   "gpsx": "549547.51",
+   "gpsy": "1507659.31"
+  },
+  {
+   "apno": "CE25-010478",
+   "casedt": "2025-05-13T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Commercial",
+   "derived_address": "5476 N ORANGE BLVD",
+   "gpsx": "555297.50",
+   "gpsy": "1507943.82"
+  },
+  {
+   "apno": "CE25-010479",
+   "casedt": "2025-02-20T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "2721 CARTER ST",
+   "gpsx": "574612.84",
+   "gpsy": "1535654.46"
+  },
+  {
+   "apno": "CE25-010480",
+   "casedt": "2025-07-12T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Zoning",
+   "derived_address": "8585 E ROBINSON ST",
+   "gpsx": "0",
+   "gpsy": "0"
+  },
+  {
+   "apno": "CE25-010481",
+   "casedt": "2025-11-19T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "2986 W COLONIAL DR",
+   "gpsx": "570149.68",
+   "gpsy": "1533874.54"
+  },
+  {
+   "apno": "CE25-010482",
+   "casedt": "2025-09-22T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Lot",
+   "derived_address": "4217 N ORANGE BLVD",
+   "gpsx": "534464.19",
+   "gpsy": "1524609.50"
+  },
+  {
+   "apno": "CE25-010483",
+   "casedt": "2025-02-07T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "5166 N ORANGE BLVD",
+   "gpsx": "552835.04",
+   "gpsy": "1523091.50"
+  },
+  {
+   "apno": "CE25-010484",
+   "casedt": "2025-03-06T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Commercial",
+   "derived_address": "8265 PARRAMORE AVE",
+   "gpsx": "528629.03",
+   "gpsy": "1537590.26"
+  },
+  {
+   "apno": "CE25-010485",
+   "casedt": "2025-03-04T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Lot",
+   "derived_address": "9649 N ORANGE BLVD",
+   "gpsx": "570608.54",
+   "gpsy": "1542689.14"
+  },
+  {
+   "apno": "CE25-010486",
+   "casedt": "2025-11-08T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Sign",
+   "derived_address": "8441 CARTER ST",
+   "gpsx": "513427.41",
+   "gpsy": "1507998.13"
+  },
+  {
+   "apno": "CE25-010487",
+   "casedt": "2025-07-25T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Zoning",
+   "derived_address": "8227 PARRAMORE AVE",
+   "gpsx": "523579.71",
+   "gpsy": "1516455.97"
+  },
+  {
+   "apno": "CE25-010488",
+   "casedt": "2025-06-20T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Commercial",
+   "derived_address": "4208 W CHURCH ST",
+   "gpsx": "530083.16",
+   "gpsy": "1528073.70"
+  },
+  {
+   "apno": "CE25-010489",
+   "casedt": "2025-08-03T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Commercial",
+   "derived_address": "9983 MERCY DR",
+   "gpsx": "533048.32",
+   "gpsy": "1511469.51"
+  },
+  {
+   "apno": "CE25-010490",
+   "casedt": "2025-04-14T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Zoning",
+   "derived_address": "4605 CARTER ST",
+   "gpsx": "541424.77",
+   "gpsy": "1548177.75"
+  },
+  {
+   "apno": "CE25-010491",
+   "casedt": "2025-01-16T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Sign",
+   "derived_address": "1131 W COLONIAL DR",
+   "gpsx": "534812.49",
+   "gpsy": "1500924.04"
+  },
+  {
+   "apno": "CE25-010492",
+   "casedt": "2025-08-20T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Commercial",
+   "derived_address": "6144 PARRAMORE AVE",
+   "gpsx": "548714.22",
+   "gpsy": "1499413.28"
+  },
+  {
+   "apno": "CE25-010493",
+   "casedt": "2025-07-21T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Zoning",
+   "derived_address": "8000 CARTER ST",
+   "gpsx": "519894.98",
+   "gpsy": "1525771.05"
+  },
+  {
+   "apno": "CE25-010494",
+   "casedt": "2025-10-29T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Sign",
+   "derived_address": "2645 CARTER ST",
+   "gpsx": "533376.37",
+   "gpsy": "1510783.69"
+  },
+  {
+   "apno": "CE25-010495",
+   "casedt": "2025-04-06T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Housing",
+   "derived_address": "6631 W CHURCH ST",
+   "gpsx": "523007.87",
+   "gpsy": "1509898.90"
+  },
+  {
+   "apno": "CE25-010496",
+   "casedt": "2025-09-19T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "5230 E ROBINSON ST",
+   "gpsx": "529260.59",
+   "gpsy": "1523237.54"
+  },
+  {
+   "apno": "CE25-010497",
+   "casedt": "2025-07-30T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Zoning",
+   "derived_address": "3185 S KIRKMAN RD",
+   "gpsx": "554941.15",
+   "gpsy": "1546327.63"
+  },
+  {
+   "apno": "CE25-010498",
+   "casedt": "2025-11-18T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Housing",
+   "derived_address": "8486 PARRAMORE AVE",
+   "gpsx": "568231.72",
+   "gpsy": "1533549.48"
+  },
+  {
+   "apno": "CE25-010499",
+   "casedt": "2025-08-21T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "6732 MERCY DR",
+   "gpsx": "552586.08",
+   "gpsy": "1502434.03"
+  },
+  {
+   "apno": "CE25-010500",
+   "casedt": "2025-08-16T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Zoning",
+   "derived_address": "4913 W COLONIAL DR",
+   "gpsx": "557702.17",
+   "gpsy": "1528740.34"
+  },
+  {
+   "apno": "CE25-010501",
+   "casedt": "2025-06-12T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Zoning",
+   "derived_address": "7764 S KIRKMAN RD",
+   "gpsx": "571691.07",
+   "gpsy": "1509835.47"
+  },
+  {
+   "apno": "CE25-010502",
+   "casedt": "2025-02-14T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Housing",
+   "derived_address": "884 MERCY DR",
+   "gpsx": "537592.11",
+   "gpsy": "1525418.72"
+  },
+  {
+   "apno": "CE25-010503",
+   "casedt": "2025-06-09T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Housing",
+   "derived_address": "3816 MERCY DR",
+   "gpsx": "509824.58",
+   "gpsy": "1530211.54"
+  },
+  {
+   "apno": "CE25-010504",
+   "casedt": "2025-04-05T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Lot",
+   "derived_address": "1269 N ORANGE BLVD",
+   "gpsx": "524256.62",
+   "gpsy": "1509274.88"
+  },
+  {
+   "apno": "CE25-010505",
+   "casedt": "2025-02-13T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Lot",
+   "derived_address": "4285 W CHURCH ST",
+   "gpsx": "515643.88",
+   "gpsy": "1503378.79"
+  },
+  {
+   "apno": "CE25-010506",
+   "casedt": "2025-10-09T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Lot",
+   "derived_address": "9590 PARRAMORE AVE",
+   "gpsx": "565540.85",
+   "gpsy": "1529407.42"
+  },
+  {
+   "apno": "CE25-010507",
+   "casedt": "2025-04-02T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "3511 W COLONIAL DR",
+   "gpsx": "530126.65",
+   "gpsy": "1516991.39"
+  },
+  {
+   "apno": "CE25-010508",
+   "casedt": "2025-08-25T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "7269 CARTER ST",
+   "gpsx": "524526.02",
+   "gpsy": "1515656.49"
+  },
+  {
+   "apno": "CE25-010509",
+   "casedt": "2025-10-09T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Commercial",
+   "derived_address": "7187 N ORANGE BLVD",
+   "gpsx": "538779.77",
+   "gpsy": "1538952.35"
+  },
+  {
+   "apno": "CE25-010510",
+   "casedt": "2025-05-19T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Sign",
+   "derived_address": "6834 W CHURCH ST",
+   "gpsx": "503688.97",
+   "gpsy": "1501385.57"
+  },
+  {
+   "apno": "CE25-010511",
+   "casedt": "2025-04-27T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Zoning",
+   "derived_address": "1128 N ORANGE BLVD",
+   "gpsx": "559974.28",
+   "gpsy": "1548677.28"
+  },
+  {
+   "apno": "CE25-010512",
+   "casedt": "2025-05-20T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "3967 W COLONIAL DR",
+   "gpsx": "553729.29",
+   "gpsy": "1511639.05"
+  },
+  {
+   "apno": "CE25-010513",
+   "casedt": "2025-01-22T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Lot",
+   "derived_address": "9726 E ROBINSON ST",
+   "gpsx": "562416.31",
+   "gpsy": "1552994.93"
+  },
+  {
+   "apno": "CE25-010514",
+   "casedt": "2025-10-23T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Zoning",
+   "derived_address": "5510 W CHURCH ST",
+   "gpsx": "573920.26",
+   "gpsy": "1502938.53"
+  },
+  {
+   "apno": "CE25-010515",
+   "casedt": "2025-02-01T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Sign",
+   "derived_address": "4145 S KIRKMAN RD",
+   "gpsx": "575967.02",
+   "gpsy": "1511461.22"
+  },
+  {
+   "apno": "CE25-010516",
+   "casedt": "2025-11-09T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Zoning",
+   "derived_address": "7043 N ORANGE BLVD",
+   "gpsx": "510663.25",
+   "gpsy": "1499373.60"
+  },
+  {
+   "apno": "CE25-010517",
+   "casedt": "2025-02-16T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Housing",
+   "derived_address": "8449 S KIRKMAN RD",
+   "gpsx": "511404.28",
+   "gpsy": "1543962.91"
+  },
+  {
+   "apno": "CE25-010518",
+   "casedt": "2025-03-06T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Sign",
+   "derived_address": "3252 W COLONIAL DR",
+   "gpsx": "536230.85",
+   "gpsy": "1505333.08"
+  },
+  {
+   "apno": "CE25-010519",
+   "casedt": "2025-11-30T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Sign",
+   "derived_address": "4083 W COLONIAL DR",
+   "gpsx": "524252.82",
+   "gpsy": "1540176.53"
+  },
+  {
+   "apno": "CE25-010520",
+   "casedt": "2025-02-28T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Housing",
+   "derived_address": "8701 MERCY DR",
+   "gpsx": "524792.00",
+   "gpsy": "1516991.11"
+  },
+  {
+   "apno": "CE25-010521",
+   "casedt": "2025-10-12T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Commercial",
+   "derived_address": "3223 CARTER ST",
+   "gpsx": "559345.37",
+   "gpsy": "1539126.94"
+  },
+  {
+   "apno": "CE25-010522",
+   "casedt": "2025-05-08T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "8049 N ORANGE BLVD",
+   "gpsx": "567066.89",
+   "gpsy": "1548603.84"
+  },
+  {
+   "apno": "CE25-010523",
+   "casedt": "2025-08-10T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Lot",
+   "derived_address": "3770 PARRAMORE AVE",
+   "gpsx": "511265.11",
+   "gpsy": "1523325.72"
+  },
+  {
+   "apno": "CE25-010524",
+   "casedt": "2025-04-23T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "7144 E ROBINSON ST",
+   "gpsx": "529103.44",
+   "gpsy": "1501035.04"
+  },
+  {
+   "apno": "CE25-010525",
+   "casedt": "2025-09-08T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "4377 CARTER ST",
+   "gpsx": "567135.15",
+   "gpsy": "1511081.36"
+  },
+  {
+   "apno": "CE25-010526",
+   "casedt": "2025-05-14T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "4145 CARTER ST",
+   "gpsx": "568406.75",
+   "gpsy": "1512546.57"
+  },
+  {
+   "apno": "CE25-010527",
+   "casedt": "2025-08-21T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Housing",
+   "derived_address": "4216 E ROBINSON ST",
+   "gpsx": "562437.04",
+   "gpsy": "1496634.55"
+  },
+  {
+   "apno": "CE25-010528",
+   "casedt": "2025-02-05T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "6564 N ORANGE BLVD",
+   "gpsx": "554889.01",
+   "gpsy": "1521146.95"
+  },
+  {
+   "apno": "CE25-010529",
+   "casedt": "2025-08-10T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Commercial",
+   "derived_address": "9291 N ORANGE BLVD",
+   "gpsx": "573194.18",
+   "gpsy": "1534433.14"
+  },
+  {
+   "apno": "CE25-010530",
+   "casedt": "2025-07-30T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "1570 N ORANGE BLVD",
+   "gpsx": "533152.62",
+   "gpsy": "1530615.92"
+  },
+  {
+   "apno": "CE25-010531",
+   "casedt": "2025-07-09T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Sign",
+   "derived_address": "5072 N ORANGE BLVD",
+   "gpsx": "527098.98",
+   "gpsy": "1521980.91"
+  },
+  {
+   "apno": "CE25-010532",
+   "casedt": "2025-03-03T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Sign",
+   "derived_address": "3086 W CHURCH ST",
+   "gpsx": "547259.84",
+   "gpsy": "1510992.82"
+  },
+  {
+   "apno": "CE25-010533",
+   "casedt": "2025-09-25T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Zoning",
+   "derived_address": "2270 S KIRKMAN RD",
+   "gpsx": "517366.31",
+   "gpsy": "1542679.76"
+  },
+  {
+   "apno": "CE25-010534",
+   "casedt": "2025-10-18T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Lot",
+   "derived_address": "7286 MERCY DR",
+   "gpsx": "520981.85",
+   "gpsy": "1529294.97"
+  },
+  {
+   "apno": "CE25-010535",
+   "casedt": "2025-08-18T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "969 E ROBINSON ST",
+   "gpsx": "546371.71",
+   "gpsy": "1527205.99"
+  },
+  {
+   "apno": "CE25-010536",
+   "casedt": "2025-04-09T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "3597 W COLONIAL DR",
+   "gpsx": "0",
+   "gpsy": "0"
+  },
+  {
+   "apno": "CE25-010537",
+   "casedt": "2025-07-06T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Zoning",
+   "derived_address": "622 S KIRKMAN RD",
+   "gpsx": "564545.71",
+   "gpsy": "1510293.33"
+  },
+  {
+   "apno": "CE25-010538",
+   "casedt": "2025-01-06T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Housing",
+   "derived_address": "5291 N ORANGE BLVD",
+   "gpsx": "555732.68",
+   "gpsy": "1508735.94"
+  },
+  {
+   "apno": "CE25-010539",
+   "casedt": "2025-09-17T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "1715 E ROBINSON ST",
+   "gpsx": "517428.27",
+   "gpsy": "1552227.78"
+  },
+  {
+   "apno": "CE25-010540",
+   "casedt": "2025-09-04T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "7394 S KIRKMAN RD",
+   "gpsx": "550501.97",
+   "gpsy": "1524845.51"
+  },
+  {
+   "apno": "CE25-010541",
+   "casedt": "2025-05-30T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "3806 E ROBINSON ST",
+   "gpsx": "564761.90",
+   "gpsy": "1524710.73"
+  },
+  {
+   "apno": "CE25-010542",
+   "casedt": "2025-11-02T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Lot",
+   "derived_address": "9708 MERCY DR",
+   "gpsx": "516168.66",
+   "gpsy": "1554362.53"
+  },
+  {
+   "apno": "CE25-010543",
+   "casedt": "2025-03-03T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Sign",
+   "derived_address": "2875 W CHURCH ST",
+   "gpsx": "541050.07",
+   "gpsy": "1538780.18"
+  },
+  {
+   "apno": "CE25-010544",
+   "casedt": "2025-09-15T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Housing",
+   "derived_address": "4013 E ROBINSON ST",
+   "gpsx": "531413.49",
+   "gpsy": "1510846.62"
+  },
+  {
+   "apno": "CE25-010545",
+   "casedt": "2025-01-16T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Commercial",
+   "derived_address": "853 PARRAMORE AVE",
+   "gpsx": "534688.60",
+   "gpsy": "1501174.99"
+  },
+  {
+   "apno": "CE25-010546",
+   "casedt": "2025-05-01T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Housing",
+   "derived_address": "6146 W COLONIAL DR",
+   "gpsx": "530207.39",
+   "gpsy": "1537553.16"
+  },
+  {
+   "apno": "CE25-010547",
+   "casedt": "2025-05-16T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Lot",
+   "derived_address": "8332 PARRAMORE AVE",
+   "gpsx": "566410.57",
+   "gpsy": "1511648.53"
+  },
+  {
+   "apno": "CE25-010548",
+   "casedt": "2025-06-28T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "8557 PARRAMORE AVE",
+   "gpsx": "526138.68",
+   "gpsy": "1510588.04"
+  },
+  {
+   "apno": "CE25-010549",
+   "casedt": "2025-01-12T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Lot",
+   "derived_address": "5711 PARRAMORE AVE",
+   "gpsx": "511737.03",
+   "gpsy": "1522332.12"
+  },
+  {
+   "apno": "CE25-010550",
+   "casedt": "2025-03-25T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "3086 N ORANGE BLVD",
+   "gpsx": "567535.70",
+   "gpsy": "1508729.12"
+  },
+  {
+   "apno": "CE25-010551",
+   "casedt": "2025-08-11T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "3319 W COLONIAL DR",
+   "gpsx": "515907.98",
+   "gpsy": "1551708.24"
+  },
+  {
+   "apno": "CE25-010552",
+   "casedt": "2025-08-22T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Lot",
+   "derived_address": "9364 MERCY DR",
+   "gpsx": "577058.67",
+   "gpsy": "1510811.04"
+  },
+  {
+   "apno": "CE25-010553",
+   "casedt": "2025-06-29T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Zoning",
+   "derived_address": "1712 W CHURCH ST",
+   "gpsx": "537080.96",
+   "gpsy": "1534810.31"
+  },
+  {
+   "apno": "CE25-010554",
+   "casedt": "2025-06-27T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Lot",
+   "derived_address": "7076 N ORANGE BLVD",
+   "gpsx": "534538.16",
+   "gpsy": "1511315.57"
+  },
+  {
+   "apno": "CE25-010555",
+   "casedt": "2025-01-22T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Commercial",
+   "derived_address": "505 S KIRKMAN RD",
+   "gpsx": "543427.65",
+   "gpsy": "1547138.21"
+  },
+  {
+   "apno": "CE25-010556",
+   "casedt": "2025-06-11T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Lot",
+   "derived_address": "3286 MERCY DR",
+   "gpsx": "526707.39",
+   "gpsy": "1517794.29"
+  },
+  {
+   "apno": "CE25-010557",
+   "casedt": "2025-05-04T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Zoning",
+   "derived_address": "5472 E ROBINSON ST",
+   "gpsx": "563557.29",
+   "gpsy": "1543925.01"
+  },
+  {
+   "apno": "CE25-010558",
+   "casedt": "2025-10-29T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Sign",
+   "derived_address": "9739 PARRAMORE AVE",
+   "gpsx": "527961.57",
+   "gpsy": "1513550.47"
+  },
+  {
+   "apno": "CE25-010559",
+   "casedt": "2025-10-04T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Sign",
+   "derived_address": "4303 N ORANGE BLVD",
+   "gpsx": "521382.75",
+   "gpsy": "1524667.37"
+  },
+  {
+   "apno": "CE25-010560",
+   "casedt": "2025-06-13T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Zoning",
+   "derived_address": "7561 PARRAMORE AVE",
+   "gpsx": "574230.70",
+   "gpsy": "1536933.00"
+  },
+  {
+   "apno": "CE25-010561",
+   "casedt": "2025-07-22T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Zoning",
+   "derived_address": "2021 N ORANGE BLVD",
+   "gpsx": "529052.11",
+   "gpsy": "1520078.67"
+  },
+  {
+   "apno": "CE25-010562",
+   "casedt": "2025-01-24T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Commercial",
+   "derived_address": "5193 PARRAMORE AVE",
+   "gpsx": "510759.05",
+   "gpsy": "1524265.17"
+  },
+  {
+   "apno": "CE25-010563",
+   "casedt": "2025-06-12T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Commercial",
+   "derived_address": "5031 S KIRKMAN RD",
+   "gpsx": "572726.73",
+   "gpsy": "1513658.52"
+  },
+  {
+   "apno": "CE25-010564",
+   "casedt": "2025-05-01T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Sign",
+   "derived_address": "1290 PARRAMORE AVE",
+   "gpsx": "526150.12",
+   "gpsy": "1518410.75"
+  },
+  {
+   "apno": "CE25-010565",
+   "casedt": "2025-08-09T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Housing",
+   "derived_address": "5029 W COLONIAL DR",
+   "gpsx": "516702.18",
+   "gpsy": "1528033.63"
+  },
+  {
+   "apno": "CE25-010566",
+   "casedt": "2025-10-10T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Zoning",
+   "derived_address": "9589 E ROBINSON ST",
+   "gpsx": "536960.73",
+   "gpsy": "1541711.12"
+  },
+  {
+   "apno": "CE25-010567",
+   "casedt": "2025-02-23T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Lot",
+   "derived_address": "2770 MERCY DR",
+   "gpsx": "521042.80",
+   "gpsy": "1550033.63"
+  },
+  {
+   "apno": "CE25-010568",
+   "casedt": "2025-08-08T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "6579 E ROBINSON ST",
+   "gpsx": "538568.04",
+   "gpsy": "1496697.79"
+  },
+  {
+   "apno": "CE25-010569",
+   "casedt": "2025-06-19T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Lot",
+   "derived_address": "5667 E ROBINSON ST",
+   "gpsx": "575511.76",
+   "gpsy": "1510885.82"
+  },
+  {
+   "apno": "CE25-010570",
+   "casedt": "2025-03-17T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Commercial",
+   "derived_address": "833 S KIRKMAN RD",
+   "gpsx": "505957.35",
+   "gpsy": "1519564.23"
+  },
+  {
+   "apno": "CE25-010571",
+   "casedt": "2025-03-23T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Zoning",
+   "derived_address": "9239 MERCY DR",
+   "gpsx": "533513.50",
+   "gpsy": "1500804.17"
+  },
+  {
+   "apno": "CE25-010572",
+   "casedt": "2025-11-11T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Commercial",
+   "derived_address": "9171 S KIRKMAN RD",
+   "gpsx": "550324.93",
+   "gpsy": "1514105.33"
+  },
+  {
+   "apno": "CE25-010573",
+   "casedt": "2025-09-28T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Commercial",
+   "derived_address": "4186 N ORANGE BLVD",
+   "gpsx": "536755.61",
+   "gpsy": "1516577.57"
+  },
+  {
+   "apno": "CE25-010574",
+   "casedt": "2025-06-13T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Housing",
+   "derived_address": "295 E ROBINSON ST",
+   "gpsx": "507559.46",
+   "gpsy": "1523822.85"
+  },
+  {
+   "apno": "CE25-010575",
+   "casedt": "2025-03-26T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Zoning",
+   "derived_address": "7249 CARTER ST",
+   "gpsx": "535306.84",
+   "gpsy": "1535866.42"
+  },
+  {
+   "apno": "CE25-010576",
+   "casedt": "2025-11-04T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "5809 PARRAMORE AVE",
+   "gpsx": "526304.16",
+   "gpsy": "1511764.77"
+  },
+  {
+   "apno": "CE25-010577",
+   "casedt": "2025-01-21T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Housing",
+   "derived_address": "1466 N ORANGE BLVD",
+   "gpsx": "531717.11",
+   "gpsy": "1557332.92"
+  },
+  {
+   "apno": "CE25-010578",
+   "casedt": "2025-01-06T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Lot",
+   "derived_address": "8635 W CHURCH ST",
+   "gpsx": "553160.41",
+   "gpsy": "1545984.86"
+  },
+  {
+   "apno": "CE25-010579",
+   "casedt": "2025-11-15T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Housing",
+   "derived_address": "3098 W COLONIAL DR",
+   "gpsx": "508205.31",
+   "gpsy": "1552343.13"
+  },
+  {
+   "apno": "CE25-010580",
+   "casedt": "2025-06-18T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Lot",
+   "derived_address": "4603 N ORANGE BLVD",
+   "gpsx": "508721.64",
+   "gpsy": "1512259.53"
+  },
+  {
+   "apno": "CE25-010581",
+   "casedt": "2025-11-05T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Housing",
+   "derived_address": "6922 MERCY DR",
+   "gpsx": "528151.69",
+   "gpsy": "1519264.65"
+  },
+  {
+   "apno": "CE25-010582",
+   "casedt": "2025-02-03T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Commercial",
+   "derived_address": "5300 W COLONIAL DR",
+   "gpsx": "568831.85",
+   "gpsy": "1553293.09"
+  },
+  {
+   "apno": "CE25-010583",
+   "casedt": "2025-03-24T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "1316 PARRAMORE AVE",
+   "gpsx": "533647.53",
+   "gpsy": "1538388.71"
+  },
+  {
+   "apno": "CE25-010584",
+   "casedt": "2025-05-15T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Zoning",
+   "derived_address": "4244 E ROBINSON ST",
+   "gpsx": "553595.60",
+   "gpsy": "1547913.70"
+  },
+  {
+   "apno": "CE25-010585",
+   "casedt": "2025-10-25T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Housing",
+   "derived_address": "1116 N ORANGE BLVD",
+   "gpsx": "529164.79",
+   "gpsy": "1549601.31"
+  },
+  {
+   "apno": "CE25-010586",
+   "casedt": "2025-02-28T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Housing",
+   "derived_address": "6680 MERCY DR",
+   "gpsx": "512366.15",
+   "gpsy": "1503029.50"
+  },
+  {
+   "apno": "CE25-010587",
+   "casedt": "2025-11-05T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Housing",
+   "derived_address": "6115 W COLONIAL DR",
+   "gpsx": "543100.39",
+   "gpsy": "1520708.93"
+  },
+  {
+   "apno": "CE25-010588",
+   "casedt": "2025-04-20T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Sign",
+   "derived_address": "9372 PARRAMORE AVE",
+   "gpsx": "562937.21",
+   "gpsy": "1552588.05"
+  },
+  {
+   "apno": "CE25-010589",
+   "casedt": "2025-05-28T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Commercial",
+   "derived_address": "2507 PARRAMORE AVE",
+   "gpsx": "529345.93",
+   "gpsy": "1549035.76"
+  },
+  {
+   "apno": "CE25-010590",
+   "casedt": "2025-10-31T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Housing",
+   "derived_address": "7490 W CHURCH ST",
+   "gpsx": "515610.61",
+   "gpsy": "1496942.25"
+  },
+  {
+   "apno": "CE25-010591",
+   "casedt": "2025-04-29T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Lot",
+   "derived_address": "1250 E ROBINSON ST",
+   "gpsx": "571044.73",
+   "gpsy": "1505312.25"
+  },
+  {
+   "apno": "CE25-010592",
+   "casedt": "2025-10-28T00:00:00.000",
+   "caseinfostatus": "Complied",
+   "casetype": "Sign",
+   "derived_address": "7773 S KIRKMAN RD",
+   "gpsx": "548322.01",
+   "gpsy": "1501227.07"
+  },
+  {
+   "apno": "CE25-010593",
+   "casedt": "2025-09-12T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Zoning",
+   "derived_address": "4478 S KIRKMAN RD",
+   "gpsx": "567612.16",
+   "gpsy": "1545358.31"
+  },
+  {
+   "apno": "CE25-010594",
+   "casedt": "2025-11-26T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Sign",
+   "derived_address": "5192 W CHURCH ST",
+   "gpsx": "549691.20",
+   "gpsy": "1542798.05"
+  },
+  {
+   "apno": "CE25-010595",
+   "casedt": "2025-08-13T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "968 N ORANGE BLVD",
+   "gpsx": "566116.00",
+   "gpsy": "1509943.27"
+  },
+  {
+   "apno": "CE25-010596",
+   "casedt": "2025-03-18T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Lot",
+   "derived_address": "6123 S KIRKMAN RD",
+   "gpsx": "519871.97",
+   "gpsy": "1529771.75"
+  },
+  {
+   "apno": "CE25-010597",
+   "casedt": "2025-03-07T00:00:00.000",
+   "caseinfostatus": "Hearing Scheduled",
+   "casetype": "Commercial",
+   "derived_address": "4463 MERCY DR",
+   "gpsx": "568196.60",
+   "gpsy": "1544080.04"
+  },
+  {
+   "apno": "CE25-010598",
+   "casedt": "2025-08-10T00:00:00.000",
+   "caseinfostatus": "Notice Issued",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "5609 W CHURCH ST",
+   "gpsx": "510959.66",
+   "gpsy": "1549000.38"
+  },
+  {
+   "apno": "CE25-010599",
+   "casedt": "2025-02-04T00:00:00.000",
+   "caseinfostatus": "Closed",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "2589 S KIRKMAN RD",
+   "gpsx": "509262.41",
+   "gpsy": "1530888.42"
+  },
+  {
+   "apno": "CE25-020000",
+   "casedt": "2025-12-02T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Housing",
+   "derived_address": "5242 N ORANGE BLVD",
+   "gpsx": "565562.97",
+   "gpsy": "1508710.01"
+  },
+  {
+   "apno": "CE25-020001",
+   "casedt": "2025-12-02T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "897 S KIRKMAN RD",
+   "gpsx": "509581.99",
+   "gpsy": "1517707.31"
+  },
+  {
+   "apno": "CE25-020002",
+   "casedt": "2025-12-02T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "9393 N ORANGE BLVD",
+   "gpsx": "571846.69",
+   "gpsy": "1510105.72"
+  },
+  {
+   "apno": "CE25-020003",
+   "casedt": "2025-12-02T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Commercial",
+   "derived_address": "4418 PARRAMORE AVE",
+   "gpsx": "535274.62",
+   "gpsy": "1541364.06"
+  },
+  {
+   "apno": "CE25-020004",
+   "casedt": "2025-12-02T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "3598 E ROBINSON ST",
+   "gpsx": "533036.49",
+   "gpsy": "1515271.51"
+  },
+  {
+   "apno": "CE25-020005",
+   "casedt": "2025-12-02T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Lot",
+   "derived_address": "3820 PARRAMORE AVE",
+   "gpsx": "562276.55",
+   "gpsy": "1553684.06"
+  },
+  {
+   "apno": "CE25-020006",
+   "casedt": "2025-12-02T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "6055 PARRAMORE AVE",
+   "gpsx": "525221.98",
+   "gpsy": "1516028.26"
+  },
+  {
+   "apno": "CE25-020007",
+   "casedt": "2025-12-02T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Zoning",
+   "derived_address": "9511 S KIRKMAN RD",
+   "gpsx": "553184.40",
+   "gpsy": "1507329.75"
+  },
+  {
+   "apno": "CE25-020008",
+   "casedt": "2025-12-02T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "1430 E ROBINSON ST",
+   "gpsx": "507915.97",
+   "gpsy": "1552888.01"
+  },
+  {
+   "apno": "CE25-020009",
+   "casedt": "2025-12-02T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Sign",
+   "derived_address": "1211 E ROBINSON ST",
+   "gpsx": "526072.97",
+   "gpsy": "1518892.01"
+  },
+  {
+   "apno": "CE25-020010",
+   "casedt": "2025-12-02T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "4511 MERCY DR",
+   "gpsx": "536163.66",
+   "gpsy": "1524013.87"
+  },
+  {
+   "apno": "CE25-020011",
+   "casedt": "2025-12-02T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Sign",
+   "derived_address": "1341 W COLONIAL DR",
+   "gpsx": "571076.92",
+   "gpsy": "1494945.81"
+  },
+  {
+   "apno": "CE25-020012",
+   "casedt": "2025-12-02T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Commercial",
+   "derived_address": "4810 N ORANGE BLVD",
+   "gpsx": "524961.53",
+   "gpsy": "1529629.36"
+  },
+  {
+   "apno": "CE25-020013",
+   "casedt": "2025-12-02T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Nuisance Abatement",
+   "derived_address": "4795 S KIRKMAN RD",
+   "gpsx": "530295.46",
+   "gpsy": "1529046.51"
+  },
+  {
+   "apno": "CE25-020014",
+   "casedt": "2025-12-02T00:00:00.000",
+   "caseinfostatus": "Open",
+   "casetype": "Housing",
+   "derived_address": "4776 PARRAMORE AVE",
+   "gpsx": "544862.04",
+   "gpsy": "1522769.28"
+  }
+ ],
+ "source": "code_violations"
+}
